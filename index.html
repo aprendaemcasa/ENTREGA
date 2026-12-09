@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Área do Aluno · Caminhos Espirituais</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14224d;--gold:#c9a24a;--cream:#fbf5e6;--wine:#7a1f2b;--txt:#2a2a35}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Poppins,system-ui,sans-serif;background:var(--cream);color:var(--txt);min-height:100vh}
+header{background:radial-gradient(ellipse at 50% 0%,#24396f 0%,var(--navy) 60%,#0b1430 100%);color:var(--cream);text-align:center;padding:36px 20px 64px;position:relative;overflow:hidden}
+header:before{content:"";position:absolute;inset:0;background-image:radial-gradient(1px 1px at 12% 20%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 80% 30%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 30% 70%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 65% 80%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 90% 60%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 50% 15%,#fff 50%,transparent 51%);opacity:.7}
+.star{font-size:34px;color:var(--gold);position:relative}
+.lbl{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:500}
+h1{font-family:Cardo,serif;font-size:32px;line-height:1.1;margin:8px 0 10px;color:#fff4cf;position:relative}
+header p{font-family:Cardo,serif;font-style:italic;font-size:17px;color:#e8dcc0;max-width:460px;margin:0 auto;position:relative}
+main{max-width:720px;margin:-40px auto 0;padding:0 16px 40px;position:relative}
+.card{background:#fff;border:1px solid #e7d9b0;border-radius:16px;box-shadow:0 8px 24px rgba(20,34,77,.08);padding:18px;display:flex;gap:16px;align-items:center;margin-bottom:16px}
+.card img{width:96px;height:auto;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.18);flex:none}
+.ico{width:96px;height:96px;flex:none;border-radius:50%;background:var(--navy);display:flex;align-items:center;justify-content:center;font-size:42px}
+.info{flex:1;min-width:0}
+.tag{display:inline-block;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--wine);font-weight:600}
+h2{font-family:Cardo,serif;font-size:21px;color:var(--navy);margin:2px 0 4px;line-height:1.15}
+.info p{font-size:13.5px;line-height:1.45;color:#555}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;font-size:13.5px;font-weight:600;text-decoration:none;transition:transform .1s}
+.btn:active{transform:scale(.97)}
+.b1{background:var(--gold);color:#1b1b1b}
+.b2{background:transparent;color:var(--navy);border:1.5px solid var(--navy)}
+.sec{font-family:Cardo,serif;font-size:22px;color:var(--navy);text-align:center;margin:28px 0 14px}
+.sec:before,.sec:after{content:" ✦ ";color:var(--gold);font-size:14px}
+.how{background:#f3e7c7;border-radius:14px;padding:16px 18px;font-size:13.5px;line-height:1.55;margin-top:8px}
+.how b{color:var(--navy)}
+footer{text-align:center;font-size:12px;color:#8a7a55;padding:10px 16px 30px}
+footer a{color:var(--navy)}
+.hide{display:none!important}
+@media(max-width:520px){.card{flex-direction:column;text-align:center}.btns{justify-content:center}.card img{width:120px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="star">✦</div>
+  <div class="lbl">Área do aluno</div>
+  <h1>Caminhos Espirituais</h1>
+  <p>Seja bem-vindo(a)! Aqui estão todos os materiais do seu kit. Salve esta página nos favoritos para voltar quando quiser.</p>
+</header>
+
+<main id="app"></main>
+
+<footer>
+  Dúvidas ou problemas para acessar? <a id="suporte" href="#">Fale com o suporte</a><br><br>
+  © 2026 · Caminhos Espirituais
+</footer>
+
+<script>
+/* ===== EDITE AQUI: links dos produtos =====
+   Deixe o link vazio ("") para esconder o item. */
+const CONFIG = {
+  suporte: "",   // ex.: "https://wa.me/55DDDNUMERO"
+  principal: [
+    { tag:"Comece por aqui", titulo:"Ciclo de 21 Dias de Oração", texto:"Cronograma diário do Natal (25/12) até 14/01, com versículo, reflexão, oração e um gesto prático por dia.",
+      capa:"img/capa-ciclo.png", link:"pdf/ciclo-21-dias-de-oracao.pdf", botao:"Abrir PDF" },
+    { tag:"Áudios", titulo:"Orações em Áudio", texto:"Ouça as orações guiadas no seu celular, no seu tempo. Ideal para rezar de manhã ou antes de dormir.",
+      icone:"🎧", link:"", botao:"Ouvir os áudios" },
+    { tag:"Para a sua casa", titulo:"Guia de Limpeza do Lar", texto:"Passo a passo de 26 a 31/12 para organizar, desapegar e abençoar cada cômodo da casa para 2027.",
+      capa:"img/capa-lar.png", link:"pdf/guia-de-limpeza-do-lar.pdf", botao:"Abrir PDF" },
+  ],
+  bonus: [
+    { tag:"Adicional", titulo:"Oração dos 12 Meses", texto:"Uma oração para cada mês de 2027.", icone:"📅", link:"", botao:"Acessar" },
+    { tag:"Adicional", titulo:"Orações pela Família", texto:"Orações para o lar, os filhos, o casamento e os pais.", icone:"🏡", link:"", botao:"Acessar" },
+  ]
+};
+/* ========================================= */
+
+function card(p){
+  if(!p.link) return "";
+  const isPdf = /\.pdf($|\?)/i.test(p.link);
+  const media = p.capa ? `<img src="${p.capa}" alt="${p.titulo}">` : `<div class="ico">${p.icone||"✦"}</div>`;
+  const extra = isPdf ? `<a class="btn b2" href="${p.link}" download>⬇ Baixar</a>` : "";
+  return `<div class="card">${media}<div class="info"><span class="tag">${p.tag}</span><h2>${p.titulo}</h2><p>${p.texto}</p>
+  <div class="btns"><a class="btn b1" href="${p.link}" target="_blank" rel="noopener">${isPdf?"📖":"▶"} ${p.botao}</a>${extra}</div></div></div>`;
+}
+const bonus = CONFIG.bonus.map(card).join("");
+document.getElementById("app").innerHTML =
+  CONFIG.principal.map(card).join("") +
+  (bonus ? `<div class="sec">Seus adicionais</div>${bonus}` : "") +
+  `<div class="how"><b>Como começar:</b> abra o <b>Ciclo de 21 Dias</b> e leia a página "Como viver este ciclo". No dia 26/12 comece o <b>Guia de Limpeza do Lar</b>. Para ler offline, toque em <b>Baixar</b> e salve no celular.</div>`;
+const s=document.getElementById("suporte"); if(CONFIG.suporte) s.href=CONFIG.suporte; else s.parentElement.innerHTML="© 2026 · Caminhos Espirituais";
+</script>
+</body>
+</html>

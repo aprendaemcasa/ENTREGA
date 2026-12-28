@@ -329,7 +329,7 @@ body{background:#f4f8f8}
   <div class="qtd2"><div class="qtd"><div><b>Quantos alunos?</b><span>1º R$ 14,90 · cada um a mais R$ 2,50</span></div><div class="stp"><button type="button" id="qmenos" aria-label="Menos">−</button><b id="qn">1</b><button type="button" id="qmais" aria-label="Mais">+</button></div></div><div class="qq" id="qtdq"><button type="button" data-q="1">1</button><button type="button" data-q="2">2</button><button type="button" data-q="3">3</button><button type="button" data-q="5">5</button><button type="button" data-q="10">10</button><button type="button" data-q="15">15</button><button type="button" data-q="20">20</button></div></div>
   <label class="f">Seu nome e sobrenome</label><input id="pxn" autocomplete="name">
   <label class="f">WhatsApp com DDD</label><input id="pxw" type="tel" inputmode="tel" placeholder="(00) 00000-0000">
-  <label class="f">E-mail <span class="opc">(para receber o link)</span></label><input id="pxe" type="email" autocomplete="email" placeholder="opcional">
+  <p class="fine" style="text-align:left;margin-top:6px">O PEI abre aqui mesmo na página, assim que o Pix cair.</p>
   <div id="pxbumps"></div>
   <div class="sum" id="pxsum"></div>
   <button class="btn" type="submit" id="pxgo">Gerar meu Pix</button>
@@ -433,12 +433,12 @@ m.addEventListener('click',e=>{if(e.target===m||e.target.hasAttribute('data-clos
 const ck=n=>(document.cookie.match('(^|; )'+n+'=([^;]*)')||[])[2]||'';
 let tx=null,poll=null,tmr=null;
 $('pxf').addEventListener('submit',async e=>{e.preventDefault();$('pxerr').textContent='';
- const nome=$('pxn').value.trim(),zap=$('pxw').value.replace(/\D/g,''),email=$('pxe').value.trim();
+ const nome=$('pxn').value.trim(),zap=$('pxw').value.replace(/\D/g,'');
  if(nome.split(/\s+/).length<2)return $('pxerr').textContent='Digite seu nome e sobrenome.';
  if(zap.length<10||zap.length>11)return $('pxerr').textContent='Confira o WhatsApp com DDD.';
  const b=$('pxgo'),old=b.innerHTML;b.disabled=true;b.innerHTML='<i class="spin s"></i>Gerando seu Pix...';
  const utm={};['utm_source','utm_medium','utm_campaign','utm_content','utm_term','src','sck','fbclid'].forEach(k=>{if(q.get(k))utm[k]=q.get(k)});
- try{const j=await post('/api/pix',{offer:'pei',peiId:P.id,qtd:QTD,nome,email,whatsapp:zap,bumps:bs(),utm,variant:'A',fbp:ck('_fbp'),fbc:ck('_fbc'),page:location.href.split('#')[0]});
+ try{const j=await post('/api/pix',{offer:'pei',peiId:P.id,qtd:QTD,nome,whatsapp:zap,bumps:bs(),utm,variant:'A',fbp:ck('_fbp'),fbc:ck('_fbc'),page:location.href.split('#')[0]});
   tx=j.txid;$('pxval').textContent='R$ '+j.total.replace('.',',');$('pxcode').value=j.copiaecola;if(j.qrcode){$('pximg').src=j.qrcode;$('pximg').hidden=false}
   $('pxf').hidden=true;$('pxq').hidden=false;startPoll();startTimer(j.expiraEm||3600);
  }catch(er){$('pxerr').textContent=er.message||'Não consegui gerar o Pix. Tente de novo em instantes.'}

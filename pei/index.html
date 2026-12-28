@@ -222,6 +222,14 @@ body{background:#f4f8f8}
 .row2>div{min-width:0}input,select,textarea{min-width:0;max-width:100%}
 .qq{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:8px}.qq button{border:2px solid var(--t2);background:#fff;color:var(--t);border-radius:10px;padding:9px 0;font:900 16px Archivo;cursor:pointer}.qq button.on{background:var(--t);color:#fff}
 .qtd2{background:var(--tl);border-radius:14px;padding:0 0 10px;margin-top:12px}.qtd2 .qtd{margin-top:0}.qtd2 .qq{padding:0 10px}
+
+.gq{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:4px}
+.gq button{border:2px solid #cddcde;background:#fbfdfd;border-radius:14px;padding:10px 2px;cursor:pointer;color:var(--ink)}
+.gq button b{display:block;font:900 24px Archivo}.gq button span{display:block;font-size:12px;color:var(--mut);font-weight:800}
+.gq button.sel{border-color:var(--g);background:#ecfbf1}.gq button.sel b{color:#0f7a36}
+.qtd0b[hidden]{display:none}.qtd0b{display:flex;justify-content:center;align-items:center;gap:16px;margin-top:12px}.qtd0b b{font:900 30px Archivo;min-width:40px;text-align:center}
+.qtd0b button{width:52px;height:52px;border-radius:14px;border:2px solid var(--t2);background:#fff;color:var(--t);font:900 28px/1 Archivo;cursor:pointer}
+.q0preco{margin-top:14px;background:var(--tl);border-radius:14px;padding:12px 14px;text-align:center;font-size:18px}.q0preco b{color:var(--t)}.q0preco span{color:var(--mut);font-size:15px}
 </style>
 </head>
 <body>
@@ -281,9 +289,17 @@ body{background:#f4f8f8}
  <p class="lead">10 perguntas só de tocar, uns 2 minutos. A prévia sai na hora e é grátis.</p>
  <div class="card" id="wiz">
   <div class="credbox" id="credbox" hidden>✓ Pedido pago. Monte agora o PEI do <b>próximo aluno</b>: é só responder de novo.</div>
-  <div class="stepinfo"><span id="stepn">Pergunta 1 de 10</span><span id="stepname">Etapa</span></div>
-  <div class="steps" id="steps"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<div class="q on" data-q="1" data-name="Etapa"><h3><span class="qi">🏫</span>Em que ano o aluno está?</h3><p class="h">Toque em uma opção.</p><div class="gbs one" data-key="etapa"><button type="button" class="gb" data-v="Educação Infantil">Educação Infantil</button><button type="button" class="gb" data-v="1º ano">1º ano</button><button type="button" class="gb" data-v="2º ano">2º ano</button><button type="button" class="gb" data-v="3º ano">3º ano</button><button type="button" class="gb" data-v="4º ano">4º ano</button><button type="button" class="gb" data-v="5º ano">5º ano</button><button type="button" class="gb" data-v="6º ano">6º ano</button><button type="button" class="gb" data-v="7º ano">7º ano</button><button type="button" class="gb" data-v="8º ano">8º ano</button><button type="button" class="gb" data-v="9º ano">9º ano</button><button type="button" class="gb" data-v="Ensino Médio">Ensino Médio</button><button type="button" class="gb" data-v="EJA">EJA</button></div><button class="back" type="button" data-back>← voltar</button><div class="err"></div></div>
+  <div class="stepinfo"><span id="stepn">Antes de começar</span><span id="stepname">Quantos alunos</span></div>
+  <div class="steps" id="steps"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="q on" data-q="0" data-name="Quantos alunos">
+  <h3><span class="qi">👩‍🏫</span>Para quantos alunos você vai fazer o PEI?</h3>
+  <p class="h">Você monta o PEI do 1º aluno agora. Depois do pagamento, monta os outros pelo mesmo link, cada um com as respostas dele.</p>
+  <div class="gq" id="qtd0"><button type="button" data-q="1"><b>1</b><span>aluno</span></button><button type="button" data-q="2"><b>2</b><span>alunos</span></button><button type="button" data-q="3"><b>3</b><span>alunos</span></button><button type="button" data-q="5"><b>5</b><span>alunos</span></button><button type="button" data-q="10"><b>10</b><span>alunos</span></button><button type="button" data-q="15"><b>15</b><span>alunos</span></button><button type="button" data-q="20"><b>20</b><span>alunos</span></button><button type="button" data-q="mais"><b>+</b><span>outro número</span></button></div>
+  <div class="qtd0b" id="qtd0b" hidden><button type="button" id="q0m" aria-label="Menos">−</button><b id="q0n">4</b><button type="button" id="q0p" aria-label="Mais">+</button></div>
+  <div class="q0preco" id="q0preco"></div>
+  <button class="btn" type="button" id="q0go">Começar pelo 1º aluno</button><div class="err"></div>
+ </div>
+<div class="q" data-q="1" data-name="Etapa"><h3><span class="qi">🏫</span>Em que ano o aluno está?</h3><p class="h">Toque em uma opção.</p><div class="gbs one" data-key="etapa"><button type="button" class="gb" data-v="Educação Infantil">Educação Infantil</button><button type="button" class="gb" data-v="1º ano">1º ano</button><button type="button" class="gb" data-v="2º ano">2º ano</button><button type="button" class="gb" data-v="3º ano">3º ano</button><button type="button" class="gb" data-v="4º ano">4º ano</button><button type="button" class="gb" data-v="5º ano">5º ano</button><button type="button" class="gb" data-v="6º ano">6º ano</button><button type="button" class="gb" data-v="7º ano">7º ano</button><button type="button" class="gb" data-v="8º ano">8º ano</button><button type="button" class="gb" data-v="9º ano">9º ano</button><button type="button" class="gb" data-v="Ensino Médio">Ensino Médio</button><button type="button" class="gb" data-v="EJA">EJA</button></div><button class="back" type="button" data-back>← voltar</button><div class="err"></div></div>
 <div class="q" data-q="2" data-name="Idade"><h3><span class="qi">🎂</span>Quantos anos ele tem?</h3><p class="h">Toque em uma opção.</p><div class="gbs one" data-key="idade"><button type="button" class="gb" data-v="3">3</button><button type="button" class="gb" data-v="4">4</button><button type="button" class="gb" data-v="5">5</button><button type="button" class="gb" data-v="6">6</button><button type="button" class="gb" data-v="7">7</button><button type="button" class="gb" data-v="8">8</button><button type="button" class="gb" data-v="9">9</button><button type="button" class="gb" data-v="10">10</button><button type="button" class="gb" data-v="11">11</button><button type="button" class="gb" data-v="12">12</button><button type="button" class="gb" data-v="13">13</button><button type="button" class="gb" data-v="14">14</button><button type="button" class="gb" data-v="15">15</button><button type="button" class="gb" data-v="16">16</button><button type="button" class="gb" data-v="17">17</button><button type="button" class="gb" data-v="18">18 ou mais</button></div><button class="back" type="button" data-back>← voltar</button><div class="err"></div></div>
 <div class="q" data-q="3" data-name="Condição"><h3><span class="qi">🩺</span>Qual a condição informada?</h3><p class="h">Pelo laudo ou pelo que a família contou. Pode marcar mais de uma.</p><div class="gbs multi" data-key="condicao"><button type="button" class="gb" data-v="TEA (autismo)">TEA (autismo)</button><button type="button" class="gb" data-v="TDAH">TDAH</button><button type="button" class="gb" data-v="Deficiência intelectual">Deficiência intelectual</button><button type="button" class="gb" data-v="Dislexia">Dislexia</button><button type="button" class="gb" data-v="Discalculia">Discalculia</button><button type="button" class="gb" data-v="Síndrome de Down">Síndrome de Down</button><button type="button" class="gb" data-v="Deficiência física">Deficiência física</button><button type="button" class="gb" data-v="Deficiência visual">Deficiência visual</button><button type="button" class="gb" data-v="Deficiência auditiva / surdez">Deficiência auditiva / surdez</button><button type="button" class="gb" data-v="Altas habilidades">Altas habilidades</button><button type="button" class="gb" data-v="Sem laudo, em observação">Sem laudo, em observação</button></div><button class="btn" type="button" data-next>Continuar</button><button class="back" type="button" data-back>← voltar</button><div class="err"></div></div>
 <div class="q" data-q="4" data-name="Apoios"><h3><span class="qi">🤝</span>Que apoios ele já tem?</h3><p class="h">Pode marcar mais de uma.</p><div class="gbs multi" data-key="apoios"><button type="button" class="gb" data-v="AEE 1x por semana">AEE 1x por semana</button><button type="button" class="gb" data-v="AEE 2x ou mais por semana">AEE 2x ou mais por semana</button><button type="button" class="gb" data-v="Profissional de apoio em sala">Profissional de apoio em sala</button><button type="button" class="gb" data-v="Fonoaudiologia">Fonoaudiologia</button><button type="button" class="gb" data-v="Terapia ocupacional">Terapia ocupacional</button><button type="button" class="gb" data-v="Psicologia">Psicologia</button><button type="button" class="gb" data-v="Psicopedagogia">Psicopedagogia</button><button type="button" class="gb" data-v="Nenhum apoio ainda">Nenhum apoio ainda</button></div><button class="btn" type="button" data-next>Continuar</button><button class="back" type="button" data-back>← voltar</button><div class="err"></div></div>
@@ -298,6 +314,7 @@ body{background:#f4f8f8}
 <button class="btn" type="button" data-next>Continuar</button><button class="back" type="button" data-back>← voltar</button><div class="err"></div></div>
 <div class="q" data-q="11" data-name="Conferir"><h3><span class="qi">✅</span>Tudo certo?</h3>
 <div id="resumo" class="resumo"></div>
+<label class="f">A partir de quando vale o PEI?</label><select id="inicio"></select>
 <div class="row2"><div><label class="f">Vigência</label><select id="periodo"><option>Bimestre</option><option>Trimestre</option><option selected>Semestre</option><option>Ano letivo</option></select></div><div><label class="f">Quem elabora</label><select id="papel"><option>Professora regente</option><option selected>Professora do AEE</option><option>Psicopedagoga</option><option>Coordenação pedagógica</option><option>Profissional de apoio</option></select></div></div>
 <details class="opc2"><summary>Quer colocar as iniciais ou acrescentar algo? <span>(opcional)</span></summary>
 <label class="f">Iniciais do aluno</label><input id="ini" maxlength="12" placeholder="J. P. S." autocomplete="off">
@@ -361,13 +378,13 @@ addEventListener('scroll',()=>{const p=scrollY/(document.body.scrollHeight-inner
 document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>hit('pei_form')));
 // ---------- questionário: 10 perguntas só de tocar ----------
 const TOT=10;const S={etapa:'',idade:0,condicao:[],apoios:[],estrategias:[],interesses:[]};const LV={};
-let step=1;
+let step=0;
 const go=n=>{step=n;document.querySelectorAll('#wiz .q').forEach(x=>x.classList.toggle('on',+x.dataset.q===n));
  document.querySelectorAll('#steps i').forEach((x,i)=>x.classList.toggle('on',i<Math.min(n,TOT)));
- const cur=document.querySelector('#wiz .q.on');$('stepn').textContent=n<=TOT?`Pergunta ${n} de ${TOT}`:n===11?'Última etapa':'Pronto';$('stepname').textContent=(cur&&cur.dataset.name)||'';
+ const cur=document.querySelector('#wiz .q.on');$('stepn').textContent=n===0?'Antes de começar':n<=TOT?`Pergunta ${n} de ${TOT}`:n===11?'Última etapa':'Pronto';$('stepname').textContent=(cur&&cur.dataset.name)||'';
  $('wiz').scrollIntoView({behavior:'smooth',block:'start'})};
 const err=t=>{const e=document.querySelector('#wiz .q.on .err');if(e)e.textContent=t||''};
-document.querySelectorAll('#wiz [data-back]').forEach(b=>b.onclick=()=>go(Math.max(1,step-1)));
+document.querySelectorAll('#wiz [data-back]').forEach(b=>b.onclick=()=>go(Math.max(0,step-1)));
 // escolha única (etapa, idade): marca e passa sozinho
 document.querySelectorAll('.gbs.one').forEach(g=>g.querySelectorAll('.gb').forEach(b=>b.onclick=()=>{g.querySelectorAll('.gb').forEach(x=>x.classList.toggle('sel',x===b));S[g.dataset.key]=g.dataset.key==='idade'?parseInt(b.dataset.v,10):b.dataset.v;setTimeout(()=>go(step+1),220)}));
 // múltipla escolha
@@ -387,16 +404,21 @@ document.querySelectorAll('#wiz [data-next]').forEach(b=>b.onclick=()=>{err('');
  go(step+1)});
 const AREAS=['comunicacao','social','atencao','leitura','matematica','autonomia','regulacao','motora'];
 function montarS(){const a=S.apoios;const aval={};AREAS.forEach(k=>aval[k]=LV[k]===undefined?[-1,-1,-1]:[LV[k],LV[k],LV[k]]);
- return {iniciais:$('ini').value.trim().toUpperCase(),idade:S.idade,etapa:S.etapa,turno:'',escola:'',papel:$('papel').value,periodo:$('periodo').value,inicio:new Date().toISOString().slice(0,10),
+ return {iniciais:$('ini').value.trim().toUpperCase(),idade:S.idade,etapa:S.etapa,turno:'',escola:'',papel:$('papel').value,periodo:$('periodo').value,inicio:$('inicio').value,
   condicao:S.condicao,documento:'',aee:a.includes('AEE 1x por semana')?'1x por semana':a.includes('AEE 2x ou mais por semana')?'2x ou mais por semana':'Não frequenta',
   profApoio:a.includes('Profissional de apoio em sala'),terapias:a.filter(x=>!/^AEE|Profissional|Nenhum/.test(x)),cuidados:'',avaliacao:aval,
   potencialidades:'',dificuldades:'',barreiras:[],estrategias:S.estrategias,interesses:S.interesses.join(', '),evitar:'',familia:'',obs:$('obs').value.trim()}}
 function resumo(){const lab={comunicacao:'Comunicação',social:'Interação',atencao:'Atenção',regulacao:'Comportamento',autonomia:'Autonomia',leitura:'Leitura e escrita',matematica:'Matemática',motora:'Coordenação'};const nv=['não realiza','muito apoio','pouco apoio','sozinho'];
  $('resumo').innerHTML=`<div><b>${esc(S.etapa)}</b> · ${S.idade} anos · ${esc(S.condicao.join(', '))}</div><div>${esc(S.apoios.join(', '))}</div><div class="nv">${AREAS.filter(k=>LV[k]!==undefined).map(k=>`<span class="l${LV[k]}">${lab[k]}: ${nv[LV[k]]}</span>`).join('')}</div>${S.interesses.length?`<div>Gosta de: ${esc(S.interesses.join(', '))}</div>`:''}`}
+// meses para começar o PEI: agora ou o mês que a professora escolher
+(()=>{const MES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];const h=new Date();const pad=n=>String(n).padStart(2,'0');
+ let o=`<option value="${h.getFullYear()}-${pad(h.getMonth()+1)}-${pad(h.getDate())}">A partir de hoje (${h.toLocaleDateString('pt-BR')})</option>`;
+ for(let i=1;i<=10;i++){const d=new Date(h.getFullYear(),h.getMonth()+i,1);const v=`${d.getFullYear()}-${pad(d.getMonth()+1)}-01`;o+=`<option value="${v}"${d.getMonth()===1?' selected':''}>${MES[d.getMonth()]} de ${d.getFullYear()}${d.getMonth()===1?' (volta às aulas)':''}</option>`}
+ $('inicio').innerHTML=o})();
 const iniOk=s=>!s||/^[A-ZÀ-Ý](\.?\s?[A-ZÀ-Ý]){0,4}\.?$/.test(s);
 const post=async(path,body)=>{const r=await fetch(API+path,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'Algo deu errado. Tente de novo.');return j};
 let P=null;const CRED=(q.get('t')||'').replace(/[^a-zA-Z0-9]/g,'');
-if(CRED.length>=26){document.body.classList.add('cred');$('credbox').hidden=false;setTimeout(()=>$('wiz').scrollIntoView({block:'start'}),300)}
+if(CRED.length>=26){document.body.classList.add('cred');$('credbox').hidden=false;setTimeout(()=>go(1),50);setTimeout(()=>$('wiz').scrollIntoView({block:'start'}),300)}
 $('goPEI').onclick=async()=>{err('');const body=montarS();if(!iniOk(body.iniciais))return err('Nas iniciais, use só letras, por exemplo J. P. S.');
  const n=AREAS.filter(k=>LV[k]!==undefined).length;if(n<3)return err('Volte e responda pelo menos 3 áreas.');
  go(12);const ms=['Lendo as suas respostas...','Definindo as áreas prioritárias...','Escrevendo os objetivos com critério e prazo...','Escolhendo estratégias e adaptações...','Organizando responsáveis e revisão...','Quase pronto...'];let k=0;const it=setInterval(()=>{$('ldm').textContent=ms[Math.min(++k,ms.length-1)]},5000);
@@ -426,6 +448,14 @@ const upd=()=>{const s=bs();m.querySelectorAll('.bump').forEach(l=>l.classList.t
  r+=`<div class="tot"><span>Total no Pix</span><strong>${brl(total())}</strong></div>`;$('pxsum').innerHTML=r};
 $('qmenos').onclick=()=>{if(QTD>1){QTD--;upd()}};$('qmais').onclick=()=>{if(QTD<OFFER.max){QTD++;upd()}};
 document.querySelectorAll('#qtdq button').forEach(b=>b.onclick=()=>{QTD=+b.dataset.q;upd()});
+// tela 0: quantos alunos (vai junto para o Pix)
+const precoQ=q=>1490+(q-1)*250;
+function q0(){$('q0preco').innerHTML=`<b>${QTD} ${QTD===1?'aluno':'alunos'}</b> · ${brl(precoQ(QTD))} no total${QTD>1?` <span>(${brl(Math.round(precoQ(QTD)/QTD))} por aluno)</span>`:''}`;
+ document.querySelectorAll('#qtd0 button').forEach(b=>b.classList.toggle('sel',+b.dataset.q===QTD&&$('qtd0b').hidden));$('q0n').textContent=QTD;try{upd()}catch(_){}}
+document.querySelectorAll('#qtd0 button').forEach(b=>b.onclick=()=>{if(b.dataset.q==='mais'){$('qtd0b').hidden=false;if(QTD<4)QTD=4;document.querySelectorAll('#qtd0 button').forEach(x=>x.classList.toggle('sel',x===b))}else{$('qtd0b').hidden=true;QTD=+b.dataset.q}q0()});
+$('q0m').onclick=()=>{if(QTD>1){QTD--;q0()}};$('q0p').onclick=()=>{if(QTD<20){QTD++;q0()}};
+$('q0go').onclick=()=>{hit('pei_form');go(1)};
+q0();
 upd();m.querySelectorAll('#pxbumps input').forEach(i=>i.onchange=upd);
 $('pxw').oninput=e=>{let d=e.target.value.replace(/\D/g,'').slice(0,11);e.target.value=d.length>6?`(${d.slice(0,2)}) ${d.slice(2,d.length-4)}-${d.slice(-4)}`:d.length>2?`(${d.slice(0,2)}) ${d.slice(2)}`:d};
 function openPix(){m.classList.add('on');document.body.style.overflow='hidden';hit('abriu_pix');try{fbq('track','InitiateCheckout',{value:14.9,currency:'BRL'})}catch(_){}}

@@ -185,7 +185,7 @@ body{background:#f4f8f8}
 .price-s .ptab div{background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px 10px;position:relative}
 .price-s .ptab span{display:block;color:var(--mut);font-size:16px}.price-s .ptab b{display:block;font:900 28px Archivo;color:var(--t)}
 .price-s .ptab small{display:block;color:var(--g);font-weight:800;font-size:14px}
-.price-s .ptab .hl{border-color:var(--g);background:#ecfbf1}.price-s .ptab .hl:before{content:"mais escolhido por AEE";position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:var(--g);color:#fff;font:900 11px Archivo;padding:3px 9px;border-radius:99px;white-space:nowrap}
+.price-s .ptab .hl{border-color:var(--g);background:#ecfbf1}.price-s .ptab .hl:before{content:"melhor custo por aluno";position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:var(--g);color:#fff;font:900 11px Archivo;padding:3px 9px;border-radius:99px;white-space:nowrap}
 .price-s .extras{display:grid;gap:8px;margin-top:12px;text-align:left}
 .price-s .extras div{background:#fffbea;border:2px dashed #e6c74a;border-radius:14px;padding:12px 14px}.price-s .extras b{display:block;font-size:17px}.price-s .extras span{color:var(--mut);font-size:15px}
 #gerar{background:linear-gradient(180deg,#0b5f66,#084b51)}
@@ -198,6 +198,30 @@ body{background:#f4f8f8}
 .area{background:#fbfdfd}
 .steps i{height:8px}.steps i.on{background:linear-gradient(90deg,#16a34a,#22c55e)}
 .faq details{transition:box-shadow .2s}.faq details[open]{box-shadow:0 6px 16px rgba(0,0,0,.06)}
+
+/* questionário de tocar */
+.gbs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.gbs .gb{border:2px solid #cddcde;background:#fbfdfd;border-radius:14px;padding:13px 6px;font:800 16px/1.2 "Nunito Sans";color:var(--ink);cursor:pointer;min-height:54px}
+.gbs.multi{grid-template-columns:1fr 1fr}
+.gbs .gb.sel{border-color:var(--g);background:#ecfbf1;color:#0f5f2c}.gbs.multi .gb.sel:before{content:"✓ "}
+.ops{display:grid;gap:9px}
+.ops .op{text-align:left;border:2px solid #cddcde;background:#fbfdfd;border-radius:14px;padding:15px 14px 15px 48px;font:800 17px/1.3 "Nunito Sans";color:var(--ink);cursor:pointer;position:relative}
+.ops .op:before{content:"";position:absolute;left:14px;top:50%;margin-top:-11px;width:22px;height:22px;border-radius:50%;border:2px solid #b8cdd0;background:#fff}
+.ops .op:nth-child(1):before{border-color:#e0442e}.ops .op:nth-child(2):before{border-color:#f59e0b}.ops .op:nth-child(3):before{border-color:#3b9fd8}.ops .op:nth-child(4):before{border-color:#16a34a}
+.ops .op.sel{border-color:var(--g);background:#ecfbf1}.ops .op.sel:before{background:var(--g);border-color:var(--g);box-shadow:inset 0 0 0 4px #fff}
+.ops .op span{display:block;font-weight:700;font-size:14px;color:var(--mut)}
+.rw{border:2px solid var(--line);border-radius:14px;padding:12px;margin-top:10px;background:#fbfdfd}.rw>b{display:block;font:900 17px Archivo;color:var(--t);margin-bottom:8px}
+.seg4{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+.seg4 button{border:2px solid #d5e2e3;background:#fff;border-radius:10px;padding:8px 2px;font:800 12px/1.15 "Nunito Sans";color:var(--mut);cursor:pointer;min-height:46px}
+.seg4 button.on{color:#fff;border-color:transparent}.seg4 .l0.on{background:#e0442e}.seg4 .l1.on{background:#f59e0b}.seg4 .l2.on{background:#3b9fd8}.seg4 .l3.on{background:#16a34a}
+.legend3{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:13px;color:var(--mut);margin-bottom:4px}.legend3 i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+.sub2{font:900 15px Archivo;color:var(--t);margin:12px 0 6px}
+.opc2{margin-top:12px;border:2px dashed var(--line);border-radius:14px;padding:12px}.opc2 summary{cursor:pointer;font-weight:800}.opc2 summary span{color:var(--mut);font-weight:700}
+.resumo .nv{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}.resumo .nv span{font-size:13px;color:#fff;border-radius:99px;padding:3px 9px}
+.resumo .nv .l0{background:#e0442e}.resumo .nv .l1{background:#f59e0b}.resumo .nv .l2{background:#3b9fd8}.resumo .nv .l3{background:#16a34a}
+.row2>div{min-width:0}input,select,textarea{min-width:0;max-width:100%}
+.qq{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:8px}.qq button{border:2px solid var(--t2);background:#fff;color:var(--t);border-radius:10px;padding:9px 0;font:900 16px Archivo;cursor:pointer}.qq button.on{background:var(--t);color:#fff}
+.qtd2{background:var(--tl);border-radius:14px;padding:0 0 10px;margin-top:12px}.qtd2 .qtd{margin-top:0}.qtd2 .qq{padding:0 10px}
 </style>
 </head>
 <body>
@@ -207,7 +231,7 @@ body{background:#f4f8f8}
 <header class="hero"><div class="w">
  <div class="kick">Para professora regente, AEE e psicopedagoga</div>
  <h1>O PEI <em>do seu aluno</em> pronto para assinar, em PDF e Word</h1>
- <p class="sub">Você marca a avaliação inicial e conta o que observa. O sistema monta o Plano Educacional Individualizado completo, feito para aquele estudante.</p>
+ <p class="sub">Você responde 10 perguntas só de tocar, sobre como o aluno está hoje. O sistema monta o Plano Educacional Individualizado completo, feito para aquele estudante.</p>
  <div class="mock" aria-hidden="true"><div class="pg p3"><div class="pgh"><span>PEI</span><i></i></div><b class="ps">100 atividades</b><div class="atv"><i>🦕</i><span><b>Caça às sílabas</b><s></s></span></div><div class="atv"><i>🧩</i><span><b>Quebra-cabeça do nome</b><s></s></span></div><div class="atv"><i>⏱️</i><span><b>Desafio do timer</b><s></s></span></div><b class="ps">Assinaturas</b><div class="sig"><s></s><s></s></div></div><div class="pg p2"><div class="pgh"><span>PEI</span><i></i></div><b class="ps">3. Objetivos</b><div class="obj"><em>Manter a atenção por 10 min</em><em>4 de 5 aulas</em><em>☐ ☐ ☑</em></div><div class="obj"><em>Usar o cartão de pausa</em><em>3x por semana</em><em>☐ ☑ ☐</em></div><div class="obj"><em>Ler sílabas simples</em><em>15 de 20</em><em>☑ ☐ ☐</em></div><b class="ps">Estratégias</b><s></s><s class="sh"></s></div><div class="pg p1"><div class="pgh"><span>PEI</span><i></i></div><b class="pt">PLANO EDUCACIONAL INDIVIDUALIZADO</b><div class="tbl"><em>Estudante</em><em>J. P. S. · 7 anos</em><em>Etapa</em><em>2º ano · Manhã</em><em>Condição</em><em>TEA (laudo)</em><em>AEE</em><em>2x por semana</em></div><b class="ps">Perfil do estudante</b><s></s><s></s><s class="sh"></s><b class="ps">Avaliação inicial</b><div class="lv"><i class="l3"></i><i class="l2"></i><i class="l1"></i><i class="l2"></i><i class="l0"></i><i class="l1"></i></div></div><span class="tag t1">PDF</span><span class="tag t2">Word</span><span class="stamp">feito para ESTE aluno</span></div>
  <div class="chips3"><span>✓ Objetivos com critério e prazo</span><span>✓ Pronto em ~1 minuto</span><span>✓ Prévia grátis</span></div>
  <a class="btn y" href="#gerar" data-go>Montar o PEI do meu aluno<small>a partir de R$ 14,90 · veja a prévia antes de pagar</small></a>
@@ -226,7 +250,7 @@ body{background:#f4f8f8}
 <section class="how"><div class="w">
  <h2>Como funciona</h2>
  <div class="steps3">
-  <div class="st"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 3h6v3H9z"/><path d="M7 5H5v16h14V5h-2"/><path d="M8 12l2 2 4-4M8 17h8"/></svg></div><b>1. Você avalia</b><span>Marca como o aluno está em 24 itens e conta o que observa. Leva uns 10 minutos.</span></div>
+  <div class="st"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 3h6v3H9z"/><path d="M7 5H5v16h14V5h-2"/><path d="M8 12l2 2 4-4M8 17h8"/></svg></div><b>1. Você avalia</b><span>Responde 10 perguntas só de tocar, sobre como o aluno está hoje. Leva uns 2 minutos.</span></div>
   <div class="st"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg></div><b>2. O PEI fica pronto</b><span>Objetivos por área, estratégias, adaptações e revisão. Você vê a prévia grátis.</span></div>
   <div class="st"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 19h14"/></svg></div><b>3. Paga e baixa</b><span>Pix aqui na página. Caiu, você baixa em PDF e em Word na hora.</span></div>
  </div>
@@ -254,89 +278,34 @@ body{background:#f4f8f8}
 </div></section>
 <section id="gerar"><div class="w">
  <h2 style="color:#fff">Monte o PEI <em style="color:var(--ink)">agora</em></h2>
- <p class="lead">7 etapas rápidas, uns 10 minutos. A prévia sai na hora e é grátis.</p>
+ <p class="lead">10 perguntas só de tocar, uns 2 minutos. A prévia sai na hora e é grátis.</p>
  <div class="card" id="wiz">
   <div class="credbox" id="credbox" hidden>✓ Pedido pago. Monte agora o PEI do <b>próximo aluno</b>: é só responder de novo.</div>
-  <div class="stepinfo"><span id="stepn">Etapa 1 de 7</span><span id="stepname">Identificação</span></div>
-  <div class="steps" id="steps"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-
-  <div class="q on" data-q="1" data-name="Identificação">
-   <h3><span class="qi">🪪</span>Identificação</h3>
-   <p class="h">Use só as iniciais. O nome completo você coloca depois, no Word.</p>
-   <div class="row2"><div><label class="f">Iniciais do estudante</label><input id="ini" maxlength="12" placeholder="J. P. S." autocomplete="off"></div><div><label class="f">Idade</label><input id="idade" inputmode="numeric" maxlength="2" placeholder="7"></div></div>
-   <div class="row2"><div><label class="f">Ano / etapa</label><select id="etapa"><option>Educação Infantil</option><option>1º ano</option><option selected>2º ano</option><option>3º ano</option><option>4º ano</option><option>5º ano</option><option>6º ano</option><option>7º ano</option><option>8º ano</option><option>9º ano</option><option>Ensino Médio</option><option>EJA</option></select></div>
-   <div><label class="f">Turno</label><select id="turno"><option>Manhã</option><option>Tarde</option><option>Integral</option><option>Noite</option></select></div></div>
-   <label class="f">Escola <span class="opc">(opcional)</span></label><input id="escola" maxlength="100" placeholder="EM Monteiro Lobato">
-   <label class="f">Quem está elaborando</label>
-   <select id="papel"><option>Professora regente</option><option selected>Professora do AEE</option><option>Psicopedagoga</option><option>Coordenação pedagógica</option><option>Profissional de apoio</option></select>
-   <div class="row2"><div><label class="f">Vigência</label><select id="periodo"><option>Bimestre</option><option>Trimestre</option><option selected>Semestre</option><option>Ano letivo</option></select></div><div><label class="f">Início</label><input id="inicio" type="date"></div></div>
-   <button class="btn" type="button" data-next>Continuar</button><div class="err"></div>
-  </div>
-
-  <div class="q" data-q="2" data-name="Condição e apoios">
-   <h3><span class="qi">🤝</span>Condição e apoios</h3>
-   <p class="h">Conforme laudo ou o que a família informou. Pode marcar mais de uma.</p>
-   <div class="chips" id="cond" data-multi>
-    <button class="chip" type="button">TEA (autismo)</button><button class="chip" type="button">TDAH</button><button class="chip" type="button">Deficiência intelectual</button><button class="chip" type="button">Dislexia</button><button class="chip" type="button">Discalculia</button><button class="chip" type="button">Deficiência física</button><button class="chip" type="button">Deficiência visual</button><button class="chip" type="button">Deficiência auditiva / surdez</button><button class="chip" type="button">Síndrome de Down</button><button class="chip" type="button">Altas habilidades</button><button class="chip" type="button">Sem laudo, em observação</button>
-   </div>
-   <label class="f">Documento</label>
-   <select id="documento"><option>Laudo médico</option><option>Relatório de outro profissional</option><option>Em investigação</option><option>Informação da família</option><option>Nenhum ainda</option></select>
-   <div class="row2"><div><label class="f">Frequenta o AEE?</label><select id="aee"><option>Não frequenta</option><option>1x por semana</option><option selected>2x por semana</option><option>3x ou mais por semana</option></select></div>
-   <div><label class="f">Profissional de apoio em sala?</label><select id="apoio"><option value="sim">Sim</option><option value="nao" selected>Não</option></select></div></div>
-   <label class="f">Atendimentos fora da escola <span class="opc">(se souber)</span></label>
-   <div class="chips" id="terap" data-multi><button class="chip" type="button">Fonoaudiologia</button><button class="chip" type="button">Terapia ocupacional</button><button class="chip" type="button">Psicologia</button><button class="chip" type="button">Psicopedagogia</button><button class="chip" type="button">Fisioterapia</button><button class="chip" type="button">Neuropediatria</button><button class="chip" type="button">Psiquiatria infantil</button></div>
-   <label class="f">Cuidados de rotina na escola <span class="opc">(opcional)</span></label>
-   <input id="cuidados" maxlength="300" placeholder="Ex.: usa abafador de som; precisa de ajuda no lanche">
-   <button class="btn" type="button" data-next>Continuar</button><button class="back" type="button" data-back>← voltar</button><div class="err"></div>
-  </div>
-
-  <div class="q" data-q="3" data-name="Avaliação inicial (1/2)">
-   <h3><span class="qi">📋</span>Avaliação pedagógica inicial</h3>
-   <p class="h">Como o estudante está hoje em cada item. Pule o que você ainda não observou.</p>
-   <div class="legend2"><span><i class="l0"></i><b>Não realiza</b><small>ainda não faz</small></span><span><i class="l1"></i><b>Muito apoio</b><small>faz com ajuda em quase tudo</small></span><span><i class="l2"></i><b>Pouco apoio</b><small>faz com uma dica ou lembrete</small></span><span><i class="l3"></i><b>Sozinho</b><small>faz sem ajuda</small></span></div>
-   <div id="av1"></div>
-   <button class="btn" type="button" data-next>Continuar</button><button class="back" type="button" data-back>← voltar</button><div class="err"></div>
-  </div>
-
-  <div class="q" data-q="4" data-name="Avaliação inicial (2/2)">
-   <h3><span class="qi">📋</span>Avaliação pedagógica inicial</h3>
-   <p class="h">Mais 4 áreas. Pule o que você ainda não observou.</p>
-   <div class="legend2"><span><i class="l0"></i><b>Não realiza</b><small>ainda não faz</small></span><span><i class="l1"></i><b>Muito apoio</b><small>faz com ajuda em quase tudo</small></span><span><i class="l2"></i><b>Pouco apoio</b><small>faz com uma dica ou lembrete</small></span><span><i class="l3"></i><b>Sozinho</b><small>faz sem ajuda</small></span></div>
-   <div id="av2"></div>
-   <button class="btn" type="button" data-next>Continuar</button><button class="back" type="button" data-back>← voltar</button><div class="err"></div>
-  </div>
-
-  <div class="q" data-q="5" data-name="Observações">
-   <h3><span class="qi">👀</span>O que você observa</h3>
-   <label class="f">Potencialidades: o que ele faz bem</label>
-   <textarea id="pot" maxlength="700" placeholder="Ex.: ótima memória visual; sabe o nome de vários dinossauros; capricha no desenho"></textarea>
-   <label class="f">Como as dificuldades aparecem na sala</label>
-   <textarea id="dif" maxlength="700" placeholder="Ex.: se desorganiza com barulho e sai da sala; não termina atividade longa; ainda não junta sílabas"></textarea>
-   <label class="f">Barreiras que você percebe</label>
-   <div class="chips" id="barr" data-multi><button class="chip" type="button">Comunicacionais</button><button class="chip" type="button">Pedagógicas</button><button class="chip" type="button">Sensoriais</button><button class="chip" type="button">Atitudinais</button><button class="chip" type="button">Arquitetônicas</button><button class="chip" type="button">Tecnológicas</button></div>
-   <button class="btn" type="button" data-next>Continuar</button><button class="back" type="button" data-back>← voltar</button><div class="err"></div>
-  </div>
-
-  <div class="q" data-q="6" data-name="Estratégias e interesses">
-   <h3><span class="qi">💡</span>O que funciona com ele</h3>
-   <div class="chips" id="estr" data-multi>
-    <button class="chip" type="button">Rotina visual</button><button class="chip" type="button">Atividade curta e dividida</button><button class="chip" type="button">Material concreto</button><button class="chip" type="button">Elogio imediato</button><button class="chip" type="button">Sentar perto da professora</button><button class="chip" type="button">Antecipar mudanças</button><button class="chip" type="button">Usar o tema que ele gosta</button><button class="chip" type="button">Pausas combinadas</button><button class="chip" type="button">Comunicação por imagens</button><button class="chip" type="button">Tempo extra</button>
-   </div>
-   <label class="f">Interesses do estudante</label><input id="inter" maxlength="300" placeholder="Ex.: dinossauros, carros, músicas infantis">
-   <label class="f">O que evitar</label><input id="evitar" maxlength="300" placeholder="Ex.: gritos, mudança de sala sem aviso">
-   <label class="f">Família <span class="opc">(opcional)</span></label><input id="familia" maxlength="400" placeholder="Ex.: mãe participa e quer foco na leitura">
-   <button class="btn" type="button" data-next>Continuar</button><button class="back" type="button" data-back>← voltar</button><div class="err"></div>
-  </div>
-
-  <div class="q" data-q="7" data-name="Conferir">
-   <h3><span class="qi">✅</span>Conferir e montar</h3>
-   <div id="resumo" class="resumo"></div>
-   <div class="priv">🔒 Não pedimos o nome do estudante. O PEI fica guardado só para você abrir pelo seu link, por 45 dias.</div>
-   <button class="btn" type="button" id="goPEI">Montar o PEI</button><button class="back" type="button" data-back>← voltar e mudar</button><div class="err"></div>
-  </div>
-
-  <div class="q" data-q="8"><div class="load"><i class="spin"></i><b id="ldm">Lendo a sua avaliação...</b><span>leva cerca de 1 minuto, não feche a página</span></div></div>
-  <div class="q pv" data-q="9" id="prev"></div>
+  <div class="stepinfo"><span id="stepn">Pergunta 1 de 10</span><span id="stepname">Etapa</span></div>
+  <div class="steps" id="steps"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="q on" data-q="1" data-name="Etapa"><h3><span class="qi">🏫</span>Em que ano o aluno está?</h3><p class="h">Toque em uma opção.</p><div class="gbs one" data-key="etapa"><button type="button" class="gb" data-v="Educação Infantil">Educação Infantil</button><button type="button" class="gb" data-v="1º ano">1º ano</button><button type="button" class="gb" data-v="2º ano">2º ano</button><button type="button" class="gb" data-v="3º ano">3º ano</button><button type="button" class="gb" data-v="4º ano">4º ano</button><button type="button" class="gb" data-v="5º ano">5º ano</button><button type="button" class="gb" data-v="6º ano">6º ano</button><button type="button" class="gb" data-v="7º ano">7º ano</button><button type="button" class="gb" data-v="8º ano">8º ano</button><button type="button" class="gb" data-v="9º ano">9º ano</button><button type="button" class="gb" data-v="Ensino Médio">Ensino Médio</button><button type="button" class="gb" data-v="EJA">EJA</button></div><button class="back" type="button" data-back>← voltar</button><div class="err"></div></div>
+<div class="q" data-q="2" data-name="Idade"><h3><span class="qi">🎂</span>Quantos anos ele tem?</h3><p class="h">Toque em uma opção.</p><div class="gbs one" data-key="idade"><button type="button" class="gb" data-v="3">3</button><button type="button" class="gb" data-v="4">4</button><button type="button" class="gb" data-v="5">5</button><button type="button" class="gb" data-v="6">6</button><button type="button" class="gb" data-v="7">7</button><button type="button" class="gb" data-v="8">8</button><button type="button" class="gb" data-v="9">9</button><button type="button" class="gb" data-v="10">10</button><button type="button" class="gb" data-v="11">11</button><button type="button" class="gb" data-v="12">12</button><button type="button" class="gb" data-v="13">13</button><button type="button" class="gb" data-v="14">14</button><button type="button" class="gb" data-v="15">15</button><button type="button" class="gb" data-v="16">16</button><button type="button" class="gb" data-v="17">17</button><button type="button" class="gb" data-v="18">18 ou mais</button></div><button class="back" type="button" data-back>← voltar</button><div class="err"></div></div>
+<div class="q" data-q="3" data-name="Condição"><h3><span class="qi">🩺</span>Qual a condição informada?</h3><p class="h">Pelo laudo ou pelo que a família contou. Pode marcar mais de uma.</p><div class="gbs multi" data-key="condicao"><button type="button" class="gb" data-v="TEA (autismo)">TEA (autismo)</button><button type="button" class="gb" data-v="TDAH">TDAH</button><button type="button" class="gb" data-v="Deficiência intelectual">Deficiência intelectual</button><button type="button" class="gb" data-v="Dislexia">Dislexia</button><button type="button" class="gb" data-v="Discalculia">Discalculia</button><button type="button" class="gb" data-v="Síndrome de Down">Síndrome de Down</button><button type="button" class="gb" data-v="Deficiência física">Deficiência física</button><button type="button" class="gb" data-v="Deficiência visual">Deficiência visual</button><button type="button" class="gb" data-v="Deficiência auditiva / surdez">Deficiência auditiva / surdez</button><button type="button" class="gb" data-v="Altas habilidades">Altas habilidades</button><button type="button" class="gb" data-v="Sem laudo, em observação">Sem laudo, em observação</button></div><button class="btn" type="button" data-next>Continuar</button><button class="back" type="button" data-back>← voltar</button><div class="err"></div></div>
+<div class="q" data-q="4" data-name="Apoios"><h3><span class="qi">🤝</span>Que apoios ele já tem?</h3><p class="h">Pode marcar mais de uma.</p><div class="gbs multi" data-key="apoios"><button type="button" class="gb" data-v="AEE 1x por semana">AEE 1x por semana</button><button type="button" class="gb" data-v="AEE 2x ou mais por semana">AEE 2x ou mais por semana</button><button type="button" class="gb" data-v="Profissional de apoio em sala">Profissional de apoio em sala</button><button type="button" class="gb" data-v="Fonoaudiologia">Fonoaudiologia</button><button type="button" class="gb" data-v="Terapia ocupacional">Terapia ocupacional</button><button type="button" class="gb" data-v="Psicologia">Psicologia</button><button type="button" class="gb" data-v="Psicopedagogia">Psicopedagogia</button><button type="button" class="gb" data-v="Nenhum apoio ainda">Nenhum apoio ainda</button></div><button class="btn" type="button" data-next>Continuar</button><button class="back" type="button" data-back>← voltar</button><div class="err"></div></div>
+<div class="q" data-q="5" data-name="Comunicação"><h3><span class="qi">💬</span>Como ele se comunica?</h3><p class="h">Escolha a que mais parece com ele hoje.</p><div class="ops one" data-key="comunicacao"><button type="button" class="op" data-v="0"><b>Ainda não consegue pedir o que precisa</b></button><button type="button" class="op" data-v="1"><b>Usa gestos, aponta ou precisa de muita ajuda</b></button><button type="button" class="op" data-v="2"><b>Se comunica, mas precisa de ajuda para ser entendido</b></button><button type="button" class="op" data-v="3"><b>Se comunica bem, sem ajuda</b></button></div><button class="back" type="button" data-back>← voltar</button><div class="err"></div></div>
+<div class="q" data-q="6" data-name="Interação social"><h3><span class="qi">🧑‍🤝‍🧑</span>Como ele se relaciona com os colegas?</h3><p class="h">Escolha a que mais parece com ele hoje.</p><div class="ops one" data-key="social"><button type="button" class="op" data-v="0"><b>Fica isolado, quase não interage</b></button><button type="button" class="op" data-v="1"><b>Interage só com um adulto ou com muita mediação</b></button><button type="button" class="op" data-v="2"><b>Interage com 1 ou 2 colegas, às vezes com conflito</b></button><button type="button" class="op" data-v="3"><b>Interage e participa do grupo</b></button></div><button class="back" type="button" data-back>← voltar</button><div class="err"></div></div>
+<div class="q" data-q="7" data-name="Atenção"><h3><span class="qi">🎯</span>Como está a atenção nas atividades?</h3><p class="h">Escolha a que mais parece com ele hoje.</p><div class="ops one" data-key="atencao"><button type="button" class="op" data-v="0"><b>Não consegue ficar na atividade</b></button><button type="button" class="op" data-v="1"><b>Fica poucos minutos, com muita ajuda</b></button><button type="button" class="op" data-v="2"><b>Fica na atividade com lembretes</b></button><button type="button" class="op" data-v="3"><b>Mantém a atenção e termina sozinho</b></button></div><button class="back" type="button" data-back>← voltar</button><div class="err"></div></div>
+<div class="q" data-q="8" data-name="Comportamento e autonomia"><h3><span class="qi">🧘</span>Comportamento e autonomia</h3><p class="h">Toque no nível de cada item.</p><div class="legend3"><span><i class="l0"></i>Não realiza: ainda não faz</span><span><i class="l1"></i>Muito apoio: ajuda em quase tudo</span><span><i class="l2"></i>Pouco apoio: uma dica basta</span><span><i class="l3"></i>Sozinho: sem ajuda</span></div><div class="rw"><b>Lida com frustração e regras</b><div class="seg4" data-area="regulacao"><button type="button" class="l0" data-n="0">Não realiza</button><button type="button" class="l1" data-n="1">Muito apoio</button><button type="button" class="l2" data-n="2">Pouco apoio</button><button type="button" class="l3" data-n="3">Sozinho</button></div></div><div class="rw"><b>Cuida das próprias coisas e da rotina</b><div class="seg4" data-area="autonomia"><button type="button" class="l0" data-n="0">Não realiza</button><button type="button" class="l1" data-n="1">Muito apoio</button><button type="button" class="l2" data-n="2">Pouco apoio</button><button type="button" class="l3" data-n="3">Sozinho</button></div></div><button class="btn" type="button" data-next>Continuar</button><button class="back" type="button" data-back>← voltar</button><div class="err"></div></div>
+<div class="q" data-q="9" data-name="Aprendizagem"><h3><span class="qi">📚</span>Aprendizagem</h3><p class="h">Toque no nível de cada item. Pule o que não se aplica.</p><div class="legend3"><span><i class="l0"></i>Não realiza: ainda não faz</span><span><i class="l1"></i>Muito apoio: ajuda em quase tudo</span><span><i class="l2"></i>Pouco apoio: uma dica basta</span><span><i class="l3"></i>Sozinho: sem ajuda</span></div><div class="rw"><b>Leitura e escrita</b><div class="seg4" data-area="leitura"><button type="button" class="l0" data-n="0">Não realiza</button><button type="button" class="l1" data-n="1">Muito apoio</button><button type="button" class="l2" data-n="2">Pouco apoio</button><button type="button" class="l3" data-n="3">Sozinho</button></div></div><div class="rw"><b>Matemática</b><div class="seg4" data-area="matematica"><button type="button" class="l0" data-n="0">Não realiza</button><button type="button" class="l1" data-n="1">Muito apoio</button><button type="button" class="l2" data-n="2">Pouco apoio</button><button type="button" class="l3" data-n="3">Sozinho</button></div></div><div class="rw"><b>Coordenação motora (lápis, tesoura)</b><div class="seg4" data-area="motora"><button type="button" class="l0" data-n="0">Não realiza</button><button type="button" class="l1" data-n="1">Muito apoio</button><button type="button" class="l2" data-n="2">Pouco apoio</button><button type="button" class="l3" data-n="3">Sozinho</button></div></div><button class="btn" type="button" data-next>Continuar</button><button class="back" type="button" data-back>← voltar</button><div class="err"></div></div>
+<div class="q" data-q="10" data-name="O que ajuda"><h3><span class="qi">💡</span>O que ajuda e o que ele gosta</h3><p class="h">Pode marcar mais de uma em cada parte. Isso deixa as estratégias e as atividades com a cara dele.</p>
+<p class="sub2">O que ajuda</p><div class="gbs multi" data-key="estrategias"><button type="button" class="gb" data-v="Rotina visual">Rotina visual</button><button type="button" class="gb" data-v="Atividade curta e dividida">Atividade curta e dividida</button><button type="button" class="gb" data-v="Material concreto">Material concreto</button><button type="button" class="gb" data-v="Elogio na hora">Elogio na hora</button><button type="button" class="gb" data-v="Sentar perto da professora">Sentar perto da professora</button><button type="button" class="gb" data-v="Antecipar mudanças">Antecipar mudanças</button><button type="button" class="gb" data-v="Pausas combinadas">Pausas combinadas</button><button type="button" class="gb" data-v="Comunicação por imagens">Comunicação por imagens</button><button type="button" class="gb" data-v="Tempo extra">Tempo extra</button></div>
+<p class="sub2">Do que ele gosta</p><div class="gbs multi" data-key="interesses"><button type="button" class="gb" data-v="Desenho">Desenho</button><button type="button" class="gb" data-v="Música">Música</button><button type="button" class="gb" data-v="Jogos">Jogos</button><button type="button" class="gb" data-v="Tablet e celular">Tablet e celular</button><button type="button" class="gb" data-v="Animais">Animais</button><button type="button" class="gb" data-v="Dinossauros">Dinossauros</button><button type="button" class="gb" data-v="Carros">Carros</button><button type="button" class="gb" data-v="Futebol">Futebol</button><button type="button" class="gb" data-v="Histórias">Histórias</button><button type="button" class="gb" data-v="Massinha">Massinha</button></div>
+<button class="btn" type="button" data-next>Continuar</button><button class="back" type="button" data-back>← voltar</button><div class="err"></div></div>
+<div class="q" data-q="11" data-name="Conferir"><h3><span class="qi">✅</span>Tudo certo?</h3>
+<div id="resumo" class="resumo"></div>
+<div class="row2"><div><label class="f">Vigência</label><select id="periodo"><option>Bimestre</option><option>Trimestre</option><option selected>Semestre</option><option>Ano letivo</option></select></div><div><label class="f">Quem elabora</label><select id="papel"><option>Professora regente</option><option selected>Professora do AEE</option><option>Psicopedagoga</option><option>Coordenação pedagógica</option><option>Profissional de apoio</option></select></div></div>
+<details class="opc2"><summary>Quer colocar as iniciais ou acrescentar algo? <span>(opcional)</span></summary>
+<label class="f">Iniciais do aluno</label><input id="ini" maxlength="12" placeholder="J. P. S." autocomplete="off">
+<label class="f">Algo mais sobre ele</label><textarea id="obs" maxlength="600" placeholder="Ex.: se desorganiza com barulho; adora desenhar"></textarea></details>
+<div class="priv">🔒 Não pedimos o nome do aluno. O PEI fica só no seu link, por 45 dias.</div>
+<button class="btn" type="button" id="goPEI">Montar o PEI</button><button class="back" type="button" data-back>← voltar</button><div class="err"></div></div>
+<div class="q" data-q="12"><div class="load"><i class="spin"></i><b id="ldm">Lendo as suas respostas...</b><span>leva cerca de 1 minuto, não feche a página</span></div></div>
+<div class="q pv" data-q="13" id="prev"></div>
  </div>
 </div></section>
 
@@ -357,7 +326,7 @@ body{background:#f4f8f8}
 <div class="pxm" id="pxm" role="dialog" aria-modal="true"><div class="pxb">
  <div class="pxh"><b>Liberar o PEI completo</b><button class="pxx" type="button" data-close aria-label="Fechar">×</button></div>
  <form id="pxf" novalidate>
-  <div class="qtd"><div><b>Quantos alunos?</b><span>1º R$ 14,90 · cada um a mais R$ 2,50</span></div><div class="stp"><button type="button" id="qmenos" aria-label="Menos">−</button><b id="qn">1</b><button type="button" id="qmais" aria-label="Mais">+</button></div></div>
+  <div class="qtd2"><div class="qtd"><div><b>Quantos alunos?</b><span>1º R$ 14,90 · cada um a mais R$ 2,50</span></div><div class="stp"><button type="button" id="qmenos" aria-label="Menos">−</button><b id="qn">1</b><button type="button" id="qmais" aria-label="Mais">+</button></div></div><div class="qq" id="qtdq"><button type="button" data-q="1">1</button><button type="button" data-q="2">2</button><button type="button" data-q="3">3</button><button type="button" data-q="5">5</button><button type="button" data-q="10">10</button><button type="button" data-q="15">15</button><button type="button" data-q="20">20</button></div></div>
   <label class="f">Seu nome e sobrenome</label><input id="pxn" autocomplete="name">
   <label class="f">WhatsApp com DDD</label><input id="pxw" type="tel" inputmode="tel" placeholder="(00) 00000-0000">
   <label class="f">E-mail <span class="opc">(para receber o link)</span></label><input id="pxe" type="email" autocomplete="email" placeholder="opcional">
@@ -390,57 +359,52 @@ let mi=-1;const bar=i=>{if(i===mi)return;mi=i;const t=$('bart');t.style.opacity=
 const inView=el=>{const r=el.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0};
 addEventListener('scroll',()=>{const p=scrollY/(document.body.scrollHeight-innerHeight||1);bar(p<.12?0:p<.35?1:p<.65?2:3);$('sticky').classList.toggle('on',scrollY>700&&!inView($('gerar')))},{passive:true});
 document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>hit('pei_form')));
-// avaliação inicial (mesmos indicadores do servidor)
-const AREAS=[['comunicacao','Comunicação e linguagem',['Expressa necessidades e desejos','Compreende comandos simples','Relata fatos do dia a dia']],
- ['social','Interação social',['Interage com colegas','Respeita a vez e as regras','Participa de atividades em grupo']],
- ['atencao','Atenção e funções executivas',['Mantém a atenção na atividade','Conclui tarefas iniciadas','Lida com mudanças na rotina']],
- ['leitura','Leitura e escrita',['Reconhece letras e o próprio nome','Lê palavras e frases','Escreve palavras e frases']],
- ['matematica','Raciocínio lógico-matemático',['Relaciona número e quantidade','Resolve operações simples','Resolve problemas do cotidiano']],
- ['autonomia','Autonomia e vida diária',['Organiza o próprio material','Alimenta-se e usa o banheiro sozinho','Segue a rotina da sala']],
- ['regulacao','Comportamento e regulação emocional',['Tolera frustrações','Pede ajuda ou pausa quando precisa','Retorna à atividade após crise']],
- ['motora','Coordenação motora',['Segura o lápis e faz traçados','Recorta e cola','Equilíbrio e coordenação ampla']]];
-const AV={};AREAS.forEach(([k])=>AV[k]=[-1,-1,-1]);
-const lv=['Não realiza','Muito apoio','Pouco apoio','Sozinho'];
-const areaHtml=([k,nome,inds])=>`<div class="area"><div class="an">${nome}</div>${inds.map((ind,i)=>`<div class="ind"><span>${ind}</span><div class="seg" data-k="${k}" data-i="${i}">${lv.map((l,n)=>`<button type="button" class="l${n}" data-n="${n}" aria-label="${l}">${l}</button>`).join('')}</div></div>`).join('')}</div>`;
-$('av1').innerHTML=AREAS.slice(0,4).map(areaHtml).join('');$('av2').innerHTML=AREAS.slice(4).map(areaHtml).join('');
-document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{const s=b.parentNode,n=+b.dataset.n,k=s.dataset.k,i=+s.dataset.i;
- AV[k][i]=AV[k][i]===n?-1:n;s.querySelectorAll('button').forEach(x=>x.classList.toggle('on',+x.dataset.n===AV[k][i]))});
-// chips e passos
-document.querySelectorAll('[data-multi] .chip').forEach(c=>c.onclick=()=>{c.classList.toggle('sel');if(c.textContent.startsWith('Sem laudo')&&c.classList.contains('sel'))$('documento').value='Em investigação'});
-const sel=id=>[...document.querySelectorAll('#'+id+' .chip.sel')].map(c=>c.textContent);
-const d0=new Date();$('inicio').value=d0.toISOString().slice(0,10);
-let step=1;const S={};const TOT=7;
-const go=n=>{step=n;document.querySelectorAll('.q').forEach(x=>x.classList.toggle('on',+x.dataset.q===n));
+// ---------- questionário: 10 perguntas só de tocar ----------
+const TOT=10;const S={etapa:'',idade:0,condicao:[],apoios:[],estrategias:[],interesses:[]};const LV={};
+let step=1;
+const go=n=>{step=n;document.querySelectorAll('#wiz .q').forEach(x=>x.classList.toggle('on',+x.dataset.q===n));
  document.querySelectorAll('#steps i').forEach((x,i)=>x.classList.toggle('on',i<Math.min(n,TOT)));
- const cur=document.querySelector('.q.on');$('stepn').textContent=n<=TOT?`Etapa ${n} de ${TOT}`:'Pronto';$('stepname').textContent=cur.dataset.name||'';
+ const cur=document.querySelector('#wiz .q.on');$('stepn').textContent=n<=TOT?`Pergunta ${n} de ${TOT}`:n===11?'Última etapa':'Pronto';$('stepname').textContent=(cur&&cur.dataset.name)||'';
  $('wiz').scrollIntoView({behavior:'smooth',block:'start'})};
-const err=t=>{const e=document.querySelector('.q.on .err');if(e)e.textContent=t||''};
-const words=s=>(String(s).trim().match(/\S+/g)||[]).length;
-const iniOk=s=>/^[A-ZÀ-Ý](\.?\s?[A-ZÀ-Ý]){0,4}\.?$/.test(s);
-document.querySelectorAll('[data-back]').forEach(b=>b.onclick=()=>go(step-1));
-document.querySelectorAll('[data-next]').forEach(b=>b.onclick=()=>{err('');
- if(step===1){S.iniciais=$('ini').value.trim().toUpperCase();S.idade=parseInt($('idade').value,10);S.etapa=$('etapa').value;S.turno=$('turno').value;S.escola=$('escola').value.trim();S.papel=$('papel').value;S.periodo=$('periodo').value;S.inicio=$('inicio').value;
-  if(!iniOk(S.iniciais))return err('Use só as iniciais do estudante, por exemplo J. P. S.');if(!(S.idade>=2&&S.idade<=70))return err('Confira a idade.')}
- if(step===2){S.condicao=sel('cond');S.documento=$('documento').value;S.aee=$('aee').value;S.profApoio=$('apoio').value==='sim';S.terapias=sel('terap');S.cuidados=$('cuidados').value.trim();
-  if(!S.condicao.length)return err('Marque a condição informada, ou "Sem laudo, em observação".')}
- if(step===3){if(AREAS.slice(0,4).flatMap(([k])=>AV[k]).filter(x=>x>=0).length<4)return err('Marque pelo menos 4 itens nesta parte.')}
- if(step===4){if(Object.values(AV).flat().filter(x=>x>=0).length<8)return err('Marque pelo menos 8 itens no total.')}
- if(step===5){S.potencialidades=$('pot').value.trim();S.dificuldades=$('dif').value.trim();S.barreiras=sel('barr');
-  }
- if(step===6){S.estrategias=sel('estr');S.interesses=$('inter').value.trim();S.evitar=$('evitar').value.trim();S.familia=$('familia').value.trim();resumo()}
+const err=t=>{const e=document.querySelector('#wiz .q.on .err');if(e)e.textContent=t||''};
+document.querySelectorAll('#wiz [data-back]').forEach(b=>b.onclick=()=>go(Math.max(1,step-1)));
+// escolha única (etapa, idade): marca e passa sozinho
+document.querySelectorAll('.gbs.one').forEach(g=>g.querySelectorAll('.gb').forEach(b=>b.onclick=()=>{g.querySelectorAll('.gb').forEach(x=>x.classList.toggle('sel',x===b));S[g.dataset.key]=g.dataset.key==='idade'?parseInt(b.dataset.v,10):b.dataset.v;setTimeout(()=>go(step+1),220)}));
+// múltipla escolha
+document.querySelectorAll('.gbs.multi').forEach(g=>g.querySelectorAll('.gb').forEach(b=>b.onclick=()=>{b.classList.toggle('sel');
+ if(g.dataset.key==='apoios'&&b.dataset.v==='Nenhum apoio ainda'&&b.classList.contains('sel'))g.querySelectorAll('.gb').forEach(x=>{if(x!==b)x.classList.remove('sel')});
+ if(g.dataset.key==='apoios'&&b.dataset.v!=='Nenhum apoio ainda')g.querySelectorAll('.gb').forEach(x=>{if(x.dataset.v==='Nenhum apoio ainda')x.classList.remove('sel')});
+ if(g.dataset.key==='apoios'&&/^AEE/.test(b.dataset.v)&&b.classList.contains('sel'))g.querySelectorAll('.gb').forEach(x=>{if(x!==b&&/^AEE/.test(x.dataset.v))x.classList.remove('sel')});
+ S[g.dataset.key]=[...g.querySelectorAll('.gb.sel')].map(x=>x.dataset.v)}));
+// níveis de uma área (perguntas 5 a 7): passa sozinho
+document.querySelectorAll('.ops.one').forEach(g=>g.querySelectorAll('.op').forEach(b=>b.onclick=()=>{g.querySelectorAll('.op').forEach(x=>x.classList.toggle('sel',x===b));LV[g.dataset.key]=+b.dataset.v;setTimeout(()=>go(step+1),220)}));
+// linhas com 4 níveis (perguntas 8 e 9)
+document.querySelectorAll('.seg4').forEach(g=>g.querySelectorAll('button').forEach(b=>b.onclick=()=>{const n=+b.dataset.n,k=g.dataset.area;LV[k]=LV[k]===n?undefined:n;g.querySelectorAll('button').forEach(x=>x.classList.toggle('on',+x.dataset.n===LV[k]))}));
+document.querySelectorAll('#wiz [data-next]').forEach(b=>b.onclick=()=>{err('');
+ if(step===3&&!S.condicao.length)return err('Marque pelo menos uma opção.');
+ if(step===4&&!S.apoios.length)return err('Marque pelo menos uma opção (ou "Nenhum apoio ainda").');
+ if(step===10)resumo();
  go(step+1)});
-function resumo(){const n=Object.values(AV).flat().filter(x=>x>=0).length;
- $('resumo').innerHTML=`<div><b>${esc(S.iniciais)}</b> · ${S.idade} anos · ${esc(S.etapa)} · ${esc(S.turno)}</div><div>${esc(S.condicao.join(', '))} · ${esc(S.documento)}</div><div>AEE: ${esc(S.aee)} · Apoio em sala: ${S.profApoio?'sim':'não'}</div><div>Avaliação inicial: ${n} de 24 itens</div><div>Vigência: ${esc(S.periodo)} a partir de ${new Date(S.inicio+'T12:00').toLocaleDateString('pt-BR')}</div>`}
+const AREAS=['comunicacao','social','atencao','leitura','matematica','autonomia','regulacao','motora'];
+function montarS(){const a=S.apoios;const aval={};AREAS.forEach(k=>aval[k]=LV[k]===undefined?[-1,-1,-1]:[LV[k],LV[k],LV[k]]);
+ return {iniciais:$('ini').value.trim().toUpperCase(),idade:S.idade,etapa:S.etapa,turno:'',escola:'',papel:$('papel').value,periodo:$('periodo').value,inicio:new Date().toISOString().slice(0,10),
+  condicao:S.condicao,documento:'',aee:a.includes('AEE 1x por semana')?'1x por semana':a.includes('AEE 2x ou mais por semana')?'2x ou mais por semana':'Não frequenta',
+  profApoio:a.includes('Profissional de apoio em sala'),terapias:a.filter(x=>!/^AEE|Profissional|Nenhum/.test(x)),cuidados:'',avaliacao:aval,
+  potencialidades:'',dificuldades:'',barreiras:[],estrategias:S.estrategias,interesses:S.interesses.join(', '),evitar:'',familia:'',obs:$('obs').value.trim()}}
+function resumo(){const lab={comunicacao:'Comunicação',social:'Interação',atencao:'Atenção',regulacao:'Comportamento',autonomia:'Autonomia',leitura:'Leitura e escrita',matematica:'Matemática',motora:'Coordenação'};const nv=['não realiza','muito apoio','pouco apoio','sozinho'];
+ $('resumo').innerHTML=`<div><b>${esc(S.etapa)}</b> · ${S.idade} anos · ${esc(S.condicao.join(', '))}</div><div>${esc(S.apoios.join(', '))}</div><div class="nv">${AREAS.filter(k=>LV[k]!==undefined).map(k=>`<span class="l${LV[k]}">${lab[k]}: ${nv[LV[k]]}</span>`).join('')}</div>${S.interesses.length?`<div>Gosta de: ${esc(S.interesses.join(', '))}</div>`:''}`}
+const iniOk=s=>!s||/^[A-ZÀ-Ý](\.?\s?[A-ZÀ-Ý]){0,4}\.?$/.test(s);
 const post=async(path,body)=>{const r=await fetch(API+path,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'Algo deu errado. Tente de novo.');return j};
 let P=null;const CRED=(q.get('t')||'').replace(/[^a-zA-Z0-9]/g,'');
 if(CRED.length>=26){document.body.classList.add('cred');$('credbox').hidden=false;setTimeout(()=>$('wiz').scrollIntoView({block:'start'}),300)}
-$('goPEI').onclick=async()=>{err('');go(8);
- const ms=['Lendo a sua avaliação...','Definindo as áreas prioritárias...','Escrevendo os objetivos com critério e prazo...','Escolhendo estratégias e adaptações...','Organizando responsáveis e revisão...','Quase pronto...'];let k=0;const it=setInterval(()=>{$('ldm').textContent=ms[Math.min(++k,ms.length-1)]},5000);
- try{if(CRED.length>=26){const j=await post('/api/pei/gerar',{...S,avaliacao:AV,t:CRED});clearInterval(it);location.href='acesso.html?t='+CRED+'&n='+j.n;return}
-  P=await post('/api/pei/gerar',{...S,avaliacao:AV});clearInterval(it);prev();hit('pei_previa');try{fbq('track','ViewContent')}catch(_){}}
- catch(e){clearInterval(it);go(7);err(e.message)}};
+$('goPEI').onclick=async()=>{err('');const body=montarS();if(!iniOk(body.iniciais))return err('Nas iniciais, use só letras, por exemplo J. P. S.');
+ const n=AREAS.filter(k=>LV[k]!==undefined).length;if(n<3)return err('Volte e responda pelo menos 3 áreas.');
+ go(12);const ms=['Lendo as suas respostas...','Definindo as áreas prioritárias...','Escrevendo os objetivos com critério e prazo...','Escolhendo estratégias e adaptações...','Organizando responsáveis e revisão...','Quase pronto...'];let k=0;const it=setInterval(()=>{$('ldm').textContent=ms[Math.min(++k,ms.length-1)]},5000);
+ try{if(CRED.length>=26){const j=await post('/api/pei/gerar',{...body,t:CRED});clearInterval(it);location.href='acesso.html?t='+CRED+'&n='+j.n;return}
+  P=await post('/api/pei/gerar',body);S.iniciais=body.iniciais;clearInterval(it);prev();hit('pei_previa');try{fbq('track','ViewContent')}catch(_){}}
+ catch(e){clearInterval(it);go(11);err(e.message)}};
 function prev(){const o=P.objetivo1,c=P.contagem;
- $('prev').innerHTML=`<div class="wm"><div class="pt">✓ O PEI está pronto</div><h3>PEI · Estudante ${esc(S.iniciais)} · ${esc(S.etapa)}</h3>
+ $('prev').innerHTML=`<div class="wm"><div class="pt">✓ O PEI está pronto</div><h3>PEI · ${S.iniciais?'Estudante '+esc(S.iniciais):'Seu aluno'} · ${esc(S.etapa)}</h3>
  <div class="blk"><small>Perfil do estudante</small>${esc(P.perfil)}</div>
  <div class="blk"><small>Potencialidades</small><ul>${P.potencialidades.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
  <div class="blk"><small>Objetivo · ${esc(o.area)}</small><div class="goal"><b>Objetivo geral</b>${esc(o.geral)}</div><div class="goal"><b>Objetivo específico 1</b>${esc(o.especifico.objetivo)}<br><span class="crit">Critério: ${esc(o.especifico.criterio)} · ${esc(o.especifico.prazo)}</span></div></div>
@@ -448,7 +412,7 @@ function prev(){const o=P.objetivo1,c=P.contagem;
  <div class="inc"><div>${c.objetivos} objetivos em ${c.areas} áreas prioritárias</div><div>${c.estrategias} estratégias e ${c.adaptacoes} adaptações</div><div>Sua avaliação inicial em tabela</div><div>PDF e Word na hora, assim que o Pix cai</div></div>
  <div class="price"><span>PEI completo em Word</span><strong>R$ 14,90</strong><span style="color:var(--mut);font-size:15px">no Pix · tem mais alunos? cada um a mais sai por R$ 2,50</span></div>
  <button class="btn" type="button" id="buy">Liberar o PEI completo<small>chega na hora, aqui na página</small></button>`;
- go(9);$('buy').onclick=openPix}
+ go(13);$('buy').onclick=openPix}
 // Pix
 const OFFER={price:1490,extra:250,max:20,bumps:[{id:'relatorio',name:'Relatório de acompanhamento',desc:'Modelo do relatório bimestral ligado aos objetivos de cada PEI. Vale para todos os alunos do pedido.',price:990},{id:'atividades',name:'100 atividades adaptadas por aluno',desc:'100 atividades para os objetivos de cada estudante, com o tema que ele gosta e material simples. Vale para todos os alunos do pedido.',price:990}]};let QTD=1;
 const m=$('pxm');
@@ -456,11 +420,12 @@ $('pxbumps').innerHTML=OFFER.bumps.map(b=>`<label class="bump"><input type="chec
 const bs=()=>[...m.querySelectorAll('#pxbumps input:checked')].map(i=>i.value);
 const total=()=>OFFER.price+(QTD-1)*OFFER.extra+bs().length*990;
 const upd=()=>{const s=bs();m.querySelectorAll('.bump').forEach(l=>l.classList.toggle('sel',l.querySelector('input').checked));
- $('qn').textContent=QTD;$('qmenos').disabled=QTD<=1;$('qmais').disabled=QTD>=OFFER.max;
+ $('qn').textContent=QTD;document.querySelectorAll('#qtdq button').forEach(b=>b.classList.toggle('on',+b.dataset.q===QTD));$('qmenos').disabled=QTD<=1;$('qmais').disabled=QTD>=OFFER.max;
  let r=`<div><span>PEI do 1º aluno</span><span>${brl(OFFER.price)}</span></div>`;if(QTD>1)r+=`<div><span>Mais ${QTD-1} aluno${QTD>2?'s':''} × ${brl(OFFER.extra)}</span><span>${brl((QTD-1)*OFFER.extra)}</span></div>`;
  s.forEach(id=>{const b=OFFER.bumps.find(x=>x.id===id);r+=`<div><span>${b.name}</span><span>${brl(b.price)}</span></div>`});
  r+=`<div class="tot"><span>Total no Pix</span><strong>${brl(total())}</strong></div>`;$('pxsum').innerHTML=r};
 $('qmenos').onclick=()=>{if(QTD>1){QTD--;upd()}};$('qmais').onclick=()=>{if(QTD<OFFER.max){QTD++;upd()}};
+document.querySelectorAll('#qtdq button').forEach(b=>b.onclick=()=>{QTD=+b.dataset.q;upd()});
 upd();m.querySelectorAll('#pxbumps input').forEach(i=>i.onchange=upd);
 $('pxw').oninput=e=>{let d=e.target.value.replace(/\D/g,'').slice(0,11);e.target.value=d.length>6?`(${d.slice(0,2)}) ${d.slice(2,d.length-4)}-${d.slice(-4)}`:d.length>2?`(${d.slice(0,2)}) ${d.slice(2)}`:d};
 function openPix(){m.classList.add('on');document.body.style.overflow='hidden';hit('abriu_pix');try{fbq('track','InitiateCheckout',{value:14.9,currency:'BRL'})}catch(_){}}

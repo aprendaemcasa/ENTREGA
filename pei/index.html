@@ -131,6 +131,14 @@ footer{padding:30px 18px 110px;color:var(--mut);font-size:14px}
 .qr img{width:220px;height:220px;margin:8px auto;display:block;border:2px solid var(--line);border-radius:12px}
 .qr textarea{min-height:70px;font-size:13px;word-break:break-all;margin-top:8px}
 footer{padding-bottom:110px}
+
+.qtd{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--tl);border-radius:14px;padding:12px 14px;margin-top:12px}
+.qtd b{display:block;font:900 18px Archivo}.qtd span{display:block;font-size:14px;color:var(--mut)}
+.stp{display:flex;align-items:center;gap:10px}.stp b{min-width:28px;text-align:center;font:900 24px Archivo}
+.stp button{width:46px;height:46px;border-radius:12px;border:2px solid var(--t2);background:#fff;color:var(--t);font:900 26px/1 Archivo;cursor:pointer}
+.stp button:disabled{opacity:.35}
+.credbox{background:#ecfbf1;color:#0f5f2c;border-radius:12px;padding:12px 14px;font-size:16px;margin-bottom:12px}
+body.cred .hero,body.cred #venda>section:not(#gerar),body.cred #sticky,body.cred footer{display:none}
 </style>
 </head>
 <body>
@@ -168,6 +176,7 @@ footer{padding-bottom:110px}
  <h2 style="color:#fff">Monte o PEI <em style="color:var(--ink)">agora</em></h2>
  <p class="lead">7 etapas rápidas. A prévia sai na hora.</p>
  <div class="card" id="wiz">
+  <div class="credbox" id="credbox" hidden>✓ Pedido pago. Monte agora o PEI do <b>próximo aluno</b>: é só responder de novo.</div>
   <div class="stepinfo"><span id="stepn">Etapa 1 de 7</span><span id="stepname">Identificação</span></div>
   <div class="steps" id="steps"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 
@@ -260,7 +269,7 @@ footer{padding-bottom:110px}
   <div class="it"><div class="ic">4</div><div><b>Estratégias, adaptações e recursos</b><span>Curriculares, de avaliação, de espaço, tempo e material.</span></div></div>
   <div class="it"><div class="ic">5</div><div><b>Responsáveis, revisão e família</b><span>Quem faz o quê, como acompanhar e orientações para casa.</span></div></div>
  </div>
- <a class="btn" href="#gerar" data-go>Montar o PEI do meu aluno<small>prévia grátis · R$ 19,90 para liberar o Word</small></a>
+ <a class="btn" href="#gerar" data-go>Montar o PEI do meu aluno<small>prévia grátis · R$ 14,90 + R$ 2,50 por aluno a mais</small></a>
 </div></section>
 
 <section class="faq"><div class="w">
@@ -269,7 +278,7 @@ footer{padding-bottom:110px}
  <details><summary>Posso editar depois?</summary><p>Pode. Ele vem em Word. Você revisa, completa com o nome do estudante e assina com a equipe.</p></details>
  <details><summary>Substitui a avaliação da equipe?</summary><p>Não. O PEI parte da sua avaliação e deve ser revisado pela equipe da escola e conversado com a família. É um documento pedagógico, não médico.</p></details>
  <details><summary>Preciso de laudo?</summary><p>Não. Dá para fazer o PEI de estudante em observação, pelo que ele mostra em sala.</p></details>
- <details><summary>E se eu tiver vários alunos?</summary><p>Você monta um PEI por estudante, cada um com a avaliação dele.</p></details>
+ <details><summary>E se eu tiver vários alunos?</summary><p>Na hora do Pix você escolhe quantos alunos quer. O 1º sai por R$ 14,90 e cada aluno a mais por R$ 2,50. Depois é só montar o PEI de cada um pelo mesmo link, cada um com a avaliação dele.</p></details>
  <details><summary>Como pago?</summary><p>No Pix, aqui na página. Pagamento único, sem mensalidade. Assim que cair, o PEI abre na hora.</p></details>
 </div></section>
 <footer>PEI na Mão · ferramenta de apoio à elaboração do PEI. O conteúdo parte das observações de quem preenche e deve ser revisado pela equipe escolar.</footer>
@@ -280,6 +289,7 @@ footer{padding-bottom:110px}
 <div class="pxm" id="pxm" role="dialog" aria-modal="true"><div class="pxb">
  <div class="pxh"><b>Liberar o PEI completo</b><button class="pxx" type="button" data-close aria-label="Fechar">×</button></div>
  <form id="pxf" novalidate>
+  <div class="qtd"><div><b>Quantos alunos?</b><span>1º R$ 14,90 · cada um a mais R$ 2,50</span></div><div class="stp"><button type="button" id="qmenos" aria-label="Menos">−</button><b id="qn">1</b><button type="button" id="qmais" aria-label="Mais">+</button></div></div>
   <label class="f">Seu nome e sobrenome</label><input id="pxn" autocomplete="name">
   <label class="f">WhatsApp com DDD</label><input id="pxw" type="tel" inputmode="tel" placeholder="(00) 00000-0000">
   <label class="f">E-mail <span class="opc">(para receber o link)</span></label><input id="pxe" type="email" autocomplete="email" placeholder="opcional">
@@ -307,7 +317,7 @@ const brl=c=>'R$ '+(c/100).toFixed(2).replace('.',',');
 const q=new URLSearchParams(location.search);
 const hit=e=>{try{navigator.sendBeacon(API+'/api/hit?e='+e)}catch(_){}};hit('pei_visita');
 // barra fixa que muda com a rolagem
-const msgs=['📅 Volta às aulas: a escola vai pedir os PEIs','📝 Prévia grátis antes de pagar','🎯 Objetivos com critério e prazo','💚 R$ 19,90 no Pix · Word na hora'];
+const msgs=['📅 Volta às aulas: a escola vai pedir os PEIs','📝 Prévia grátis antes de pagar','🎯 Objetivos com critério e prazo','💚 R$ 14,90 no Pix · + R$ 2,50 por aluno a mais'];
 let mi=-1;const bar=i=>{if(i===mi)return;mi=i;const t=$('bart');t.style.opacity=0;setTimeout(()=>{t.textContent=msgs[i];t.style.opacity=1},180)};bar(0);
 const inView=el=>{const r=el.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0};
 addEventListener('scroll',()=>{const p=scrollY/(document.body.scrollHeight-innerHeight||1);bar(p<.12?0:p<.35?1:p<.65?2:3);$('sticky').classList.toggle('on',scrollY>700&&!inView($('gerar')))},{passive:true});
@@ -354,10 +364,12 @@ document.querySelectorAll('[data-next]').forEach(b=>b.onclick=()=>{err('');
 function resumo(){const n=Object.values(AV).flat().filter(x=>x>=0).length;
  $('resumo').innerHTML=`<div><b>${esc(S.iniciais)}</b> · ${S.idade} anos · ${esc(S.etapa)} · ${esc(S.turno)}</div><div>${esc(S.condicao.join(', '))} · ${esc(S.documento)}</div><div>AEE: ${esc(S.aee)} · Apoio em sala: ${S.profApoio?'sim':'não'}</div><div>Avaliação inicial: ${n} de 24 itens</div><div>Vigência: ${esc(S.periodo)} a partir de ${new Date(S.inicio+'T12:00').toLocaleDateString('pt-BR')}</div>`}
 const post=async(path,body)=>{const r=await fetch(API+path,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'Algo deu errado. Tente de novo.');return j};
-let P=null;
+let P=null;const CRED=(q.get('t')||'').replace(/[^a-zA-Z0-9]/g,'');
+if(CRED.length>=26){document.body.classList.add('cred');$('credbox').hidden=false;setTimeout(()=>$('wiz').scrollIntoView({block:'start'}),300)}
 $('goPEI').onclick=async()=>{err('');go(8);
  const ms=['Lendo a sua avaliação...','Definindo as áreas prioritárias...','Escrevendo os objetivos com critério e prazo...','Escolhendo estratégias e adaptações...','Organizando responsáveis e revisão...','Quase pronto...'];let k=0;const it=setInterval(()=>{$('ldm').textContent=ms[Math.min(++k,ms.length-1)]},5000);
- try{P=await post('/api/pei/gerar',{...S,avaliacao:AV});clearInterval(it);prev();hit('pei_previa');try{fbq('track','ViewContent')}catch(_){}}
+ try{if(CRED.length>=26){const j=await post('/api/pei/gerar',{...S,avaliacao:AV,t:CRED});clearInterval(it);location.href='acesso.html?t='+CRED+'&n='+j.n;return}
+  P=await post('/api/pei/gerar',{...S,avaliacao:AV});clearInterval(it);prev();hit('pei_previa');try{fbq('track','ViewContent')}catch(_){}}
  catch(e){clearInterval(it);go(7);err(e.message)}};
 function prev(){const o=P.objetivo1,c=P.contagem;
  $('prev').innerHTML=`<div class="wm"><div class="pt">✓ O PEI está pronto</div><h3>PEI · Estudante ${esc(S.iniciais)} · ${esc(S.etapa)}</h3>
@@ -366,21 +378,24 @@ function prev(){const o=P.objetivo1,c=P.contagem;
  <div class="blk"><small>Objetivo · ${esc(o.area)}</small><div class="goal"><b>Objetivo geral</b>${esc(o.geral)}</div><div class="goal"><b>Objetivo específico 1</b>${esc(o.especifico.objetivo)}<br><span class="crit">Critério: ${esc(o.especifico.criterio)} · ${esc(o.especifico.prazo)}</span></div></div>
  <div class="blk lock"><div class="fake">Objetivos de todas as áreas prioritárias com critérios e prazos · estratégias a partir dos interesses · adaptações curriculares, de avaliação e de material · recursos · responsáveis · revisão · orientações para a família · assinaturas</div><div class="tag"><span>🔒 liberado depois do Pix</span></div></div></div>
  <div class="inc"><div>${c.objetivos} objetivos em ${c.areas} áreas prioritárias</div><div>${c.estrategias} estratégias e ${c.adaptacoes} adaptações</div><div>Sua avaliação inicial em tabela</div><div>Word pronto para revisar e assinar</div></div>
- <div class="price"><span>PEI completo em Word</span><strong>R$ 19,90</strong><span style="color:var(--mut);font-size:15px">no Pix · pagamento único</span></div>
+ <div class="price"><span>PEI completo em Word</span><strong>R$ 14,90</strong><span style="color:var(--mut);font-size:15px">no Pix · tem mais alunos? cada um a mais sai por R$ 2,50</span></div>
  <button class="btn" type="button" id="buy">Liberar o PEI completo<small>chega na hora, aqui na página</small></button>`;
  go(9);$('buy').onclick=openPix}
 // Pix
-const OFFER={price:1990,bumps:[{id:'relatorio',name:'Relatório de acompanhamento do PEI',desc:'Modelo do relatório bimestral já ligado aos objetivos deste PEI, para você só preencher.',price:990},{id:'atividades',name:'10 atividades adaptadas',desc:'Atividades para os objetivos deste estudante, com o tema que ele gosta e material simples.',price:990}],combo:1490};
+const OFFER={price:1490,extra:250,max:20,bumps:[{id:'relatorio',name:'Relatório de acompanhamento',desc:'Modelo do relatório bimestral ligado aos objetivos de cada PEI. Vale para todos os alunos do pedido.',price:990},{id:'atividades',name:'10 atividades adaptadas por aluno',desc:'Atividades para os objetivos de cada estudante, com o tema que ele gosta. Vale para todos os alunos do pedido.',price:990}]};let QTD=1;
 const m=$('pxm');
 $('pxbumps').innerHTML=OFFER.bumps.map(b=>`<label class="bump"><input type="checkbox" value="${b.id}"><div><b>Sim, quero o ${b.name}</b><span>${b.desc}</span></div><em>+ ${brl(b.price)}</em></label>`).join('');
 const bs=()=>[...m.querySelectorAll('#pxbumps input:checked')].map(i=>i.value);
-const total=()=>{const s=bs();return OFFER.price+(s.length===2?OFFER.combo:s.length*990)};
+const total=()=>OFFER.price+(QTD-1)*OFFER.extra+bs().length*990;
 const upd=()=>{const s=bs();m.querySelectorAll('.bump').forEach(l=>l.classList.toggle('sel',l.querySelector('input').checked));
- let r=`<div><span>PEI completo em Word</span><span>${brl(OFFER.price)}</span></div>`;s.forEach(id=>{const b=OFFER.bumps.find(x=>x.id===id);r+=`<div><span>${b.name}</span><span>${brl(b.price)}</span></div>`});
- if(s.length===2)r+=`<div><span>Desconto dos dois juntos</span><span>- ${brl(1980-OFFER.combo)}</span></div>`;r+=`<div class="tot"><span>Total no Pix</span><strong>${brl(total())}</strong></div>`;$('pxsum').innerHTML=r};
+ $('qn').textContent=QTD;$('qmenos').disabled=QTD<=1;$('qmais').disabled=QTD>=OFFER.max;
+ let r=`<div><span>PEI do 1º aluno</span><span>${brl(OFFER.price)}</span></div>`;if(QTD>1)r+=`<div><span>Mais ${QTD-1} aluno${QTD>2?'s':''} × ${brl(OFFER.extra)}</span><span>${brl((QTD-1)*OFFER.extra)}</span></div>`;
+ s.forEach(id=>{const b=OFFER.bumps.find(x=>x.id===id);r+=`<div><span>${b.name}</span><span>${brl(b.price)}</span></div>`});
+ r+=`<div class="tot"><span>Total no Pix</span><strong>${brl(total())}</strong></div>`;$('pxsum').innerHTML=r};
+$('qmenos').onclick=()=>{if(QTD>1){QTD--;upd()}};$('qmais').onclick=()=>{if(QTD<OFFER.max){QTD++;upd()}};
 upd();m.querySelectorAll('#pxbumps input').forEach(i=>i.onchange=upd);
 $('pxw').oninput=e=>{let d=e.target.value.replace(/\D/g,'').slice(0,11);e.target.value=d.length>6?`(${d.slice(0,2)}) ${d.slice(2,d.length-4)}-${d.slice(-4)}`:d.length>2?`(${d.slice(0,2)}) ${d.slice(2)}`:d};
-function openPix(){m.classList.add('on');document.body.style.overflow='hidden';hit('abriu_pix');try{fbq('track','InitiateCheckout',{value:19.9,currency:'BRL'})}catch(_){}}
+function openPix(){m.classList.add('on');document.body.style.overflow='hidden';hit('abriu_pix');try{fbq('track','InitiateCheckout',{value:14.9,currency:'BRL'})}catch(_){}}
 m.addEventListener('click',e=>{if(e.target===m||e.target.hasAttribute('data-close')){m.classList.remove('on');document.body.style.overflow=''}});
 const ck=n=>(document.cookie.match('(^|; )'+n+'=([^;]*)')||[])[2]||'';
 let tx=null,poll=null,tmr=null;
@@ -390,7 +405,7 @@ $('pxf').addEventListener('submit',async e=>{e.preventDefault();$('pxerr').textC
  if(zap.length<10||zap.length>11)return $('pxerr').textContent='Confira o WhatsApp com DDD.';
  const b=$('pxgo'),old=b.innerHTML;b.disabled=true;b.innerHTML='<i class="spin s"></i>Gerando seu Pix...';
  const utm={};['utm_source','utm_medium','utm_campaign','utm_content','utm_term','src','sck','fbclid'].forEach(k=>{if(q.get(k))utm[k]=q.get(k)});
- try{const j=await post('/api/pix',{offer:'pei',peiId:P.id,nome,email,whatsapp:zap,bumps:bs(),utm,variant:'A',fbp:ck('_fbp'),fbc:ck('_fbc'),page:location.href.split('#')[0]});
+ try{const j=await post('/api/pix',{offer:'pei',peiId:P.id,qtd:QTD,nome,email,whatsapp:zap,bumps:bs(),utm,variant:'A',fbp:ck('_fbp'),fbc:ck('_fbc'),page:location.href.split('#')[0]});
   tx=j.txid;$('pxval').textContent='R$ '+j.total.replace('.',',');$('pxcode').value=j.copiaecola;if(j.qrcode){$('pximg').src=j.qrcode;$('pximg').hidden=false}
   $('pxf').hidden=true;$('pxq').hidden=false;startPoll();startTimer(j.expiraEm||3600);
  }catch(er){$('pxerr').textContent=er.message||'Não consegui gerar o Pix. Tente de novo em instantes.'}

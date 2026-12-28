@@ -123,7 +123,14 @@ table{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}td,th{bo
 .kv th{width:38%}.mut{color:var(--mut)}
 .aviso{font-size:14px;color:var(--mut);text-align:center;margin:16px 0 0}
 .msg{text-align:center;padding:70px 18px}.msg b{display:block;font:900 24px Archivo;margin:14px 0 8px}
-footer{padding:20px 18px 40px}</style>
+footer{padding:20px 18px 40px}
+.alunos{margin-top:16px;background:rgba(255,255,255,.12);border-radius:16px;padding:12px}
+.alunos span{display:block;font:900 14px Archivo;color:#d7f0f2;margin-bottom:8px}
+.alunos div{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.alunos div a{background:#fff;color:var(--t);border-radius:99px;padding:7px 12px;font:900 14px Archivo;text-decoration:none}
+.alunos div a.on{background:var(--y);color:var(--ink)}
+.alunos .btn{margin-top:12px}
+</style>
 </head>
 <body>
 <div id="app"><div class="msg"><i class="spin"></i><b>Abrindo o seu PEI...</b></div></div>
@@ -132,7 +139,7 @@ footer{padding:20px 18px 40px}</style>
 <script>
 (()=>{
 const API="https://pix-efi.pcprinc5.workers.dev";
-const t=(new URLSearchParams(location.search).get('t')||'').replace(/[^a-zA-Z0-9]/g,'');
+const QS=new URLSearchParams(location.search);const t=(QS.get('t')||'').replace(/[^a-zA-Z0-9]/g,'');const N=Math.max(1,parseInt(QS.get('n')||'1',10)||1);
 const app=document.getElementById('app');
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fail=(tt,m)=>app.innerHTML=`<div class="msg"><b>${tt}</b><p>${m}</p><button class="btn" onclick="location.reload()">Tentar de novo</button></div>`;
@@ -140,7 +147,7 @@ if(t.length<26)return fail('Link incompleto','Abra o link exatamente como chegou
 const dt=s=>s?new Date(s+'T12:00').toLocaleDateString('pt-BR'):'';
 let D=null;
 (async function get(n=0){
- try{const r=await fetch(API+'/api/pei/doc?t='+t);const j=await r.json().catch(()=>({}));
+ try{const r=await fetch(API+'/api/pei/doc?t='+t+'&n='+N);const j=await r.json().catch(()=>({}));
   if(r.ok&&j.paid===false&&n<40){app.innerHTML='<div class="msg"><i class="spin"></i><b>Confirmando o seu Pix...</b><p>Assim que o banco confirmar, o PEI abre sozinho.</p></div>';return setTimeout(()=>get(n+1),4000)}
   if(!r.ok)return fail('Não encontrei o seu PEI',esc(j.error||'Confira o link.'));
   D=j;render();
@@ -149,7 +156,9 @@ let D=null;
 const ul=a=>`<ul>${(a||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
 function render(){const a=D.aluno,p=D.pei;
  app.innerHTML=`<header class="top"><div class="w"><small class="ok">✓ PEI liberado</small><h1>PEI · Estudante ${esc(a.iniciais)}</h1><p>${esc(a.etapa)} · vigência: ${esc(a.periodo)} a partir de ${dt(a.inicio)}</p>
- <button class="btn y" id="dl">Baixar o PEI em Word<small>pronto para revisar e assinar</small></button></div></header>
+ <button class="btn y" id="dl">Baixar o PEI em Word<small>pronto para revisar e assinar</small></button>
+ ${D.total>1?`<div class="alunos"><span>Seus alunos (${D.usados} de ${D.total})</span><div>${D.alunos.map((a,i)=>`<a class="${i+1===D.n?'on':''}" href="acesso.html?t=${t}&n=${i+1}">${i+1}. ${esc(a)}</a>`).join('')}</div>
+  ${D.usados<D.total?`<a class="btn" href="index.html?t=${t}#gerar">Montar o PEI do próximo aluno<small>você ainda pode montar ${D.total-D.usados}</small></a>`:''}</div>`:''}</div></header>
  <nav class="tabs"><a href="#s1">Identificação</a><a href="#s2">Avaliação</a><a href="#s3">Objetivos</a><a href="#s4">Estratégias</a><a href="#s5">Adaptações</a><a href="#s6">Revisão</a>${D.relatorio?'<a href="#relatorio">Relatório</a>':''}${D.atividades?'<a href="#atividades">Atividades</a>':''}</nav>
  <main class="w">
  <section class="card" id="s1"><h2>1. Identificação e apoios</h2>

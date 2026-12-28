@@ -275,7 +275,7 @@ body.cred .hero,body.cred #venda>section:not(#gerar),body.cred #sticky,body.cred
 <section class="faq"><div class="w">
  <h2>Dúvidas</h2>
  <details><summary>Serve para qualquer série?</summary><p>Serve da Educação Infantil ao Ensino Médio e EJA. O PEI é montado para a etapa que você escolher.</p></details>
- <details><summary>Posso editar depois?</summary><p>Pode. Ele vem em Word. Você revisa, completa com o nome do estudante e assina com a equipe.</p></details>
+ <details><summary>Como eu recebo?</summary><p>Aqui mesmo na página, na hora em que o Pix cai: você baixa em PDF, pronto para imprimir, e em Word, para editar. O link fica guardado por 45 dias.</p></details>
  <details><summary>Substitui a avaliação da equipe?</summary><p>Não. O PEI parte da sua avaliação e deve ser revisado pela equipe da escola e conversado com a família. É um documento pedagógico, não médico.</p></details>
  <details><summary>Preciso de laudo?</summary><p>Não. Dá para fazer o PEI de estudante em observação, pelo que ele mostra em sala.</p></details>
  <details><summary>E se eu tiver vários alunos?</summary><p>Na hora do Pix você escolhe quantos alunos quer. O 1º sai por R$ 14,90 e cada aluno a mais por R$ 2,50. Depois é só montar o PEI de cada um pelo mesmo link, cada um com a avaliação dele.</p></details>
@@ -377,12 +377,12 @@ function prev(){const o=P.objetivo1,c=P.contagem;
  <div class="blk"><small>Potencialidades</small><ul>${P.potencialidades.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
  <div class="blk"><small>Objetivo · ${esc(o.area)}</small><div class="goal"><b>Objetivo geral</b>${esc(o.geral)}</div><div class="goal"><b>Objetivo específico 1</b>${esc(o.especifico.objetivo)}<br><span class="crit">Critério: ${esc(o.especifico.criterio)} · ${esc(o.especifico.prazo)}</span></div></div>
  <div class="blk lock"><div class="fake">Objetivos de todas as áreas prioritárias com critérios e prazos · estratégias a partir dos interesses · adaptações curriculares, de avaliação e de material · recursos · responsáveis · revisão · orientações para a família · assinaturas</div><div class="tag"><span>🔒 liberado depois do Pix</span></div></div></div>
- <div class="inc"><div>${c.objetivos} objetivos em ${c.areas} áreas prioritárias</div><div>${c.estrategias} estratégias e ${c.adaptacoes} adaptações</div><div>Sua avaliação inicial em tabela</div><div>Word pronto para revisar e assinar</div></div>
+ <div class="inc"><div>${c.objetivos} objetivos em ${c.areas} áreas prioritárias</div><div>${c.estrategias} estratégias e ${c.adaptacoes} adaptações</div><div>Sua avaliação inicial em tabela</div><div>PDF e Word na hora, assim que o Pix cai</div></div>
  <div class="price"><span>PEI completo em Word</span><strong>R$ 14,90</strong><span style="color:var(--mut);font-size:15px">no Pix · tem mais alunos? cada um a mais sai por R$ 2,50</span></div>
  <button class="btn" type="button" id="buy">Liberar o PEI completo<small>chega na hora, aqui na página</small></button>`;
  go(9);$('buy').onclick=openPix}
 // Pix
-const OFFER={price:1490,extra:250,max:20,bumps:[{id:'relatorio',name:'Relatório de acompanhamento',desc:'Modelo do relatório bimestral ligado aos objetivos de cada PEI. Vale para todos os alunos do pedido.',price:990},{id:'atividades',name:'10 atividades adaptadas por aluno',desc:'Atividades para os objetivos de cada estudante, com o tema que ele gosta. Vale para todos os alunos do pedido.',price:990}]};let QTD=1;
+const OFFER={price:1490,extra:250,max:20,bumps:[{id:'relatorio',name:'Relatório de acompanhamento',desc:'Modelo do relatório bimestral ligado aos objetivos de cada PEI. Vale para todos os alunos do pedido.',price:990},{id:'atividades',name:'100 atividades adaptadas por aluno',desc:'100 atividades para os objetivos de cada estudante, com o tema que ele gosta e material simples. Vale para todos os alunos do pedido.',price:990}]};let QTD=1;
 const m=$('pxm');
 $('pxbumps').innerHTML=OFFER.bumps.map(b=>`<label class="bump"><input type="checkbox" value="${b.id}"><div><b>Sim, quero o ${b.name}</b><span>${b.desc}</span></div><em>+ ${brl(b.price)}</em></label>`).join('');
 const bs=()=>[...m.querySelectorAll('#pxbumps input:checked')].map(i=>i.value);

@@ -130,6 +130,11 @@ footer{padding:20px 18px 40px}
 .alunos div a{background:#fff;color:var(--t);border-radius:99px;padding:7px 12px;font:900 14px Archivo;text-decoration:none}
 .alunos div a.on{background:var(--y);color:var(--ink)}
 .alunos .btn{margin-top:12px}
+.top .btn.o{margin-top:10px;background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4);box-shadow:none;padding:13px}
+.prog{background:#f3f8f8;border-radius:12px;padding:12px 14px;font-size:16px}.prog .spin{width:18px;height:18px;border-width:3px;vertical-align:-3px;margin-right:6px}
+.prog small{display:block;color:var(--mut);margin-top:6px}.pbar{height:10px;background:#dbe9ea;border-radius:9px;margin-top:8px;overflow:hidden}.pbar i{display:block;height:100%;background:var(--g);transition:width .4s}
+.okmsg{background:#ecfbf1;color:#0f5f2c;border-radius:12px;padding:10px 12px}
+details.ativ{border:2px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:8px}details.ativ summary{cursor:pointer;font:900 16px Archivo}
 </style>
 </head>
 <body>
@@ -156,7 +161,7 @@ let D=null;
 const ul=a=>`<ul>${(a||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
 function render(){const a=D.aluno,p=D.pei;
  app.innerHTML=`<header class="top"><div class="w"><small class="ok">✓ PEI liberado</small><h1>PEI · Estudante ${esc(a.iniciais)}</h1><p>${esc(a.etapa)} · vigência: ${esc(a.periodo)} a partir de ${dt(a.inicio)}</p>
- <button class="btn y" id="dl">Baixar o PEI em Word<small>pronto para revisar e assinar</small></button>
+ <button class="btn y" id="dlp">Baixar o PEI em PDF<small>pronto para imprimir e assinar</small></button><button class="btn o" id="dl">Baixar em Word<small>para editar</small></button>
  ${D.total>1?`<div class="alunos"><span>Seus alunos (${D.usados} de ${D.total})</span><div>${D.alunos.map((a,i)=>`<a class="${i+1===D.n?'on':''}" href="acesso.html?t=${t}&n=${i+1}">${i+1}. ${esc(a)}</a>`).join('')}</div>
   ${D.usados<D.total?`<a class="btn" href="index.html?t=${t}#gerar">Montar o PEI do próximo aluno<small>você ainda pode montar ${D.total-D.usados}</small></a>`:''}</div>`:''}</div></header>
  <nav class="tabs"><a href="#s1">Identificação</a><a href="#s2">Avaliação</a><a href="#s3">Objetivos</a><a href="#s4">Estratégias</a><a href="#s5">Adaptações</a><a href="#s6">Revisão</a>${D.relatorio?'<a href="#relatorio">Relatório</a>':''}${D.atividades?'<a href="#atividades">Atividades</a>':''}</nav>
@@ -174,13 +179,56 @@ function render(){const a=D.aluno,p=D.pei;
  <section class="card" id="s4"><h2>4. Estratégias e recursos</h2><h3>Estratégias</h3>${ul(p.estrategias)}<h3>Recursos</h3>${ul(p.recursos)}</section>
  <section class="card" id="s5"><h2>5. Adaptações</h2><h3>Curriculares</h3>${ul(p.adaptacoes.curriculares)}<h3>Na avaliação</h3>${ul(p.adaptacoes.avaliacao)}<h3>Espaço, tempo e material</h3>${ul(p.adaptacoes.espaco_material)}</section>
  <section class="card" id="s6"><h2>6. Responsáveis, revisão e família</h2><ul>${p.responsabilidades.map(r=>`<li><b>${esc(r.quem)}:</b> ${esc(r.o_que)}</li>`).join('')}</ul><h3>Avaliação e revisão</h3>${ul(p.avaliacao_revisao)}<h3>Orientações para a família</h3>${ul(p.orientacoes_familia)}</section>
- ${D.extras.relatorio?(D.relatorio?`<section class="card" id="relatorio"><h2>Relatório de acompanhamento</h2><p>${esc(D.relatorio.intro)}</p>${D.relatorio.itens.map(i=>`<h3>${esc(i.area)}</h3><p><b>${esc(i.objetivo)}</b></p>${ul(i.perguntas)}`).join('')}<h3>Para o fechamento</h3>${ul(D.relatorio.campos_finais)}</section>`:'<section class="card" id="relatorio"><h2>Relatório de acompanhamento</h2><p>Ainda está sendo montado. Recarregue a página em 1 minuto.</p></section>'):''}
- ${D.extras.atividades?(D.atividades?`<section class="card" id="atividades"><h2>10 atividades adaptadas</h2>${D.atividades.map((x,i)=>`<h3>${i+1}. ${esc(x.titulo)}</h3><p class="mut">Trabalha: ${esc(x.objetivo)}</p><p><b>Materiais:</b> ${esc(x.materiais.join(', '))}</p><ol>${x.passos.map(s=>`<li>${esc(s)}</li>`).join('')}</ol><p><b>Adaptação:</b> ${esc(x.adaptacao)}</p>`).join('')}</section>`:'<section class="card" id="atividades"><h2>Atividades adaptadas</h2><p>Ainda estão sendo montadas. Recarregue a página em 1 minuto.</p></section>'):''}
- <button class="btn" id="dl2">Baixar o PEI em Word</button>
+ ${D.extras.relatorio?'<section class="card" id="relatorio"></section>':''}
+ ${D.extras.atividades?'<section class="card" id="atividades"></section>':''}
+ <button class="btn" id="dlp2">Baixar o PEI em PDF</button><button class="btn o" id="dl2">Baixar em Word</button>
  <p class="aviso">Documento pedagógico elaborado a partir das observações de quem preencheu. Revise com a equipe escolar e a família antes de assinar. Não é documento médico.</p>
  </main>`;
- ['dl','dl2'].forEach(id=>document.getElementById(id).onclick=baixar);
+ ['dl','dl2'].forEach(id=>document.getElementById(id).onclick=baixar);['dlp','dlp2'].forEach(id=>document.getElementById(id).onclick=baixarPdf);
+ secRel();secAtiv();entregarExtras();
 }
+// ---------- bumps: montados logo depois do pagamento ----------
+const META=()=>(D.extras&&D.extras.meta_atividades)||100;
+function secRel(){const el=document.getElementById('relatorio');if(!el)return;
+ el.innerHTML=D.relatorio?`<h2>Relatório de acompanhamento</h2><p>${esc(D.relatorio.intro)}</p>${D.relatorio.itens.map(i=>`<h3>${esc(i.area)}</h3><p><b>${esc(i.objetivo)}</b></p>${ul(i.perguntas)}`).join('')}<h3>Para o fechamento</h3>${ul(D.relatorio.campos_finais)}`
+  :'<h2>Relatório de acompanhamento</h2><div class="prog"><i class="spin"></i> Montando o seu relatório agora...</div>'}
+function secAtiv(){const el=document.getElementById('atividades');if(!el)return;const A=D.atividades||[],m=META(),pct=Math.round(A.length/m*100);
+ el.innerHTML=`<h2>${m} atividades adaptadas</h2>${A.length<m?`<div class="prog"><i class="spin"></i> Montando as atividades: <b>${A.length} de ${m}</b> prontas<div class="pbar"><i style="width:${pct}%"></i></div><small>Pode ir lendo as primeiras. Quando terminar, baixe o PDF de novo para levar todas.</small></div>`:`<p class="okmsg">✓ As ${m} atividades estão prontas e já vão no PDF e no Word.</p>`}
+ ${A.map((x,i)=>`<details class="ativ"><summary>${i+1}. ${esc(x.titulo)}</summary><p class="mut">Trabalha: ${esc(x.objetivo)}</p><p><b>Materiais:</b> ${esc(x.materiais.join(', '))}</p><ol>${x.passos.map(s=>`<li>${esc(s)}</li>`).join('')}</ol><p><b>Adaptação:</b> ${esc(x.adaptacao)}</p></details>`).join('')}`}
+const extra=async tipo=>{const r=await fetch(API+'/api/pei/extra?t='+t+'&n='+N+'&tipo='+tipo);const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'erro');return j};
+async function entregarExtras(){
+ if(D.extras.relatorio&&!D.relatorio){for(let k=0;k<3&&!D.relatorio;k++){try{D.relatorio=(await extra('relatorio')).relatorio}catch(_){await new Promise(r=>setTimeout(r,4000))}}secRel()}
+ if(D.extras.atividades){let falhas=0;while((D.atividades||[]).length<META()&&falhas<4){try{const j=await extra('atividades');const antes=(D.atividades||[]).length;D.atividades=j.atividades;if(j.atividades.length===antes)falhas++;secAtiv()}catch(_){falhas++;await new Promise(r=>setTimeout(r,5000))}}secAtiv()}
+}
+// ---------- PDF ----------
+const carregar=src=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=no;document.head.appendChild(s)});
+async function baixarPdf(e){const b=e.currentTarget,old=b.innerHTML;b.disabled=true;b.textContent='Montando o PDF...';
+ try{if(!window.pdfMake){await carregar('pdfmake.min.js');await carregar('vfs_fonts.js')}
+  const a=D.aluno,p=D.pei,TEAL='#0B5F66',H=x=>({text:x.toUpperCase(),style:'h1'}),h2=x=>({text:x,style:'h2'}),L=arr=>({ul:(arr||[]).map(String),margin:[0,0,0,6]});
+  const tab=(head,rows,w)=>({table:{headerRows:1,widths:w,body:[head.map(x=>({text:x,style:'th'})),...rows.map(r=>r.map(c=>({text:String(c??''),fontSize:9})))]},layout:{fillColor:(i)=>i===0?'#E3F4F5':null,hLineColor:()=>'#C9D9DB',vLineColor:()=>'#C9D9DB'},margin:[0,2,0,8]});
+  const c=[{text:'PLANO EDUCACIONAL INDIVIDUALIZADO (PEI)',style:'tt'},{text:`Vigência: ${a.periodo} · Início: ${dt(a.inicio)}`,alignment:'center',margin:[0,0,0,12]},
+   H('1. Identificação'),tab(['Campo','Informação'],[['Nome do estudante','______________________________ ('+a.iniciais+')'],['Idade',a.idade+' anos'],['Etapa / turno',a.etapa+(a.turno?' · '+a.turno:'')],['Escola',a.escola||'______________________________'],['Condição informada',a.condicao.join(', ')+(a.documento?' ('+a.documento+')':'')],['AEE',a.aee],['Profissional de apoio',a.profApoio?'Sim':'Não'],['Atendimentos externos',a.terapias.join(', ')||'Não informado'],['Elaborado por',a.papel]],['32%','68%']),
+   h2('Perfil do estudante'),{text:p.perfil,alignment:'justify',margin:[0,0,0,6]},h2('Potencialidades'),L(p.potencialidades),
+   H('2. Avaliação pedagógica inicial'),tab(['Área','Indicador','Nível atual'],D.avaliacao.flatMap(ar=>ar.itens.map(i=>[ar.area,i.ind,i.nivel])),['30%','45%','25%']),
+   h2('Necessidades identificadas'),{ul:p.necessidades.map(n=>({text:[{text:n.area+': ',bold:true},n.descricao]})),margin:[0,0,0,6]},
+   H('3. Objetivos'),...p.objetivos.flatMap(o=>[h2(o.area),{text:[{text:'Objetivo geral: ',bold:true},o.geral],margin:[0,0,0,4]},tab(['Objetivo específico','Critério de alcance','Prazo','Situação'],o.especificos.map(x=>[x.objetivo,x.criterio,x.prazo,'( ) não iniciado\n( ) em andamento\n( ) atingido']),['38%','30%','14%','18%'])]),
+   H('4. Estratégias e recursos'),h2('Estratégias pedagógicas'),L(p.estrategias),h2('Recursos e materiais'),L(p.recursos),
+   H('5. Adaptações'),h2('Curriculares'),L(p.adaptacoes.curriculares),h2('Na avaliação'),L(p.adaptacoes.avaliacao),h2('Espaço, tempo e material'),L(p.adaptacoes.espaco_material),
+   H('6. Responsabilidades'),tab(['Quem','O que faz'],p.responsabilidades.map(r=>[r.quem,r.o_que]),['30%','70%']),
+   H('7. Avaliação e revisão do PEI'),L(p.avaliacao_revisao),H('8. Orientações para a família'),L(p.orientacoes_familia),
+   H('9. Assinaturas'),tab(['Função','Nome','Assinatura','Data'],['Professor(a) regente','Professor(a) do AEE','Coordenação pedagógica','Família / responsável'].map(f=>[f,'\n','','']),['28%','30%','26%','16%'])];
+  if(D.relatorio){c.push({text:'',pageBreak:'before'},H('Relatório de acompanhamento'),{text:D.relatorio.intro,margin:[0,0,0,4]},{text:'Bimestre: ________   Data: ___/___/______',margin:[0,0,0,8]});
+   D.relatorio.itens.forEach(i=>c.push(h2(i.area+' · '+i.objetivo),L(i.perguntas),{text:'_______________________________________________________________________________________',margin:[0,0,0,8]}));
+   D.relatorio.campos_finais.forEach(x=>c.push(h2(x),{text:'_______________________________________________________________________________________\n_______________________________________________________________________________________',margin:[0,0,0,8]}))}
+  if(D.atividades&&D.atividades.length){c.push({text:'',pageBreak:'before'},H(`Atividades adaptadas (${D.atividades.length})`));
+   D.atividades.forEach((x,i)=>c.push({stack:[h2((i+1)+'. '+x.titulo),{text:[{text:'Objetivo: ',bold:true},x.objetivo]},{text:[{text:'Materiais: ',bold:true},x.materiais.join(', ')]},{ol:x.passos,margin:[0,2,0,2]},{text:[{text:'Adaptação: ',bold:true},x.adaptacao],margin:[0,0,0,8]}],unbreakable:true}))}
+  c.push({text:'Documento pedagógico elaborado a partir das observações de quem preencheu. Deve ser revisado pela equipe escolar e pela família. Não é documento médico.',fontSize:8,color:'#56686E',margin:[0,14,0,0]});
+  const dd={pageSize:'A4',pageMargins:[48,48,48,54],content:c,defaultStyle:{fontSize:10,lineHeight:1.2},
+   footer:(cp,pc)=>({text:`PEI · ${a.iniciais} · página ${cp} de ${pc}`,alignment:'right',fontSize:8,color:'#8A9A9E',margin:[0,16,48,0]}),
+   styles:{tt:{fontSize:15,bold:true,color:TEAL,alignment:'center',margin:[0,0,0,2]},h1:{fontSize:12,bold:true,color:TEAL,margin:[0,12,0,6]},h2:{fontSize:10.5,bold:true,margin:[0,6,0,3]},th:{bold:true,fontSize:9}}};
+  pdfMake.createPdf(dd).download('PEI '+a.iniciais.replace(/[^A-Za-zÀ-ú]/g,'')+'.pdf');
+ }catch(er){console.log(er);alert('Não consegui montar o PDF. Tente de novo.')}
+ b.disabled=false;b.innerHTML=old}
 async function baixar(e){const b=e.currentTarget,old=b.innerHTML;b.disabled=true;b.textContent='Montando o Word...';
  try{const X=window.docx,{Document,Packer,Paragraph,TextRun,AlignmentType,Table,TableRow,TableCell,WidthType,ShadingType,Footer,PageNumber}=X;
   const F='Arial',cm=v=>Math.round(v*567),a=D.aluno,p=D.pei,TEAL='0B5F66';
@@ -211,7 +259,7 @@ async function baixar(e){const b=e.currentTarget,old=b.innerHTML;b.disabled=true
   if(D.relatorio){ch.push(H1('Relatório de acompanhamento'),P(D.relatorio.intro),P('Bimestre: ________   Data: ___/___/______',{af:160}));
    D.relatorio.itens.forEach(i=>{ch.push(H2(i.area+' · '+i.objetivo),...i.perguntas.map(q=>P(q,{bl:true,af:20})),P('______________________________________________________________________________',{af:120}))});
    D.relatorio.campos_finais.forEach(c=>ch.push(H2(c),P('______________________________________________________________________________'),P('______________________________________________________________________________')))}
-  if(D.atividades){ch.push(H1('Atividades adaptadas'));D.atividades.forEach((x,i)=>ch.push(H2((i+1)+'. '+x.titulo),P([{t:'Objetivo: ',b:true},{t:x.objetivo}]),P([{t:'Materiais: ',b:true},{t:x.materiais.join(', ')}]),...x.passos.map((s,k)=>P((k+1)+'. '+s,{af:30})),P([{t:'Adaptação: ',b:true},{t:x.adaptacao}],{af:140})))}
+  if(D.atividades&&D.atividades.length){ch.push(H1('Atividades adaptadas ('+D.atividades.length+')'));D.atividades.forEach((x,i)=>ch.push(H2((i+1)+'. '+x.titulo),P([{t:'Objetivo: ',b:true},{t:x.objetivo}]),P([{t:'Materiais: ',b:true},{t:x.materiais.join(', ')}]),...x.passos.map((s,k)=>P((k+1)+'. '+s,{af:30})),P([{t:'Adaptação: ',b:true},{t:x.adaptacao}],{af:140})))}
   ch.push(H1('9. Assinaturas'),T([{h:true,c:['Função','Nome','Assinatura','Data']},...['Professor(a) regente','Professor(a) do AEE','Coordenação pedagógica','Família / responsável'].map(f=>[f,'','',''])],[28,30,26,16]),
    P('Documento pedagógico elaborado a partir das observações de quem preencheu. Deve ser revisado pela equipe escolar e pela família. Não é documento médico.',{s:8.5,c:'56686E',bf:240}));
   const doc=new Document({creator:'PEI na Mão',title:'PEI '+a.iniciais,styles:{default:{document:{run:{font:F,size:22}}}},

@@ -139,6 +139,65 @@ footer{padding-bottom:110px}
 .stp button:disabled{opacity:.35}
 .credbox{background:#ecfbf1;color:#0f5f2c;border-radius:12px;padding:12px 14px;font-size:16px;margin-bottom:12px}
 body.cred .hero,body.cred #venda>section:not(#gerar),body.cred #sticky,body.cred footer{display:none}
+
+/* ===== visual 2 ===== */
+body{background:#f4f8f8}
+.hero{background:radial-gradient(130% 80% at 50% 0%,#1a8f99 0%,#0b5f66 55%,#084b51 100%);padding:30px 0 34px;position:relative;overflow:hidden}
+
+.hero .w{position:relative;z-index:1}
+.hero h1{font-size:clamp(32px,8.4vw,52px)}
+.mock{position:relative;height:300px;max-width:360px;margin:26px auto 4px}
+.pg{position:absolute;width:200px;height:270px;background:#fff;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.28);padding:12px 12px 10px;text-align:left;color:#15242a;overflow:hidden}
+.pg .pgh{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #0e7c86;padding-bottom:4px;margin-bottom:6px}
+.pg .pgh span{font:900 9px Archivo;color:#0e7c86;letter-spacing:.1em}.pg .pgh i{width:26px;height:6px;border-radius:3px;background:#ffd23f}
+.pg b.pt{display:block;font:900 8.5px Archivo;color:#0b5f66;text-align:center;margin-bottom:5px}
+.pg b.ps{display:block;font:900 8.5px Archivo;color:#0b5f66;margin:7px 0 3px}
+.pg s{display:block;height:5px;background:#e4ecee;border-radius:3px;margin:3px 0;text-decoration:none}.pg s.sh{width:60%}
+.pg .tbl{display:grid;grid-template-columns:1fr 1.4fr;border:1px solid #cfe0e2;font:700 7.5px "Nunito Sans"}
+.pg .tbl em{font-style:normal;padding:2px 4px;border-bottom:1px solid #e4ecee}.pg .tbl em:nth-child(odd){background:#e3f4f5;font-weight:800}
+.pg .lv{display:grid;grid-template-columns:repeat(6,1fr);gap:3px}.pg .lv i{height:12px;border-radius:3px}
+.pg .obj{display:grid;grid-template-columns:1.6fr 1fr .8fr;border:1px solid #cfe0e2;border-top:0;font:700 7px "Nunito Sans"}.pg .obj:first-of-type{border-top:1px solid #cfe0e2}
+.pg .obj em{font-style:normal;padding:3px}.pg .obj em:last-child{color:#16a34a}
+.pg .atv{display:flex;gap:6px;align-items:center;border:1px solid #e4ecee;border-radius:6px;padding:4px;margin:4px 0}.pg .atv i{font-style:normal;font-size:14px}
+.pg .atv b{display:block;font:900 8px Archivo}.pg .atv span{flex:1}
+.pg .sig{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.pg .sig s{height:1px;background:#8aa}
+.mock .p1{left:50%;top:18px;transform:translateX(-58%) rotate(-4deg);z-index:3}
+.mock .p2{left:50%;top:8px;transform:translateX(-22%) rotate(5deg);z-index:2}
+.mock .p3{left:50%;top:0;transform:translateX(-80%) rotate(-12deg);z-index:1;opacity:.95}
+.mock .tag{position:absolute;z-index:5;font:900 14px Archivo;color:#fff;border-radius:10px;padding:7px 12px;box-shadow:0 8px 18px rgba(0,0,0,.25)}
+.mock .t1{background:#e0442e;left:2%;bottom:40px;transform:rotate(-8deg)}.mock .t2{background:#2b6cd4;right:2%;top:40px;transform:rotate(7deg)}
+.mock .stamp{position:absolute;z-index:6;right:6%;bottom:6px;background:#16a34a;color:#fff;font:900 14px Archivo;padding:9px 13px;border-radius:12px;transform:rotate(5deg);box-shadow:0 8px 18px rgba(0,0,0,.25)}
+.chips3{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+.chips3 span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:6px 12px;font-size:15px}
+.how{padding-top:24px}
+.steps3{display:grid;gap:12px;text-align:left}
+.steps3 .st{background:#fff;border:2px solid var(--line);border-radius:18px;padding:16px 16px 16px 76px;position:relative}
+.steps3 .ic{position:absolute;left:14px;top:16px;width:48px;height:48px;border-radius:14px;background:var(--tl);display:grid;place-items:center}
+.steps3 svg{width:28px;height:28px;fill:none;stroke:var(--t);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.steps3 b{display:block;font:900 20px Archivo}.steps3 span{color:var(--mut);font-size:17px}
+.inside .ins{display:grid;gap:16px}
+.inside .in{background:#fff;border:2px solid var(--line);border-radius:18px;padding:16px;display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center;text-align:left}
+.inside .in .pg{position:relative;width:150px;height:200px;transform:none;box-shadow:0 8px 20px rgba(0,0,0,.12);border:1px solid var(--line)}
+.inside .tx b{display:block;font:900 19px Archivo;line-height:1.2}.inside .tx span{display:block;color:var(--mut);font-size:16px;margin-top:4px}
+@media(max-width:400px){.inside .in{grid-template-columns:120px 1fr}.inside .in .pg{width:120px;height:170px;padding:8px}}
+.pains-s .vs{margin-top:6px}
+.price-s .ptab{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+.price-s .ptab div{background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px 10px;position:relative}
+.price-s .ptab span{display:block;color:var(--mut);font-size:16px}.price-s .ptab b{display:block;font:900 28px Archivo;color:var(--t)}
+.price-s .ptab small{display:block;color:var(--g);font-weight:800;font-size:14px}
+.price-s .ptab .hl{border-color:var(--g);background:#ecfbf1}.price-s .ptab .hl:before{content:"mais escolhido por AEE";position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:var(--g);color:#fff;font:900 11px Archivo;padding:3px 9px;border-radius:99px;white-space:nowrap}
+.price-s .extras{display:grid;gap:8px;margin-top:12px;text-align:left}
+.price-s .extras div{background:#fffbea;border:2px dashed #e6c74a;border-radius:14px;padding:12px 14px}.price-s .extras b{display:block;font-size:17px}.price-s .extras span{color:var(--mut);font-size:15px}
+#gerar{background:linear-gradient(180deg,#0b5f66,#084b51)}
+#wiz{border:0}
+.q h3{display:flex;align-items:center;gap:10px}
+.qi{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--tl);font-size:22px;flex:none}
+.legend2{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:6px 0 10px}
+.legend2 span{display:grid;grid-template-columns:auto 1fr;column-gap:6px;align-items:start;font-size:13px;color:var(--mut);background:#f6f9f9;border-radius:10px;padding:7px 8px;line-height:1.25}
+.legend2 i{width:12px;height:12px;border-radius:4px;margin-top:3px;grid-row:span 2}.legend2 b{color:var(--ink);font-size:13.5px}.legend2 small{font-size:12.5px}
+.area{background:#fbfdfd}
+.steps i{height:8px}.steps i.on{background:linear-gradient(90deg,#16a34a,#22c55e)}
+.faq details{transition:box-shadow .2s}.faq details[open]{box-shadow:0 6px 16px rgba(0,0,0,.06)}
 </style>
 </head>
 <body>
@@ -146,42 +205,63 @@ body.cred .hero,body.cred #venda>section:not(#gerar),body.cred #sticky,body.cred
 
 <div id="venda">
 <header class="hero"><div class="w">
- <div class="kick">Para professora, AEE e psicopedagoga</div>
- <h1>O PEI <em>do seu aluno</em> pronto em Word, sem copiar modelo</h1>
- <p class="sub">Você faz a avaliação inicial e conta o que observou. O sistema monta o Plano Educacional Individualizado completo: objetivos com critério e prazo, estratégias, adaptações e avaliação.</p>
- <div class="doc" aria-hidden="true"><div class="dt">PLANO EDUCACIONAL INDIVIDUALIZADO</div><h3>Estudante: J. P. S. · 2º ano</h3>
-  <div class="ln"><b>1</b>Identificação e apoios</div><div class="ln"><b>2</b>Avaliação pedagógica inicial</div><div class="ln"><b>3</b>Objetivos, critérios e prazos</div><div class="ln"><b>4</b>Estratégias e adaptações</div><div class="ln"><b>5</b>Responsáveis e revisão</div>
-  <div class="stamp">feito para ESTE aluno</div></div>
- <a class="btn y" href="#gerar" data-go>Montar o PEI do meu aluno<small>veja a prévia grátis antes de pagar</small></a>
- <p class="note">Leva uns 10 minutos. Você só paga se gostar.</p>
+ <div class="kick">Para professora regente, AEE e psicopedagoga</div>
+ <h1>O PEI <em>do seu aluno</em> pronto para assinar, em PDF e Word</h1>
+ <p class="sub">Você marca a avaliação inicial e conta o que observa. O sistema monta o Plano Educacional Individualizado completo, feito para aquele estudante.</p>
+ <div class="mock" aria-hidden="true"><div class="pg p3"><div class="pgh"><span>PEI</span><i></i></div><b class="ps">100 atividades</b><div class="atv"><i>🦕</i><span><b>Caça às sílabas</b><s></s></span></div><div class="atv"><i>🧩</i><span><b>Quebra-cabeça do nome</b><s></s></span></div><div class="atv"><i>⏱️</i><span><b>Desafio do timer</b><s></s></span></div><b class="ps">Assinaturas</b><div class="sig"><s></s><s></s></div></div><div class="pg p2"><div class="pgh"><span>PEI</span><i></i></div><b class="ps">3. Objetivos</b><div class="obj"><em>Manter a atenção por 10 min</em><em>4 de 5 aulas</em><em>☐ ☐ ☑</em></div><div class="obj"><em>Usar o cartão de pausa</em><em>3x por semana</em><em>☐ ☑ ☐</em></div><div class="obj"><em>Ler sílabas simples</em><em>15 de 20</em><em>☑ ☐ ☐</em></div><b class="ps">Estratégias</b><s></s><s class="sh"></s></div><div class="pg p1"><div class="pgh"><span>PEI</span><i></i></div><b class="pt">PLANO EDUCACIONAL INDIVIDUALIZADO</b><div class="tbl"><em>Estudante</em><em>J. P. S. · 7 anos</em><em>Etapa</em><em>2º ano · Manhã</em><em>Condição</em><em>TEA (laudo)</em><em>AEE</em><em>2x por semana</em></div><b class="ps">Perfil do estudante</b><s></s><s></s><s class="sh"></s><b class="ps">Avaliação inicial</b><div class="lv"><i class="l3"></i><i class="l2"></i><i class="l1"></i><i class="l2"></i><i class="l0"></i><i class="l1"></i></div></div><span class="tag t1">PDF</span><span class="tag t2">Word</span><span class="stamp">feito para ESTE aluno</span></div>
+ <div class="chips3"><span>✓ Objetivos com critério e prazo</span><span>✓ Pronto em ~1 minuto</span><span>✓ Prévia grátis</span></div>
+ <a class="btn y" href="#gerar" data-go>Montar o PEI do meu aluno<small>a partir de R$ 14,90 · veja a prévia antes de pagar</small></a>
 </div></header>
 
-<section><div class="w">
- <h2>Kit de modelo <em>não serve</em> pro seu aluno</h2>
- <p class="lead">Cada estudante é um. O PEI precisa falar dele, não de um aluno qualquer.</p>
- <div class="pains">
-  <div class="pain">Você compra um kit com centenas de arquivos e ainda tem que reescrever tudo.</div>
-  <div class="pain">A escola pede o PEI de vários alunos logo no começo do ano.</div>
-  <div class="pain">Você sabe o que o aluno precisa, mas o texto toma a sua noite.</div>
-  <div class="pain">Objetivo genérico demais, e a coordenação devolve para refazer.</div>
+
+
+
+
+
+
+
+
+
+
+<section class="how"><div class="w">
+ <h2>Como funciona</h2>
+ <div class="steps3">
+  <div class="st"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 3h6v3H9z"/><path d="M7 5H5v16h14V5h-2"/><path d="M8 12l2 2 4-4M8 17h8"/></svg></div><b>1. Você avalia</b><span>Marca como o aluno está em 24 itens e conta o que observa. Leva uns 10 minutos.</span></div>
+  <div class="st"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg></div><b>2. O PEI fica pronto</b><span>Objetivos por área, estratégias, adaptações e revisão. Você vê a prévia grátis.</span></div>
+  <div class="st"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 19h14"/></svg></div><b>3. Paga e baixa</b><span>Pix aqui na página. Caiu, você baixa em PDF e em Word na hora.</span></div>
  </div>
 </div></section>
-
-<section style="padding-top:0"><div class="w">
- <div class="vs"><div class="a"><b>Kit de modelos</b><ul><li>Texto igual para todo mundo</li><li>Você adapta sozinha</li><li>Horas por aluno</li></ul></div>
- <div class="b"><b>PEI na Mão</b><ul><li>Parte da sua avaliação</li><li>Objetivos com critério e prazo</li><li>Pronto para revisar e assinar</li></ul></div></div>
+<section class="inside"><div class="w">
+ <h2>Veja o que vem <em>no PEI dele</em></h2>
+ <div class="ins">
+  <div class="in"><div class="pg p1"><div class="pgh"><span>PEI</span><i></i></div><b class="pt">PLANO EDUCACIONAL INDIVIDUALIZADO</b><div class="tbl"><em>Estudante</em><em>J. P. S. · 7 anos</em><em>Etapa</em><em>2º ano · Manhã</em><em>Condição</em><em>TEA (laudo)</em><em>AEE</em><em>2x por semana</em></div><b class="ps">Perfil do estudante</b><s></s><s></s><s class="sh"></s><b class="ps">Avaliação inicial</b><div class="lv"><i class="l3"></i><i class="l2"></i><i class="l1"></i><i class="l2"></i><i class="l0"></i><i class="l1"></i></div></div><div class="tx"><b>Identificação, perfil e avaliação inicial</b><span>Os dados do estudante, os apoios e a sua avaliação em tabela.</span></div></div>
+  <div class="in"><div class="pg p2"><div class="pgh"><span>PEI</span><i></i></div><b class="ps">3. Objetivos</b><div class="obj"><em>Manter a atenção por 10 min</em><em>4 de 5 aulas</em><em>☐ ☐ ☑</em></div><div class="obj"><em>Usar o cartão de pausa</em><em>3x por semana</em><em>☐ ☑ ☐</em></div><div class="obj"><em>Ler sílabas simples</em><em>15 de 20</em><em>☑ ☐ ☐</em></div><b class="ps">Estratégias</b><s></s><s class="sh"></s></div><div class="tx"><b>Objetivos com critério e prazo</b><span>Por área prioritária, com espaço para marcar o andamento.</span></div></div>
+  <div class="in"><div class="pg p3"><div class="pgh"><span>PEI</span><i></i></div><b class="ps">100 atividades</b><div class="atv"><i>🦕</i><span><b>Caça às sílabas</b><s></s></span></div><div class="atv"><i>🧩</i><span><b>Quebra-cabeça do nome</b><s></s></span></div><div class="atv"><i>⏱️</i><span><b>Desafio do timer</b><s></s></span></div><b class="ps">Assinaturas</b><div class="sig"><s></s><s></s></div></div><div class="tx"><b>Estratégias, adaptações e assinaturas</b><span>Recursos, responsáveis, revisão e orientações para a família.</span></div></div>
+ </div>
 </div></section>
-
+<section class="pains-s"><div class="w">
+ <h2>Kit de modelo <em>não serve</em> pro seu aluno</h2>
+ <p class="lead">O PEI precisa falar do estudante que está na sua sala, não de um aluno qualquer.</p>
+ <div class="vs"><div class="a"><b>Kit de modelos</b><ul><li>Texto igual para todo mundo</li><li>Você reescreve tudo sozinha</li><li>Horas por aluno</li><li>Objetivo genérico, a coordenação devolve</li></ul></div>
+ <div class="b"><b>PEI na Mão</b><ul><li>Parte da sua avaliação</li><li>Objetivos com critério e prazo</li><li>Minutos por aluno</li><li>Pronto para revisar e assinar</li></ul></div></div>
+</div></section>
+<section class="price-s"><div class="w">
+ <h2>Quanto custa</h2>
+ <p class="lead">Você escolhe quantos alunos na hora do Pix. O primeiro sai por R$ 14,90 e cada aluno a mais por R$ 2,50.</p>
+ <div class="ptab"><div><span>1 aluno</span><b>R$ 14,90</b></div><div><span>3 alunos</span><b>R$ 19,90</b></div><div class="hl"><span>5 alunos</span><b>R$ 24,90</b><small>R$ 4,98 cada</small></div><div><span>10 alunos</span><b>R$ 37,40</b><small>R$ 3,74 cada</small></div></div>
+ <div class="extras"><div><b>+ Relatório de acompanhamento</b><span>modelo bimestral ligado aos objetivos · R$ 9,90</span></div><div><b>+ 100 atividades adaptadas por aluno</b><span>com o tema que ele gosta · R$ 9,90</span></div></div>
+ <a class="btn" href="#gerar" data-go>Montar o PEI do meu aluno<small>a prévia é grátis</small></a>
+</div></section>
 <section id="gerar"><div class="w">
  <h2 style="color:#fff">Monte o PEI <em style="color:var(--ink)">agora</em></h2>
- <p class="lead">7 etapas rápidas. A prévia sai na hora.</p>
+ <p class="lead">7 etapas rápidas, uns 10 minutos. A prévia sai na hora e é grátis.</p>
  <div class="card" id="wiz">
   <div class="credbox" id="credbox" hidden>✓ Pedido pago. Monte agora o PEI do <b>próximo aluno</b>: é só responder de novo.</div>
   <div class="stepinfo"><span id="stepn">Etapa 1 de 7</span><span id="stepname">Identificação</span></div>
   <div class="steps" id="steps"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 
   <div class="q on" data-q="1" data-name="Identificação">
-   <h3>Identificação</h3>
+   <h3><span class="qi">🪪</span>Identificação</h3>
    <p class="h">Use só as iniciais. O nome completo você coloca depois, no Word.</p>
    <div class="row2"><div><label class="f">Iniciais do estudante</label><input id="ini" maxlength="12" placeholder="J. P. S." autocomplete="off"></div><div><label class="f">Idade</label><input id="idade" inputmode="numeric" maxlength="2" placeholder="7"></div></div>
    <div class="row2"><div><label class="f">Ano / etapa</label><select id="etapa"><option>Educação Infantil</option><option>1º ano</option><option selected>2º ano</option><option>3º ano</option><option>4º ano</option><option>5º ano</option><option>6º ano</option><option>7º ano</option><option>8º ano</option><option>9º ano</option><option>Ensino Médio</option><option>EJA</option></select></div>
@@ -194,7 +274,7 @@ body.cred .hero,body.cred #venda>section:not(#gerar),body.cred #sticky,body.cred
   </div>
 
   <div class="q" data-q="2" data-name="Condição e apoios">
-   <h3>Condição e apoios</h3>
+   <h3><span class="qi">🤝</span>Condição e apoios</h3>
    <p class="h">Conforme laudo ou o que a família informou. Pode marcar mais de uma.</p>
    <div class="chips" id="cond" data-multi>
     <button class="chip" type="button">TEA (autismo)</button><button class="chip" type="button">TDAH</button><button class="chip" type="button">Deficiência intelectual</button><button class="chip" type="button">Dislexia</button><button class="chip" type="button">Discalculia</button><button class="chip" type="button">Deficiência física</button><button class="chip" type="button">Deficiência visual</button><button class="chip" type="button">Deficiência auditiva / surdez</button><button class="chip" type="button">Síndrome de Down</button><button class="chip" type="button">Altas habilidades</button><button class="chip" type="button">Sem laudo, em observação</button>
@@ -211,23 +291,23 @@ body.cred .hero,body.cred #venda>section:not(#gerar),body.cred #sticky,body.cred
   </div>
 
   <div class="q" data-q="3" data-name="Avaliação inicial (1/2)">
-   <h3>Avaliação pedagógica inicial</h3>
+   <h3><span class="qi">📋</span>Avaliação pedagógica inicial</h3>
    <p class="h">Como o estudante está hoje em cada item. Pule o que você ainda não observou.</p>
-   <div class="legend"><span><i class="l0"></i>Não realiza</span><span><i class="l1"></i>Muito apoio</span><span><i class="l2"></i>Pouco apoio</span><span><i class="l3"></i>Sozinho</span></div>
+   <div class="legend2"><span><i class="l0"></i><b>Não realiza</b><small>ainda não faz</small></span><span><i class="l1"></i><b>Muito apoio</b><small>faz com ajuda em quase tudo</small></span><span><i class="l2"></i><b>Pouco apoio</b><small>faz com uma dica ou lembrete</small></span><span><i class="l3"></i><b>Sozinho</b><small>faz sem ajuda</small></span></div>
    <div id="av1"></div>
    <button class="btn" type="button" data-next>Continuar</button><button class="back" type="button" data-back>← voltar</button><div class="err"></div>
   </div>
 
   <div class="q" data-q="4" data-name="Avaliação inicial (2/2)">
-   <h3>Avaliação pedagógica inicial</h3>
+   <h3><span class="qi">📋</span>Avaliação pedagógica inicial</h3>
    <p class="h">Mais 4 áreas. Pule o que você ainda não observou.</p>
-   <div class="legend"><span><i class="l0"></i>Não realiza</span><span><i class="l1"></i>Muito apoio</span><span><i class="l2"></i>Pouco apoio</span><span><i class="l3"></i>Sozinho</span></div>
+   <div class="legend2"><span><i class="l0"></i><b>Não realiza</b><small>ainda não faz</small></span><span><i class="l1"></i><b>Muito apoio</b><small>faz com ajuda em quase tudo</small></span><span><i class="l2"></i><b>Pouco apoio</b><small>faz com uma dica ou lembrete</small></span><span><i class="l3"></i><b>Sozinho</b><small>faz sem ajuda</small></span></div>
    <div id="av2"></div>
    <button class="btn" type="button" data-next>Continuar</button><button class="back" type="button" data-back>← voltar</button><div class="err"></div>
   </div>
 
   <div class="q" data-q="5" data-name="Observações">
-   <h3>O que você observa</h3>
+   <h3><span class="qi">👀</span>O que você observa</h3>
    <label class="f">Potencialidades: o que ele faz bem</label>
    <textarea id="pot" maxlength="700" placeholder="Ex.: ótima memória visual; sabe o nome de vários dinossauros; capricha no desenho"></textarea>
    <label class="f">Como as dificuldades aparecem na sala</label>
@@ -238,7 +318,7 @@ body.cred .hero,body.cred #venda>section:not(#gerar),body.cred #sticky,body.cred
   </div>
 
   <div class="q" data-q="6" data-name="Estratégias e interesses">
-   <h3>O que funciona com ele</h3>
+   <h3><span class="qi">💡</span>O que funciona com ele</h3>
    <div class="chips" id="estr" data-multi>
     <button class="chip" type="button">Rotina visual</button><button class="chip" type="button">Atividade curta e dividida</button><button class="chip" type="button">Material concreto</button><button class="chip" type="button">Elogio imediato</button><button class="chip" type="button">Sentar perto da professora</button><button class="chip" type="button">Antecipar mudanças</button><button class="chip" type="button">Usar o tema que ele gosta</button><button class="chip" type="button">Pausas combinadas</button><button class="chip" type="button">Comunicação por imagens</button><button class="chip" type="button">Tempo extra</button>
    </div>
@@ -249,7 +329,7 @@ body.cred .hero,body.cred #venda>section:not(#gerar),body.cred #sticky,body.cred
   </div>
 
   <div class="q" data-q="7" data-name="Conferir">
-   <h3>Conferir e montar</h3>
+   <h3><span class="qi">✅</span>Conferir e montar</h3>
    <div id="resumo" class="resumo"></div>
    <div class="priv">🔒 Não pedimos o nome do estudante. O PEI fica guardado só para você abrir pelo seu link, por 45 dias.</div>
    <button class="btn" type="button" id="goPEI">Montar o PEI</button><button class="back" type="button" data-back>← voltar e mudar</button><div class="err"></div>
@@ -258,18 +338,6 @@ body.cred .hero,body.cred #venda>section:not(#gerar),body.cred #sticky,body.cred
   <div class="q" data-q="8"><div class="load"><i class="spin"></i><b id="ldm">Lendo a sua avaliação...</b><span>leva cerca de 1 minuto, não feche a página</span></div></div>
   <div class="q pv" data-q="9" id="prev"></div>
  </div>
-</div></section>
-
-<section><div class="w">
- <h2>O que vem no <em>PEI dele</em></h2>
- <div class="grid">
-  <div class="it"><div class="ic">1</div><div><b>Identificação e apoios</b><span>Etapa, condição informada, AEE, profissional de apoio e atendimentos.</span></div></div>
-  <div class="it"><div class="ic">2</div><div><b>Avaliação pedagógica inicial</b><span>A sua avaliação em tabela, por área, com o nível de cada item.</span></div></div>
-  <div class="it"><div class="ic">3</div><div><b>Objetivos com critério e prazo</b><span>Objetivo geral e específicos por área prioritária, medíveis.</span></div></div>
-  <div class="it"><div class="ic">4</div><div><b>Estratégias, adaptações e recursos</b><span>Curriculares, de avaliação, de espaço, tempo e material.</span></div></div>
-  <div class="it"><div class="ic">5</div><div><b>Responsáveis, revisão e família</b><span>Quem faz o quê, como acompanhar e orientações para casa.</span></div></div>
- </div>
- <a class="btn" href="#gerar" data-go>Montar o PEI do meu aluno<small>prévia grátis · R$ 14,90 + R$ 2,50 por aluno a mais</small></a>
 </div></section>
 
 <section class="faq"><div class="w">

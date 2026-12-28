@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>PEI na Mão · o PEI do seu aluno pronto em Word</title>
+<meta name="description" content="Faça a avaliação inicial do seu aluno e receba o PEI (Plano Educacional Individualizado) completo em Word: objetivos com critério e prazo, estratégias e adaptações.">
+<meta name="theme-color" content="#0b5f66">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Nunito+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1429011679079299');fbq('track','PageView');</script><style>
+:root{--t:#0b5f66;--t2:#0e7c86;--tl:#e3f4f5;--c:#ff6b4a;--c2:#ffe1d8;--y:#ffd23f;--g:#16a34a;--r:#e0442e;--ink:#15242a;--mut:#56686e;--bg:#f6f9f9;--line:#dbe7e8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:700 19px/1.5 "Nunito Sans",system-ui,sans-serif;text-align:center;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;font-weight:900;line-height:1.1;margin:0;letter-spacing:-.01em}
+.w{max-width:640px;margin:0 auto;padding:0 18px}
+.bar{position:sticky;top:0;z-index:50;background:var(--c);color:#fff;font:900 16px/1.25 Archivo,sans-serif;padding:11px 14px;box-shadow:0 3px 12px rgba(0,0,0,.15)}
+.bar span{transition:opacity .25s}
+.hero{background:radial-gradient(120% 90% at 50% 0%,#11858f 0%,var(--t) 65%);color:#fff;padding:30px 0 40px}
+.kick{display:inline-block;background:rgba(255,255,255,.14);border:2px dashed rgba(255,255,255,.4);border-radius:99px;padding:6px 16px;font-size:16px;margin-bottom:14px}
+.hero h1{font-size:clamp(33px,8.8vw,54px)}.hero h1 em{font-style:normal;color:var(--y)}
+.hero p.sub{font-size:20px;color:#d7f0f2;margin:14px auto 0;max-width:540px}
+.doc{position:relative;margin:26px auto 8px;max-width:350px;background:#fff;color:var(--ink);border-radius:12px;padding:18px 18px 14px;text-align:left;box-shadow:0 30px 60px rgba(0,0,0,.3);transform:rotate(-2deg)}
+.doc:before{content:"";position:absolute;inset:10px -10px -10px 10px;background:#cfe6e8;border-radius:12px;z-index:-1;transform:rotate(4deg)}
+.doc .dt{font:900 12px Archivo;letter-spacing:.1em;color:var(--t2);text-align:center}
+.doc h3{font-size:18px;text-align:center;margin:4px 0 10px}
+.doc .ln{display:flex;gap:8px;align-items:center;font-size:14px;border-bottom:1px dotted #c6d6d8;padding:5px 0}
+.doc .ln b{flex:none;width:22px;height:22px;border-radius:6px;background:var(--tl);color:var(--t);display:grid;place-items:center;font:900 12px Archivo}
+.doc .stamp{position:absolute;right:-12px;bottom:-16px;background:var(--g);color:#fff;font:900 14px Archivo;padding:9px 13px;border-radius:12px;transform:rotate(6deg);box-shadow:0 8px 18px rgba(0,0,0,.25)}
+.btn{display:block;width:100%;max-width:520px;margin:22px auto 0;border:0;border-radius:16px;background:var(--g);color:#fff;font:900 22px/1.15 Archivo,sans-serif;padding:20px 16px;cursor:pointer;text-decoration:none;box-shadow:0 6px 0 #0f7a36;text-align:center}
+.btn:active{transform:translateY(3px);box-shadow:0 3px 0 #0f7a36}
+.btn small{display:block;font:800 15px "Nunito Sans";opacity:.92;margin-top:5px}
+.btn.y{background:var(--y);color:var(--ink);box-shadow:0 6px 0 #d4a800}.btn.o{background:#fff;color:var(--t);box-shadow:0 4px 0 #cfe0e2;border:2px solid #cfe0e2}
+.btn[disabled]{opacity:.6;cursor:wait}
+.note{font-size:16px;color:#c8e8eb;margin-top:12px}
+section{padding:40px 0}
+h2{font-size:clamp(29px,7.2vw,41px);margin-bottom:12px}h2 em{font-style:normal;background:linear-gradient(transparent 58%,var(--c2) 58%)}
+.lead{color:var(--mut);margin:0 auto 18px;max-width:540px}
+.pains{display:grid;gap:10px;text-align:left}
+.pain{background:#fff;border:2px solid var(--line);border-radius:14px;padding:14px 16px 14px 52px;position:relative}
+.pain:before{content:"✕";position:absolute;left:16px;top:13px;width:26px;height:26px;border-radius:50%;background:#fde4e0;color:var(--r);display:grid;place-items:center;font:900 15px Archivo}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:left;font-size:16px}
+.vs div{border-radius:16px;padding:14px}.vs .a{background:#fdeae6}.vs .b{background:#e3f6ea}.vs b{display:block;font:900 18px Archivo;margin-bottom:6px}
+.vs ul{margin:0;padding-left:18px}
+/* gerador */
+#gerar{background:var(--t);color:#fff;scroll-margin-top:46px}#gerar .lead{color:#cbe9ec}
+.card{background:#fff;color:var(--ink);border-radius:20px;padding:22px 18px;text-align:left;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.steps{display:flex;gap:6px;margin-bottom:16px}.steps i{flex:1;height:7px;border-radius:9px;background:#e1eced}.steps i.on{background:var(--g)}
+.q{display:none}.q.on{display:block;animation:in .3s}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.q h3{font-size:25px;margin-bottom:6px}.q p.h{color:var(--mut);font-size:16px;margin:0 0 12px}
+label.f{display:block;font-size:16px;margin:14px 0 6px}
+input,select,textarea{width:100%;font:700 19px "Nunito Sans",sans-serif;color:var(--ink);border:2px solid #cddcde;border-radius:12px;padding:13px;background:#fbfdfd;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--g);background:#fff}textarea{min-height:90px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:2px solid #cddcde;background:#fbfdfd;border-radius:99px;padding:9px 14px;font:800 16px "Nunito Sans";cursor:pointer;color:var(--ink)}
+.chip.sel{background:var(--tl);border-color:var(--t2);color:var(--t)}
+.chip.sel:before{content:"✓ "}
+.opts{display:grid;gap:9px}.opt{display:flex;gap:12px;align-items:center;border:2px solid #cddcde;border-radius:14px;padding:13px 14px;cursor:pointer;background:#fbfdfd}
+.opt input{width:22px;height:22px;flex:none;accent-color:var(--g)}.opt b{display:block;font-size:18px}.opt span{display:block;font-size:15px;color:var(--mut)}
+.opt.sel{border-color:var(--g);background:#ecfbf1}
+.back{background:none;border:0;color:var(--mut);font:800 16px "Nunito Sans";margin-top:12px;cursor:pointer;width:100%}
+.err{color:var(--r);font-size:16px;min-height:22px;margin-top:8px}
+.priv{background:var(--tl);border-radius:12px;padding:10px 12px;font-size:14px;color:var(--t);margin-top:12px}
+.load{text-align:center;padding:26px 6px}.load b{display:block;font:900 22px Archivo;margin:14px 0 6px}.load span{color:var(--mut);font-size:16px}
+.spin{display:inline-block;width:46px;height:46px;border:5px solid #dbe9ea;border-top-color:var(--g);border-radius:50%;animation:sp 1s linear infinite}
+.spin.s{width:20px;height:20px;border-width:3px;vertical-align:-4px;margin-right:8px;border-color:rgba(255,255,255,.4);border-top-color:#fff}
+@keyframes sp{to{transform:rotate(360deg)}}
+/* prévia do PEI */
+.pv .pt{font:900 14px Archivo;letter-spacing:.08em;color:var(--g);text-transform:uppercase}
+.pv h3{font-size:24px;margin:6px 0 14px}
+.blk{background:#f3f8f8;border-radius:14px;padding:14px;margin-top:10px;font-size:17px}
+.blk small{display:block;font:900 13px Archivo;letter-spacing:.06em;color:var(--mut);text-transform:uppercase;margin-bottom:6px}
+.blk ul{margin:0;padding-left:20px}.blk li{margin:3px 0}
+.goal{border-left:4px solid var(--t2);padding:2px 0 2px 10px;margin:8px 0}.goal b{display:block;font-size:16px;color:var(--t)}
+.lock{position:relative;overflow:hidden}.lock .fake{filter:blur(5px);user-select:none;pointer-events:none;color:#7b8b90;font-size:16px}
+.lock .tag{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font:900 16px Archivo}
+.lock .tag span{background:var(--y);padding:8px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.inc{display:grid;gap:8px;text-align:left;margin-top:14px}.inc div{display:flex;gap:10px;align-items:flex-start;font-size:17px}
+.inc div:before{content:"✓";flex:none;width:26px;height:26px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;font:900 15px Archivo;margin-top:1px}
+.price{margin-top:16px;text-align:center}.price strong{display:block;font:900 46px/1 Archivo;color:var(--g);margin-top:4px}
+.grid{display:grid;gap:12px;text-align:left}
+.it{background:#fff;border:2px solid var(--line);border-radius:16px;padding:16px;display:flex;gap:14px}
+.it .ic{flex:none;width:46px;height:46px;border-radius:12px;background:var(--t);color:var(--y);display:grid;place-items:center;font:900 20px Archivo}
+.it b{display:block;font:900 20px Archivo}.it span{color:var(--mut);font-size:17px}
+.faq details{background:#fff;border:2px solid var(--line);border-radius:14px;margin-top:10px;text-align:left}
+.faq summary{cursor:pointer;padding:16px;font:900 19px Archivo;list-style:none}.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";float:right;color:var(--g)}.faq details[open] summary:after{content:"–"}
+.faq p{margin:0;padding:0 16px 16px;color:var(--mut);font-size:17px}
+footer{padding:30px 18px 110px;color:var(--mut);font-size:14px}
+/* Pix */
+.pxm{position:fixed;inset:0;z-index:90;background:rgba(8,25,28,.6);display:none;align-items:flex-end;justify-content:center}.pxm.on{display:flex}
+.pxb{background:#fff;width:100%;max-width:560px;max-height:94vh;overflow:auto;border-radius:22px 22px 0 0;padding:18px 18px 26px;text-align:left;animation:in .25s}
+@media(min-width:700px){.pxm{align-items:center}.pxb{border-radius:22px}}
+.pxh{display:flex;justify-content:space-between;align-items:center}.pxh b{font:900 21px Archivo}.pxx{border:0;background:#eef4f4;width:40px;height:40px;border-radius:50%;font-size:24px;cursor:pointer}
+.bump{display:flex;gap:12px;border:2px dashed #e6c74a;background:#fffbea;border-radius:14px;padding:13px;margin-top:10px;cursor:pointer;align-items:flex-start}
+.bump input{width:24px;height:24px;flex:none;accent-color:var(--g);margin-top:2px}.bump b{display:block;font-size:17px}.bump span{display:block;color:var(--mut);font-size:15px}.bump em{font-style:normal;color:var(--g);font-weight:900;white-space:nowrap}
+.bump.sel{border-style:solid;border-color:var(--g);background:#ecfbf1}
+.sum{background:#f3f8f8;border-radius:12px;padding:12px 14px;margin-top:12px;font-size:16px}.sum div{display:flex;justify-content:space-between;gap:10px;padding:3px 0}
+.sum .tot{border-top:2px solid #d8e6e7;margin-top:6px;padding-top:8px;font-size:19px}.sum .tot strong{color:var(--g);font:900 22px Archivo}
+.qr{text-align:center}.qrbox{width:200px;height:200px;margin:10px auto;border-radius:12px;border:2px solid var(--line);background:repeating-conic-gradient(#15242a 0 25%,#fff 0 50%) 0 0/20px 20px}
+.wait{display:flex;gap:10px;align-items:center;justify-content:center;background:#ecfbf1;color:#0f7a36;border-radius:12px;padding:12px;margin-top:12px;font-size:16px}
+.wait .spin{width:22px;height:22px;border-width:3px;border-color:#bfe9cf;border-top-color:var(--g)}
+.fine{font-size:14px;color:var(--mut);text-align:center;margin-top:10px}
+/* PEI completo */
+#full{display:none;text-align:left}#full.on{display:block}
+#full .sec{background:#fff;border:2px solid var(--line);border-radius:16px;padding:16px;margin-top:12px}
+#full .sec h3{font-size:20px;color:var(--t);margin-bottom:8px}
+#full table{width:100%;border-collapse:collapse;font-size:15px}#full td,#full th{border:1px solid var(--line);padding:7px;text-align:left;vertical-align:top}#full th{background:var(--tl)}
+.demo{position:fixed;left:0;right:0;bottom:0;z-index:99;background:var(--r);color:#fff;font:800 13px sans-serif;text-align:center;padding:6px;pointer-events:none}
+
+.opc{color:var(--mut);font-weight:700}
+.stepinfo{display:flex;justify-content:space-between;font:900 14px Archivo;color:var(--mut);margin-bottom:8px}.stepinfo span:last-child{color:var(--t)}
+.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:13px;color:var(--mut);margin:4px 0 6px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:4px;vertical-align:-1px}
+.l0{background:#e0442e}.l1{background:#f59e0b}.l2{background:#3b9fd8}.l3{background:#16a34a}
+.area{border:2px solid var(--line);border-radius:14px;padding:12px;margin-top:12px}
+.area .an{font:900 17px Archivo;color:var(--t);margin-bottom:4px}
+.ind{padding:8px 0;border-top:1px dashed var(--line)}.ind:first-of-type{border-top:0}
+.ind>span{display:block;font-size:16px;margin-bottom:6px}
+.seg{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+.seg button{border:2px solid #d5e2e3;background:#fff;border-radius:10px;padding:8px 2px;font:800 12px/1.15 "Nunito Sans";color:var(--mut);cursor:pointer;min-height:44px}
+.seg button.on{color:#fff;border-color:transparent}
+.seg button.l0.on{background:#e0442e}.seg button.l1.on{background:#f59e0b}.seg button.l2.on{background:#3b9fd8}.seg button.l3.on{background:#16a34a}
+.resumo{background:#f3f8f8;border-radius:14px;padding:12px 14px;font-size:16px;display:grid;gap:4px}
+.crit{font-size:14px;color:var(--mut)}
+.wm{position:relative;overflow:hidden}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(246,249,249,.95);backdrop-filter:blur(6px);border-top:1px solid var(--line);transform:translateY(120%);transition:transform .3s}
+.sticky.on{transform:none}.sticky .btn{margin:0 auto;padding:15px;font-size:19px}
+.qr img{width:220px;height:220px;margin:8px auto;display:block;border:2px solid var(--line);border-radius:12px}
+.qr textarea{min-height:70px;font-size:13px;word-break:break-all;margin-top:8px}
+footer{padding-bottom:110px}
+</style>
+</head>
+<body>
+<div class="bar"><span id="bart"></span></div>
+
+<div id="venda">
+<header class="hero"><div class="w">
+ <div class="kick">Para professora, AEE e psicopedagoga</div>
+ <h1>O PEI <em>do seu aluno</em> pronto em Word, sem copiar modelo</h1>
+ <p class="sub">Você faz a avaliação inicial e conta o que observou. O sistema monta o Plano Educacional Individualizado completo: objetivos com critério e prazo, estratégias, adaptações e avaliação.</p>
+ <div class="doc" aria-hidden="true"><div class="dt">PLANO EDUCACIONAL INDIVIDUALIZADO</div><h3>Estudante: J. P. S. · 2º ano</h3>
+  <div class="ln"><b>1</b>Identificação e apoios</div><div class="ln"><b>2</b>Avaliação pedagógica inicial</div><div class="ln"><b>3</b>Objetivos, critérios e prazos</div><div class="ln"><b>4</b>Estratégias e adaptações</div><div class="ln"><b>5</b>Responsáveis e revisão</div>
+  <div class="stamp">feito para ESTE aluno</div></div>
+ <a class="btn y" href="#gerar" data-go>Montar o PEI do meu aluno<small>veja a prévia grátis antes de pagar</small></a>
+ <p class="note">Leva uns 10 minutos. Você só paga se gostar.</p>
+</div></header>
+
+<section><div class="w">
+ <h2>Kit de modelo <em>não serve</em> pro seu aluno</h2>
+ <p class="lead">Cada estudante é um. O PEI precisa falar dele, não de um aluno qualquer.</p>
+ <div class="pains">
+  <div class="pain">Você compra um kit com centenas de arquivos e ainda tem que reescrever tudo.</div>
+  <div class="pain">A escola pede o PEI de vários alunos logo no começo do ano.</div>
+  <div class="pain">Você sabe o que o aluno precisa, mas o texto toma a sua noite.</div>
+  <div class="pain">Objetivo genérico demais, e a coordenação devolve para refazer.</div>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="w">
+ <div class="vs"><div class="a"><b>Kit de modelos</b><ul><li>Texto igual para todo mundo</li><li>Você adapta sozinha</li><li>Horas por aluno</li></ul></div>
+ <div class="b"><b>PEI na Mão</b><ul><li>Parte da sua avaliação</li><li>Objetivos com critério e prazo</li><li>Pronto para revisar e assinar</li></ul></div></div>
+</div></section>
+
+<section id="gerar"><div class="w">
+ <h2 style="color:#fff">Monte o PEI <em style="color:var(--ink)">agora</em></h2>
+ <p class="lead">7 etapas rápidas. A prévia sai na hora.</p>
+ <div class="card" id="wiz">
+  <div class="stepinfo"><span id="stepn">Etapa 1 de 7</span><span id="stepname">Identificação</span></div>
+  <div class="steps" id="steps"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+  <div class="q on" data-q="1" data-name="Identificação">
+   <h3>Identificação</h3>
+   <p class="h">Use só as iniciais. O nome completo você coloca depois, no Word.</p>
+   <div class="row2"><div><label class="f">Iniciais do estudante</label><input id="ini" maxlength="12" placeholder="J. P. S." autocomplete="off"></div><div><label class="f">Idade</label><input id="idade" inputmode="numeric" maxlength="2" placeholder="7"></div></div>
+   <div class="row2"><div><label class="f">Ano / etapa</label><select id="etapa"><option>Educação Infantil</option><option>1º ano</option><option selected>2º ano</option><option>3º ano</option><option>4º ano</option><option>5º ano</option><option>6º ano</option><option>7º ano</option><option>8º ano</option><option>9º ano</option><option>Ensino Médio</option><option>EJA</option></select></div>
+   <div><label class="f">Turno</label><select id="turno"><option>Manhã</option><option>Tarde</option><option>Integral</option><option>Noite</option></select></div></div>
+   <label class="f">Escola <span class="opc">(opcional)</span></label><input id="escola" maxlength="100" placeholder="EM Monteiro Lobato">
+   <label class="f">Quem está elaborando</label>
+   <select id="papel"><option>Professora regente</option><option selected>Professora do AEE</option><option>Psicopedagoga</option><option>Coordenação pedagógica</option><option>Profissional de apoio</option></select>
+   <div class="row2"><div><label class="f">Vigência</label><select id="periodo"><option>Bimestre</option><option>Trimestre</option><option selected>Semestre</option><option>Ano letivo</option></select></div><div><label class="f">Início</label><input id="inicio" type="date"></div></div>
+   <button class="btn" type="button" data-next>Continuar</button><div class="err"></div>
+  </div>
+
+  <div class="q" data-q="2" data-name="Condição e apoios">
+   <h3>Condição e apoios</h3>
+   <p class="h">Conforme laudo ou o que a família informou. Pode marcar mais de uma.</p>
+   <div class="chips" id="cond" data-multi>
+    <button class="chip" type="button">TEA (autismo)</button><button class="chip" type="button">TDAH</button><button class="chip" type="button">Deficiência intelectual</button><button class="chip" type="button">Dislexia</button><button class="chip" type="button">Discalculia</button><button class="chip" type="button">Deficiência física</button><button class="chip" type="button">Deficiência visual</button><button class="chip" type="button">Deficiência auditiva / surdez</button><button class="chip" type="button">Síndrome de Down</button><button class="chip" type="button">Altas habilidades</button><button class="chip" type="button">Sem laudo, em observação</button>
+   </div>
+   <label class="f">Documento</label>
+   <select id="documento"><option>Laudo médico</option><option>Relatório de outro profissional</option><option>Em investigação</option><option>Informação da família</option><option>Nenhum ainda</option></select>
+   <div class="row2"><div><label class="f">Frequenta o AEE?</label><select id="aee"><option>Não frequenta</option><option>1x por semana</option><option selected>2x por semana</option><option>3x ou mais por semana</option></select></div>
+   <div><label class="f">Profissional de apoio em sala?</label><select id="apoio"><option value="sim">Sim</option><option value="nao" selected>Não</option></select></div></div>
+   <label class="f">Atendimentos fora da escola <span class="opc">(se souber)</span></label>
+   <div class="chips" id="terap" data-multi><button class="chip" type="button">Fonoaudiologia</button><button class="chip" type="button">Terapia ocupacional</button><button class="chip" type="button">Psicologia</button><button class="chip" type="button">Psicopedagogia</button><button class="chip" type="button">Fisioterapia</button><button class="chip" type="button">Neuropediatria</button><button class="chip" type="button">Psiquiatria infantil</button></div>
+   <label class="f">Cuidados de rotina na escola <span class="opc">(opcional)</span></label>
+   <input id="cuidados" maxlength="300" placeholder="Ex.: usa abafador de som; precisa de ajuda no lanche">
+   <button class="btn" type="button" data-next>Continuar</button><button class="back" type="button" data-back>← voltar</button><div class="err"></div>
+  </div>
+
+  <div class="q" data-q="3" data-name="Avaliação inicial (1/2)">
+   <h3>Avaliação pedagógica inicial</h3>
+   <p class="h">Como o estudante está hoje em cada item. Pule o que você ainda não observou.</p>
+   <div class="legend"><span><i class="l0"></i>Não realiza</span><span><i class="l1"></i>Muito apoio</span><span><i class="l2"></i>Pouco apoio</span><span><i class="l3"></i>Sozinho</span></div>
+   <div id="av1"></div>
+   <button class="btn" type="button" data-next>Continuar</button><button class="back" type="button" data-back>← voltar</button><div class="err"></div>
+  </div>
+
+  <div class="q" data-q="4" data-name="Avaliação inicial (2/2)">
+   <h3>Avaliação pedagógica inicial</h3>
+   <p class="h">Mais 4 áreas. Pule o que você ainda não observou.</p>
+   <div class="legend"><span><i class="l0"></i>Não realiza</span><span><i class="l1"></i>Muito apoio</span><span><i class="l2"></i>Pouco apoio</span><span><i class="l3"></i>Sozinho</span></div>
+   <div id="av2"></div>
+   <button class="btn" type="button" data-next>Continuar</button><button class="back" type="button" data-back>← voltar</button><div class="err"></div>
+  </div>
+
+  <div class="q" data-q="5" data-name="Observações">
+   <h3>O que você observa</h3>
+   <label class="f">Potencialidades: o que ele faz bem</label>
+   <textarea id="pot" maxlength="700" placeholder="Ex.: ótima memória visual; sabe o nome de vários dinossauros; capricha no desenho"></textarea>
+   <label class="f">Como as dificuldades aparecem na sala</label>
+   <textarea id="dif" maxlength="700" placeholder="Ex.: se desorganiza com barulho e sai da sala; não termina atividade longa; ainda não junta sílabas"></textarea>
+   <label class="f">Barreiras que você percebe</label>
+   <div class="chips" id="barr" data-multi><button class="chip" type="button">Comunicacionais</button><button class="chip" type="button">Pedagógicas</button><button class="chip" type="button">Sensoriais</button><button class="chip" type="button">Atitudinais</button><button class="chip" type="button">Arquitetônicas</button><button class="chip" type="button">Tecnológicas</button></div>
+   <button class="btn" type="button" data-next>Continuar</button><button class="back" type="button" data-back>← voltar</button><div class="err"></div>
+  </div>
+
+  <div class="q" data-q="6" data-name="Estratégias e interesses">
+   <h3>O que funciona com ele</h3>
+   <div class="chips" id="estr" data-multi>
+    <button class="chip" type="button">Rotina visual</button><button class="chip" type="button">Atividade curta e dividida</button><button class="chip" type="button">Material concreto</button><button class="chip" type="button">Elogio imediato</button><button class="chip" type="button">Sentar perto da professora</button><button class="chip" type="button">Antecipar mudanças</button><button class="chip" type="button">Usar o tema que ele gosta</button><button class="chip" type="button">Pausas combinadas</button><button class="chip" type="button">Comunicação por imagens</button><button class="chip" type="button">Tempo extra</button>
+   </div>
+   <label class="f">Interesses do estudante</label><input id="inter" maxlength="300" placeholder="Ex.: dinossauros, carros, músicas infantis">
+   <label class="f">O que evitar</label><input id="evitar" maxlength="300" placeholder="Ex.: gritos, mudança de sala sem aviso">
+   <label class="f">Família <span class="opc">(opcional)</span></label><input id="familia" maxlength="400" placeholder="Ex.: mãe participa e quer foco na leitura">
+   <button class="btn" type="button" data-next>Continuar</button><button class="back" type="button" data-back>← voltar</button><div class="err"></div>
+  </div>
+
+  <div class="q" data-q="7" data-name="Conferir">
+   <h3>Conferir e montar</h3>
+   <div id="resumo" class="resumo"></div>
+   <div class="priv">🔒 Não pedimos o nome do estudante. O PEI fica guardado só para você abrir pelo seu link, por 45 dias.</div>
+   <button class="btn" type="button" id="goPEI">Montar o PEI</button><button class="back" type="button" data-back>← voltar e mudar</button><div class="err"></div>
+  </div>
+
+  <div class="q" data-q="8"><div class="load"><i class="spin"></i><b id="ldm">Lendo a sua avaliação...</b><span>leva de 20 a 40 segundos, não feche a página</span></div></div>
+  <div class="q pv" data-q="9" id="prev"></div>
+ </div>
+</div></section>
+
+<section><div class="w">
+ <h2>O que vem no <em>PEI dele</em></h2>
+ <div class="grid">
+  <div class="it"><div class="ic">1</div><div><b>Identificação e apoios</b><span>Etapa, condição informada, AEE, profissional de apoio e atendimentos.</span></div></div>
+  <div class="it"><div class="ic">2</div><div><b>Avaliação pedagógica inicial</b><span>A sua avaliação em tabela, por área, com o nível de cada item.</span></div></div>
+  <div class="it"><div class="ic">3</div><div><b>Objetivos com critério e prazo</b><span>Objetivo geral e específicos por área prioritária, medíveis.</span></div></div>
+  <div class="it"><div class="ic">4</div><div><b>Estratégias, adaptações e recursos</b><span>Curriculares, de avaliação, de espaço, tempo e material.</span></div></div>
+  <div class="it"><div class="ic">5</div><div><b>Responsáveis, revisão e família</b><span>Quem faz o quê, como acompanhar e orientações para casa.</span></div></div>
+ </div>
+ <a class="btn" href="#gerar" data-go>Montar o PEI do meu aluno<small>prévia grátis · R$ 19,90 para liberar o Word</small></a>
+</div></section>
+
+<section class="faq"><div class="w">
+ <h2>Dúvidas</h2>
+ <details><summary>Serve para qualquer série?</summary><p>Serve da Educação Infantil ao Ensino Médio e EJA. O PEI é montado para a etapa que você escolher.</p></details>
+ <details><summary>Posso editar depois?</summary><p>Pode. Ele vem em Word. Você revisa, completa com o nome do estudante e assina com a equipe.</p></details>
+ <details><summary>Substitui a avaliação da equipe?</summary><p>Não. O PEI parte da sua avaliação e deve ser revisado pela equipe da escola e conversado com a família. É um documento pedagógico, não médico.</p></details>
+ <details><summary>Preciso de laudo?</summary><p>Não. Dá para fazer o PEI de estudante em observação, pelo que ele mostra em sala.</p></details>
+ <details><summary>E se eu tiver vários alunos?</summary><p>Você monta um PEI por estudante, cada um com a avaliação dele.</p></details>
+ <details><summary>Como pago?</summary><p>No Pix, aqui na página. Pagamento único, sem mensalidade. Assim que cair, o PEI abre na hora.</p></details>
+</div></section>
+<footer>PEI na Mão · ferramenta de apoio à elaboração do PEI. O conteúdo parte das observações de quem preenche e deve ser revisado pela equipe escolar.</footer>
+</div>
+
+<div class="sticky" id="sticky"><a class="btn" href="#gerar" data-go>Montar o PEI do meu aluno</a></div>
+
+<div class="pxm" id="pxm" role="dialog" aria-modal="true"><div class="pxb">
+ <div class="pxh"><b>Liberar o PEI completo</b><button class="pxx" type="button" data-close aria-label="Fechar">×</button></div>
+ <form id="pxf" novalidate>
+  <label class="f">Seu nome e sobrenome</label><input id="pxn" autocomplete="name">
+  <label class="f">WhatsApp com DDD</label><input id="pxw" type="tel" inputmode="tel" placeholder="(00) 00000-0000">
+  <label class="f">E-mail <span class="opc">(para receber o link)</span></label><input id="pxe" type="email" autocomplete="email" placeholder="opcional">
+  <div id="pxbumps"></div>
+  <div class="sum" id="pxsum"></div>
+  <button class="btn" type="submit" id="pxgo">Gerar meu Pix</button>
+  <div class="err" id="pxerr"></div>
+  <p class="fine">🔒 Pix com QR Code do banco. Pagamento único.</p>
+ </form>
+ <div id="pxq" class="qr" hidden>
+  <p style="margin:6px 0 0">Pague <b id="pxval"></b> no app do seu banco</p>
+  <img id="pximg" alt="QR Code do Pix" hidden>
+  <textarea id="pxcode" readonly></textarea>
+  <button class="btn o" type="button" id="pxcopy">Copiar código Pix</button>
+  <div class="fine">O código vale por <b id="pxtimer">60:00</b></div>
+  <div class="wait"><i class="spin"></i>Esperando o pagamento... a página libera sozinha</div>
+ </div>
+</div></div>
+
+<script>
+(()=>{
+const API="https://pix-efi.pcprinc5.workers.dev";
+const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const brl=c=>'R$ '+(c/100).toFixed(2).replace('.',',');
+const q=new URLSearchParams(location.search);
+const hit=e=>{try{navigator.sendBeacon(API+'/api/hit?e='+e)}catch(_){}};hit('pei_visita');
+// barra fixa que muda com a rolagem
+const msgs=['📅 Volta às aulas: a escola vai pedir os PEIs','📝 Prévia grátis antes de pagar','🎯 Objetivos com critério e prazo','💚 R$ 19,90 no Pix · Word na hora'];
+let mi=-1;const bar=i=>{if(i===mi)return;mi=i;const t=$('bart');t.style.opacity=0;setTimeout(()=>{t.textContent=msgs[i];t.style.opacity=1},180)};bar(0);
+const inView=el=>{const r=el.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0};
+addEventListener('scroll',()=>{const p=scrollY/(document.body.scrollHeight-innerHeight||1);bar(p<.12?0:p<.35?1:p<.65?2:3);$('sticky').classList.toggle('on',scrollY>700&&!inView($('gerar')))},{passive:true});
+document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>hit('pei_form')));
+// avaliação inicial (mesmos indicadores do servidor)
+const AREAS=[['comunicacao','Comunicação e linguagem',['Expressa necessidades e desejos','Compreende comandos simples','Relata fatos do dia a dia']],
+ ['social','Interação social',['Interage com colegas','Respeita a vez e as regras','Participa de atividades em grupo']],
+ ['atencao','Atenção e funções executivas',['Mantém a atenção na atividade','Conclui tarefas iniciadas','Lida com mudanças na rotina']],
+ ['leitura','Leitura e escrita',['Reconhece letras e o próprio nome','Lê palavras e frases','Escreve palavras e frases']],
+ ['matematica','Raciocínio lógico-matemático',['Relaciona número e quantidade','Resolve operações simples','Resolve problemas do cotidiano']],
+ ['autonomia','Autonomia e vida diária',['Organiza o próprio material','Alimenta-se e usa o banheiro sozinho','Segue a rotina da sala']],
+ ['regulacao','Comportamento e regulação emocional',['Tolera frustrações','Pede ajuda ou pausa quando precisa','Retorna à atividade após crise']],
+ ['motora','Coordenação motora',['Segura o lápis e faz traçados','Recorta e cola','Equilíbrio e coordenação ampla']]];
+const AV={};AREAS.forEach(([k])=>AV[k]=[-1,-1,-1]);
+const lv=['Não realiza','Muito apoio','Pouco apoio','Sozinho'];
+const areaHtml=([k,nome,inds])=>`<div class="area"><div class="an">${nome}</div>${inds.map((ind,i)=>`<div class="ind"><span>${ind}</span><div class="seg" data-k="${k}" data-i="${i}">${lv.map((l,n)=>`<button type="button" class="l${n}" data-n="${n}" aria-label="${l}">${l}</button>`).join('')}</div></div>`).join('')}</div>`;
+$('av1').innerHTML=AREAS.slice(0,4).map(areaHtml).join('');$('av2').innerHTML=AREAS.slice(4).map(areaHtml).join('');
+document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{const s=b.parentNode,n=+b.dataset.n,k=s.dataset.k,i=+s.dataset.i;
+ AV[k][i]=AV[k][i]===n?-1:n;s.querySelectorAll('button').forEach(x=>x.classList.toggle('on',+x.dataset.n===AV[k][i]))});
+// chips e passos
+document.querySelectorAll('[data-multi] .chip').forEach(c=>c.onclick=()=>{c.classList.toggle('sel');if(c.textContent.startsWith('Sem laudo')&&c.classList.contains('sel'))$('documento').value='Em investigação'});
+const sel=id=>[...document.querySelectorAll('#'+id+' .chip.sel')].map(c=>c.textContent);
+const d0=new Date();$('inicio').value=d0.toISOString().slice(0,10);
+let step=1;const S={};const TOT=7;
+const go=n=>{step=n;document.querySelectorAll('.q').forEach(x=>x.classList.toggle('on',+x.dataset.q===n));
+ document.querySelectorAll('#steps i').forEach((x,i)=>x.classList.toggle('on',i<Math.min(n,TOT)));
+ const cur=document.querySelector('.q.on');$('stepn').textContent=n<=TOT?`Etapa ${n} de ${TOT}`:'Pronto';$('stepname').textContent=cur.dataset.name||'';
+ $('wiz').scrollIntoView({behavior:'smooth',block:'start'})};
+const err=t=>{const e=document.querySelector('.q.on .err');if(e)e.textContent=t||''};
+const words=s=>(String(s).trim().match(/\S+/g)||[]).length;
+const iniOk=s=>/^[A-ZÀ-Ý](\.?\s?[A-ZÀ-Ý]){0,4}\.?$/.test(s);
+document.querySelectorAll('[data-back]').forEach(b=>b.onclick=()=>go(step-1));
+document.querySelectorAll('[data-next]').forEach(b=>b.onclick=()=>{err('');
+ if(step===1){S.iniciais=$('ini').value.trim().toUpperCase();S.idade=parseInt($('idade').value,10);S.etapa=$('etapa').value;S.turno=$('turno').value;S.escola=$('escola').value.trim();S.papel=$('papel').value;S.periodo=$('periodo').value;S.inicio=$('inicio').value;
+  if(!iniOk(S.iniciais))return err('Use só as iniciais do estudante, por exemplo J. P. S.');if(!(S.idade>=2&&S.idade<=70))return err('Confira a idade.')}
+ if(step===2){S.condicao=sel('cond');S.documento=$('documento').value;S.aee=$('aee').value;S.profApoio=$('apoio').value==='sim';S.terapias=sel('terap');S.cuidados=$('cuidados').value.trim();
+  if(!S.condicao.length)return err('Marque a condição informada, ou "Sem laudo, em observação".')}
+ if(step===3){if(AREAS.slice(0,4).flatMap(([k])=>AV[k]).filter(x=>x>=0).length<4)return err('Marque pelo menos 4 itens nesta parte.')}
+ if(step===4){if(Object.values(AV).flat().filter(x=>x>=0).length<8)return err('Marque pelo menos 8 itens no total.')}
+ if(step===5){S.potencialidades=$('pot').value.trim();S.dificuldades=$('dif').value.trim();S.barreiras=sel('barr');
+  if(words(S.potencialidades)<5)return err('Conte em poucas palavras o que ele já faz bem.');if(words(S.dificuldades)<5)return err('Conte em poucas palavras como as dificuldades aparecem.')}
+ if(step===6){S.estrategias=sel('estr');S.interesses=$('inter').value.trim();S.evitar=$('evitar').value.trim();S.familia=$('familia').value.trim();resumo()}
+ go(step+1)});
+function resumo(){const n=Object.values(AV).flat().filter(x=>x>=0).length;
+ $('resumo').innerHTML=`<div><b>${esc(S.iniciais)}</b> · ${S.idade} anos · ${esc(S.etapa)} · ${esc(S.turno)}</div><div>${esc(S.condicao.join(', '))} · ${esc(S.documento)}</div><div>AEE: ${esc(S.aee)} · Apoio em sala: ${S.profApoio?'sim':'não'}</div><div>Avaliação inicial: ${n} de 24 itens</div><div>Vigência: ${esc(S.periodo)} a partir de ${new Date(S.inicio+'T12:00').toLocaleDateString('pt-BR')}</div>`}
+const post=async(path,body)=>{const r=await fetch(API+path,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'Algo deu errado. Tente de novo.');return j};
+let P=null;
+$('goPEI').onclick=async()=>{err('');go(8);
+ const ms=['Lendo a sua avaliação...','Definindo as áreas prioritárias...','Escrevendo os objetivos com critério e prazo...','Escolhendo estratégias e adaptações...','Organizando responsáveis e revisão...','Quase pronto...'];let k=0;const it=setInterval(()=>{$('ldm').textContent=ms[Math.min(++k,ms.length-1)]},5000);
+ try{P=await post('/api/pei/gerar',{...S,avaliacao:AV});clearInterval(it);prev();hit('pei_previa');try{fbq('track','ViewContent')}catch(_){}}
+ catch(e){clearInterval(it);go(7);err(e.message)}};
+function prev(){const o=P.objetivo1,c=P.contagem;
+ $('prev').innerHTML=`<div class="wm"><div class="pt">✓ O PEI está pronto</div><h3>PEI · Estudante ${esc(S.iniciais)} · ${esc(S.etapa)}</h3>
+ <div class="blk"><small>Perfil do estudante</small>${esc(P.perfil)}</div>
+ <div class="blk"><small>Potencialidades</small><ul>${P.potencialidades.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+ <div class="blk"><small>Objetivo · ${esc(o.area)}</small><div class="goal"><b>Objetivo geral</b>${esc(o.geral)}</div><div class="goal"><b>Objetivo específico 1</b>${esc(o.especifico.objetivo)}<br><span class="crit">Critério: ${esc(o.especifico.criterio)} · ${esc(o.especifico.prazo)}</span></div></div>
+ <div class="blk lock"><div class="fake">Objetivos de todas as áreas prioritárias com critérios e prazos · estratégias a partir dos interesses · adaptações curriculares, de avaliação e de material · recursos · responsáveis · revisão · orientações para a família · assinaturas</div><div class="tag"><span>🔒 liberado depois do Pix</span></div></div></div>
+ <div class="inc"><div>${c.objetivos} objetivos em ${c.areas} áreas prioritárias</div><div>${c.estrategias} estratégias e ${c.adaptacoes} adaptações</div><div>Sua avaliação inicial em tabela</div><div>Word pronto para revisar e assinar</div></div>
+ <div class="price"><span>PEI completo em Word</span><strong>R$ 19,90</strong><span style="color:var(--mut);font-size:15px">no Pix · pagamento único</span></div>
+ <button class="btn" type="button" id="buy">Liberar o PEI completo<small>chega na hora, aqui na página</small></button>`;
+ go(9);$('buy').onclick=openPix}
+// Pix
+const OFFER={price:1990,bumps:[{id:'relatorio',name:'Relatório de acompanhamento do PEI',desc:'Modelo do relatório bimestral já ligado aos objetivos deste PEI, para você só preencher.',price:990},{id:'atividades',name:'10 atividades adaptadas',desc:'Atividades para os objetivos deste estudante, com o tema que ele gosta e material simples.',price:990}],combo:1490};
+const m=$('pxm');
+$('pxbumps').innerHTML=OFFER.bumps.map(b=>`<label class="bump"><input type="checkbox" value="${b.id}"><div><b>Sim, quero o ${b.name}</b><span>${b.desc}</span></div><em>+ ${brl(b.price)}</em></label>`).join('');
+const bs=()=>[...m.querySelectorAll('#pxbumps input:checked')].map(i=>i.value);
+const total=()=>{const s=bs();return OFFER.price+(s.length===2?OFFER.combo:s.length*990)};
+const upd=()=>{const s=bs();m.querySelectorAll('.bump').forEach(l=>l.classList.toggle('sel',l.querySelector('input').checked));
+ let r=`<div><span>PEI completo em Word</span><span>${brl(OFFER.price)}</span></div>`;s.forEach(id=>{const b=OFFER.bumps.find(x=>x.id===id);r+=`<div><span>${b.name}</span><span>${brl(b.price)}</span></div>`});
+ if(s.length===2)r+=`<div><span>Desconto dos dois juntos</span><span>- ${brl(1980-OFFER.combo)}</span></div>`;r+=`<div class="tot"><span>Total no Pix</span><strong>${brl(total())}</strong></div>`;$('pxsum').innerHTML=r};
+upd();m.querySelectorAll('#pxbumps input').forEach(i=>i.onchange=upd);
+$('pxw').oninput=e=>{let d=e.target.value.replace(/\D/g,'').slice(0,11);e.target.value=d.length>6?`(${d.slice(0,2)}) ${d.slice(2,d.length-4)}-${d.slice(-4)}`:d.length>2?`(${d.slice(0,2)}) ${d.slice(2)}`:d};
+function openPix(){m.classList.add('on');document.body.style.overflow='hidden';hit('abriu_pix');try{fbq('track','InitiateCheckout',{value:19.9,currency:'BRL'})}catch(_){}}
+m.addEventListener('click',e=>{if(e.target===m||e.target.hasAttribute('data-close')){m.classList.remove('on');document.body.style.overflow=''}});
+const ck=n=>(document.cookie.match('(^|; )'+n+'=([^;]*)')||[])[2]||'';
+let tx=null,poll=null,tmr=null;
+$('pxf').addEventListener('submit',async e=>{e.preventDefault();$('pxerr').textContent='';
+ const nome=$('pxn').value.trim(),zap=$('pxw').value.replace(/\D/g,''),email=$('pxe').value.trim();
+ if(nome.split(/\s+/).length<2)return $('pxerr').textContent='Digite seu nome e sobrenome.';
+ if(zap.length<10||zap.length>11)return $('pxerr').textContent='Confira o WhatsApp com DDD.';
+ const b=$('pxgo'),old=b.innerHTML;b.disabled=true;b.innerHTML='<i class="spin s"></i>Gerando seu Pix...';
+ const utm={};['utm_source','utm_medium','utm_campaign','utm_content','utm_term','src','sck','fbclid'].forEach(k=>{if(q.get(k))utm[k]=q.get(k)});
+ try{const j=await post('/api/pix',{offer:'pei',peiId:P.id,nome,email,whatsapp:zap,bumps:bs(),utm,variant:'A',fbp:ck('_fbp'),fbc:ck('_fbc'),page:location.href.split('#')[0]});
+  tx=j.txid;$('pxval').textContent='R$ '+j.total.replace('.',',');$('pxcode').value=j.copiaecola;if(j.qrcode){$('pximg').src=j.qrcode;$('pximg').hidden=false}
+  $('pxf').hidden=true;$('pxq').hidden=false;startPoll();startTimer(j.expiraEm||3600);
+ }catch(er){$('pxerr').textContent=er.message||'Não consegui gerar o Pix. Tente de novo em instantes.'}
+ b.disabled=false;b.innerHTML=old});
+$('pxcopy').onclick=async()=>{const c=$('pxcode');try{await navigator.clipboard.writeText(c.value)}catch(_){c.select();document.execCommand('copy')}$('pxcopy').textContent='✓ Copiado! Cole no app do banco';hit('copiou_pix');setTimeout(()=>$('pxcopy').textContent='Copiar código Pix',4000)};
+function startTimer(sec){clearInterval(tmr);const end=Date.now()+sec*1000;const f=()=>{const r=Math.max(0,Math.round((end-Date.now())/1000));$('pxtimer').textContent=String(Math.floor(r/60)).padStart(2,'0')+':'+String(r%60).padStart(2,'0');if(!r)clearInterval(tmr)};f();tmr=setInterval(f,1000)}
+function startPoll(){clearInterval(poll);let n=0;poll=setInterval(async()=>{if(++n>1200)return clearInterval(poll);
+ try{const j=await fetch(API+'/api/status?txid='+tx).then(r=>r.json());
+  if(j.paid){clearInterval(poll);clearInterval(tmr);try{fbq('track','Purchase',{value:parseFloat(j.total),currency:'BRL'},{eventID:tx})}catch(_){}location.href=j.items[0].link}}catch(_){}},3000)}
+})();
+
+</script>
+<script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids async defer></script>
+</body>
+</html>

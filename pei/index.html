@@ -348,7 +348,7 @@ document.querySelectorAll('[data-next]').forEach(b=>b.onclick=()=>{err('');
  if(step===3){if(AREAS.slice(0,4).flatMap(([k])=>AV[k]).filter(x=>x>=0).length<4)return err('Marque pelo menos 4 itens nesta parte.')}
  if(step===4){if(Object.values(AV).flat().filter(x=>x>=0).length<8)return err('Marque pelo menos 8 itens no total.')}
  if(step===5){S.potencialidades=$('pot').value.trim();S.dificuldades=$('dif').value.trim();S.barreiras=sel('barr');
-  if(words(S.potencialidades)<1)return err('Escreva pelo menos uma coisa que ele faz bem.');if(words(S.dificuldades)<2)return err('Escreva pelo menos uma dificuldade que você vê na sala.')}
+  }
  if(step===6){S.estrategias=sel('estr');S.interesses=$('inter').value.trim();S.evitar=$('evitar').value.trim();S.familia=$('familia').value.trim();resumo()}
  go(step+1)});
 function resumo(){const n=Object.values(AV).flat().filter(x=>x>=0).length;

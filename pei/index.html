@@ -230,6 +230,47 @@ body{background:#f4f8f8}
 .qtd0b[hidden]{display:none}.qtd0b{display:flex;justify-content:center;align-items:center;gap:16px;margin-top:12px}.qtd0b b{font:900 30px Archivo;min-width:40px;text-align:center}
 .qtd0b button{width:52px;height:52px;border-radius:14px;border:2px solid var(--t2);background:#fff;color:var(--t);font:900 28px/1 Archivo;cursor:pointer}
 .q0preco{margin-top:14px;background:var(--tl);border-radius:14px;padding:12px 14px;text-align:center;font-size:18px}.q0preco b{color:var(--t)}.q0preco span{color:var(--mut);font-size:15px}
+
+/* economia */
+.gq button em{display:block;font-style:normal;font:900 11px/1.15 "Nunito Sans";color:#0f7a36;margin-top:3px}
+.gq button[data-q="1"] em{color:var(--mut)}
+.q0preco .eco{margin-top:8px;background:#ecfbf1;border:2px solid #b6e5c6;border-radius:12px;padding:10px;color:#0f5f2c;font-size:17px}
+.q0preco .eco b{color:#0f7a36;font:900 20px Archivo}.q0preco .eco span{font-size:14px;color:var(--mut)}
+.q0preco .eco0{margin-top:6px;font-size:15px;color:var(--mut)}
+.sum .ecol{color:#0f7a36;font-weight:900;background:#ecfbf1;border-radius:8px;padding:4px 6px!important;margin:3px 0}
+.price-s .ptab i{display:block;font-style:normal;font-size:13px;color:var(--mut);margin-top:2px}
+/* celular pequeno */
+@media(max-width:360px){
+ body{font-size:17px}.w{padding:0 14px}
+ .hero h1{font-size:30px}.mock{height:250px}.mock .pg{transform-origin:center;scale:.86}
+ .gq{grid-template-columns:repeat(4,1fr);gap:6px}.gq button b{font-size:21px}.gq button em{font-size:10px}
+ .gbs{grid-template-columns:1fr 1fr}.seg4 button{font-size:11px;min-height:42px}
+ .legend3{grid-template-columns:1fr}.legend2{grid-template-columns:1fr}
+ .ops .op{font-size:16px;padding:13px 12px 13px 44px}
+ .card{padding:18px 14px}.btn{font-size:20px;padding:18px 12px}
+ .inside .in{grid-template-columns:1fr;justify-items:center;text-align:center}
+}
+/* computador */
+@media(min-width:900px){
+ .w{max-width:1040px}
+ .hero{padding:56px 0 60px}.hero h1{font-size:58px;max-width:880px;margin:0 auto}.hero p.sub{max-width:700px;font-size:22px}
+ .mock{height:340px;max-width:520px}.mock .pg{scale:1.12}
+ .hero .btn{max-width:460px}
+ section{padding:64px 0}h2{font-size:44px}
+ .steps3{grid-template-columns:repeat(3,1fr);gap:18px}.steps3 .st{padding:74px 20px 22px;text-align:center}.steps3 .ic{left:50%;transform:translateX(-50%);top:16px}
+ .inside .ins{grid-template-columns:repeat(3,1fr);gap:18px}.inside .in{grid-template-columns:1fr;justify-items:center;text-align:center;padding:20px}
+ .inside .in .pg{width:190px;height:250px}
+ .pains-s .vs{max-width:760px;margin:6px auto 0;gap:16px}.pains-s .vs div{padding:22px;font-size:18px}
+ .price-s .ptab{grid-template-columns:repeat(4,1fr);gap:14px;max-width:900px;margin:6px auto 0}
+ .price-s .extras{grid-template-columns:1fr 1fr;max-width:900px;margin:14px auto 0}
+ .price-s .btn,.inside+section .btn{max-width:460px}
+ #gerar .w{max-width:720px}.card{padding:30px 32px}
+ .gbs{grid-template-columns:repeat(4,1fr)}.gbs.multi{grid-template-columns:repeat(3,1fr)}
+ .gq{grid-template-columns:repeat(8,1fr)}
+ .faq .w{max-width:760px}
+ .pxb{max-width:520px}
+ .sticky{display:none}
+}
 </style>
 </head>
 <body>
@@ -279,8 +320,8 @@ body{background:#f4f8f8}
 </div></section>
 <section class="price-s"><div class="w">
  <h2>Quanto custa</h2>
- <p class="lead">Você escolhe quantos alunos na hora do Pix. O primeiro sai por R$ 14,90 e cada aluno a mais por R$ 2,50.</p>
- <div class="ptab"><div><span>1 aluno</span><b>R$ 14,90</b></div><div><span>3 alunos</span><b>R$ 19,90</b></div><div class="hl"><span>5 alunos</span><b>R$ 24,90</b><small>R$ 4,98 cada</small></div><div><span>10 alunos</span><b>R$ 37,40</b><small>R$ 3,74 cada</small></div></div>
+ <p class="lead">O 1º aluno sai por R$ 14,90 e <b>cada aluno a mais sai por só R$ 2,50</b>. Quanto mais alunos, mais você economiza em relação a pagar R$ 14,90 por cada um.</p>
+ <div class="ptab"><div><span>1 aluno</span><b>R$ 14,90</b><small>&nbsp;</small><i>preço cheio</i></div><div><span>3 alunos</span><b>R$ 19,90</b><small>economiza R$ 24,80</small><i>R$ 6,63 por aluno</i></div><div class="hl"><span>5 alunos</span><b>R$ 24,90</b><small>economiza R$ 49,60</small><i>R$ 4,98 por aluno</i></div><div><span>10 alunos</span><b>R$ 37,40</b><small>economiza R$ 111,60</small><i>R$ 3,74 por aluno</i></div></div>
  <div class="extras"><div><b>+ Relatório de acompanhamento</b><span>modelo bimestral ligado aos objetivos · R$ 9,90</span></div><div><b>+ 100 atividades adaptadas por aluno</b><span>com o tema que ele gosta · R$ 9,90</span></div></div>
  <a class="btn" href="#gerar" data-go>Montar o PEI do meu aluno<small>a prévia é grátis</small></a>
 </div></section>
@@ -294,7 +335,7 @@ body{background:#f4f8f8}
 <div class="q on" data-q="0" data-name="Quantos alunos">
   <h3><span class="qi">👩‍🏫</span>Para quantos alunos você vai fazer o PEI?</h3>
   <p class="h">Você monta o PEI do 1º aluno agora. Depois do pagamento, monta os outros pelo mesmo link, cada um com as respostas dele.</p>
-  <div class="gq" id="qtd0"><button type="button" data-q="1"><b>1</b><span>aluno</span></button><button type="button" data-q="2"><b>2</b><span>alunos</span></button><button type="button" data-q="3"><b>3</b><span>alunos</span></button><button type="button" data-q="5"><b>5</b><span>alunos</span></button><button type="button" data-q="10"><b>10</b><span>alunos</span></button><button type="button" data-q="15"><b>15</b><span>alunos</span></button><button type="button" data-q="20"><b>20</b><span>alunos</span></button><button type="button" data-q="mais"><b>+</b><span>outro número</span></button></div>
+  <div class="gq" id="qtd0"><button type="button" data-q="1"><b>1</b><span>aluno</span><em>R$ 14,90</em></button><button type="button" data-q="2"><b>2</b><span>alunos</span><em>economiza R$ 12,40</em></button><button type="button" data-q="3"><b>3</b><span>alunos</span><em>economiza R$ 24,80</em></button><button type="button" data-q="5"><b>5</b><span>alunos</span><em>economiza R$ 49,60</em></button><button type="button" data-q="10"><b>10</b><span>alunos</span><em>economiza R$ 111,60</em></button><button type="button" data-q="15"><b>15</b><span>alunos</span><em>economiza R$ 173,60</em></button><button type="button" data-q="20"><b>20</b><span>alunos</span><em>economiza R$ 235,60</em></button><button type="button" data-q="mais"><b>+</b><span>outro número</span></button></div>
   <div class="qtd0b" id="qtd0b" hidden><button type="button" id="q0m" aria-label="Menos">−</button><b id="q0n">4</b><button type="button" id="q0p" aria-label="Mais">+</button></div>
   <div class="q0preco" id="q0preco"></div>
   <button class="btn" type="button" id="q0go">Começar pelo 1º aluno</button><div class="err"></div>
@@ -444,13 +485,14 @@ const total=()=>OFFER.price+(QTD-1)*OFFER.extra+bs().length*990;
 const upd=()=>{const s=bs();m.querySelectorAll('.bump').forEach(l=>l.classList.toggle('sel',l.querySelector('input').checked));
  $('qn').textContent=QTD;document.querySelectorAll('#qtdq button').forEach(b=>b.classList.toggle('on',+b.dataset.q===QTD));$('qmenos').disabled=QTD<=1;$('qmais').disabled=QTD>=OFFER.max;
  let r=`<div><span>PEI do 1º aluno</span><span>${brl(OFFER.price)}</span></div>`;if(QTD>1)r+=`<div><span>Mais ${QTD-1} aluno${QTD>2?'s':''} × ${brl(OFFER.extra)}</span><span>${brl((QTD-1)*OFFER.extra)}</span></div>`;
+ if(QTD>1)r+=`<div class="ecol"><span>💰 Você economiza</span><span>${brl((QTD-1)*1240)}</span></div>`;
  s.forEach(id=>{const b=OFFER.bumps.find(x=>x.id===id);r+=`<div><span>${b.name}</span><span>${brl(b.price)}</span></div>`});
  r+=`<div class="tot"><span>Total no Pix</span><strong>${brl(total())}</strong></div>`;$('pxsum').innerHTML=r};
 $('qmenos').onclick=()=>{if(QTD>1){QTD--;upd()}};$('qmais').onclick=()=>{if(QTD<OFFER.max){QTD++;upd()}};
 document.querySelectorAll('#qtdq button').forEach(b=>b.onclick=()=>{QTD=+b.dataset.q;upd()});
 // tela 0: quantos alunos (vai junto para o Pix)
 const precoQ=q=>1490+(q-1)*250;
-function q0(){$('q0preco').innerHTML=`<b>${QTD} ${QTD===1?'aluno':'alunos'}</b> · ${brl(precoQ(QTD))} no total${QTD>1?` <span>(${brl(Math.round(precoQ(QTD)/QTD))} por aluno)</span>`:''}`;
+function q0(){const ec=(QTD-1)*1240;$('q0preco').innerHTML=`<b>${QTD} ${QTD===1?'aluno':'alunos'}</b> · ${brl(precoQ(QTD))} no total${QTD>1?`<div class="eco">💰 Você economiza <b>${brl(ec)}</b><br><span>Separado sairia ${brl(QTD*1490)} · fica ${brl(Math.round(precoQ(QTD)/QTD))} por aluno</span></div>`:'<div class="eco0">Tem mais alunos? Cada um a mais sai por só R$ 2,50.</div>'}`;
  document.querySelectorAll('#qtd0 button').forEach(b=>b.classList.toggle('sel',+b.dataset.q===QTD&&$('qtd0b').hidden));$('q0n').textContent=QTD;try{upd()}catch(_){}}
 document.querySelectorAll('#qtd0 button').forEach(b=>b.onclick=()=>{if(b.dataset.q==='mais'){$('qtd0b').hidden=false;if(QTD<4)QTD=4;document.querySelectorAll('#qtd0 button').forEach(x=>x.classList.toggle('sel',x===b))}else{$('qtd0b').hidden=true;QTD=+b.dataset.q}q0()});
 $('q0m').onclick=()=>{if(QTD>1){QTD--;q0()}};$('q0p').onclick=()=>{if(QTD<20){QTD++;q0()}};

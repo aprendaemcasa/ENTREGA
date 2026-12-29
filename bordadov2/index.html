@@ -390,6 +390,9 @@ const PLANS={
  completo:{name:'Pacote Completo',sub:'201 riscos + guia + 3 bônus',bumps:['datas','bebe'],total:1950,items:['Guia do zero + 6 pontos','141 riscos + 60 riscos extras','3 bônus']}
 };
 const q=new URLSearchParams(location.search);
+const UK=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','src','sck','fbclid'];
+(()=>{try{const u={};UK.forEach(k=>{if(q.get(k))u[k]=q.get(k)});if(u.utm_campaign||u.utm_content||u.utm_source)localStorage.setItem('px_utm',JSON.stringify({u,t:Date.now()}))}catch(e){}})();
+function getUtm(){const u={};UK.forEach(k=>{if(q.get(k))u[k]=q.get(k)});if(u.utm_campaign||u.utm_content)return u;try{const s=JSON.parse(localStorage.getItem('px_utm')||'null');if(s&&Date.now()-s.t<7*864e5)return Object.assign(s.u,u)}catch(e){}return u}
 const hit=e=>{try{navigator.sendBeacon?navigator.sendBeacon(PIX_API+'/api/hit?e='+e):fetch(PIX_API+'/api/hit?e='+e,{method:'POST',keepalive:true})}catch(_){}};
 hit('visita_P2');
 const $=id=>document.getElementById(id), m=$('pxm');
@@ -419,7 +422,7 @@ $('pxf').addEventListener('submit',async e=>{
  if(nome.split(/\s+/).length<2){$('pxerr').textContent='Digite seu nome e sobrenome.';return}
  if(zap.length<10||zap.length>11){$('pxerr').textContent='Confira o WhatsApp com DDD.';return}
  const btn=$('pxgo'); btn.disabled=true; const old=btn.innerHTML; btn.innerHTML='<i class="spin"></i>Gerando seu Pix...';
- const utm={}; ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','src','sck','fbclid'].forEach(k=>{if(q.get(k))utm[k]=q.get(k)});
+ const utm=getUtm();
  try{
   const r=await fetch(PIX_API+'/api/pix',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({offer:'bordado',nome,email:'',whatsapp:$('pxw').value,bumps:PLANS[plan].bumps,utm,variant:'P2_'+plan,fbp:ck('_fbp'),fbc:ck('_fbc'),page:location.href.split('#')[0]})});
   const j=await r.json();
@@ -453,4 +456,4 @@ function startPoll(){
 })();
 </script>
 <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids async defer></script>
-</body></html><!--BDMARK2-->
+</body></html>

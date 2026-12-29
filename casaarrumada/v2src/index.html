@@ -116,6 +116,20 @@ footer{padding:22px;font-size:13px;color:var(--mute)}
 .stick{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:block;text-align:center;background:var(--c);color:#fff;font:900 18px/1.2 Nunito;padding:15px 12px;border-radius:14px;box-shadow:0 6px 0 var(--c2),0 8px 24px rgba(0,0,0,.25);text-decoration:none;transform:translateY(140%);transition:transform .25s}
 .stick.on{transform:none}
 @media(min-width:900px){.zoom{grid-template-columns:1fr 1fr}.zc.mol{grid-row:span 3}.how{grid-template-columns:repeat(3,1fr)}.how>div{grid-template-columns:1fr;text-align:center}.how img{grid-row:auto;margin:0 auto}.stick{left:auto;right:24px;width:340px}}
+
+.oque{background:#fff;color:var(--ink);border-radius:16px;padding:14px 16px;text-align:left;margin:0 auto 18px;max-width:460px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.oque>b{display:block;font:900 18px Nunito;margin-bottom:6px}.oque ul{margin:0;padding-left:20px;font-size:16px;line-height:1.45}.oque li{margin:5px 0}
+.resumo{padding:30px 0;background:#fff}.rs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rsb{display:block;text-decoration:none;color:var(--ink);border:3px solid var(--line);border-radius:16px;padding:14px 10px;text-align:center;background:var(--bg)}
+.rsb.best2{border-color:var(--c);background:#fff3ef}.rtag{display:inline-block;font:900 12px Nunito;background:var(--g);color:#fff;border-radius:99px;padding:4px 10px}.rsb.best2 .rtag{background:var(--c)}
+.rsb b{display:block;font:900 30px Nunito;margin:8px 0 6px;color:var(--g)}.rsb.best2 b{color:var(--c)}
+.rsb ul{list-style:none;margin:0;padding:0;text-align:left;font-size:14.5px;line-height:1.35}.rsb li{margin:4px 0}
+.rsn{font-size:14px;color:var(--mute);margin:12px 0 0}
+.exb{background:#fff;border-radius:18px;padding:16px;margin:12px 0;text-align:left;box-shadow:0 3px 10px rgba(0,0,0,.06)}
+.exb img{max-width:320px;width:90%;margin:0 auto 8px}.exb em{font:900 13px Nunito;font-style:normal;color:var(--c)}.exb>b{display:block;font-size:24px;line-height:1.15;margin:2px 0 6px}
+.exb p{margin:0 0 10px;color:var(--mute);font-size:16px}.exb ul.check{max-width:none;margin:8px 0 0;font-size:15.5px}
+.dias{display:flex;flex-wrap:wrap;gap:6px}.dias span{background:#fff3dc;border:2px solid var(--y);border-radius:99px;padding:3px 10px;font-size:13.5px}
+@media(max-width:360px){.rsb b{font-size:25px}.rsb ul{font-size:13px}}
 .pxm{--k:#3a2a1f;--g:#3d7a4a;--g2:#e4f0e6;--r:#c2553f;--y:#e2a72e}
 .pxtop .pxrow .t b{text-transform:none}
 /* ===== Pix na página ===== */
@@ -212,11 +226,28 @@ footer{padding:22px;font-size:13px;color:var(--mute)}
   <img class="mock" src="img/mockup2.webp" alt="Guia Casa Arrumada com Quase Nada aberto no tablet e página de projeto impressa" width="1000" height="1000">
   <p class="mockcap">Foto montada com as páginas reais do guia</p>
   <div class="chips"><span>📦 120 projetos</span><span>📐 moldes inclusos</span><span>🛡️ 7 dias de garantia</span></div>
+  <div class="oque"><b>📘 O que você está comprando</b>
+   <ul><li><b>Um guia digital em PDF</b> com 120 projetos de organização pra casa, separados por cômodo</li>
+   <li><b>Os moldes</b> de cada projeto, com as medidas (em tamanho real quando cabem no A4)</li>
+   <li><b>Chega na hora</b>, aqui mesmo na página, assim que o Pix é pago</li>
+   <li>Abre no celular, no computador ou imprime. <b>Nada chega pelo correio</b> e não é curso em vídeo</li></ul></div>
   <a class="btn go" href="#planos">Ver os pacotes</a>
   <a class="peek" href="#dentro">👀 Ver as páginas por dentro</a>
   <p class="trust">Acesso logo após o Pix · Pagamento único · PDF no celular</p>
  </div>
 </header>
+
+<section class="sec resumo">
+ <div class="wrap">
+  <p class="kick2">A OFERTA EM 10 SEGUNDOS</p>
+  <h2>Você escolhe um dos 2 pacotes</h2>
+  <div class="rs">
+   <a class="rsb" href="#planos"><span class="rtag">BÁSICO</span><b>R$ 9,90</b><ul><li>✓ Guia com 120 projetos</li><li>✓ Todos os moldes</li></ul></a>
+   <a class="rsb best2" href="#planos"><span class="rtag">COMPLETO ⭐</span><b>R$ 14,90</b><ul><li>✓ Guia com 120 projetos</li><li>✓ Todos os moldes</li><li>✓ Destralhe em 7 dias</li><li>✓ Etiquetas pra imprimir</li></ul></a>
+  </div>
+  <p class="rsn">Pagamento único no Pix · acesso na hora · 7 dias de garantia nos dois</p>
+ </div>
+</section>
 
 <section class="sec">
  <div class="wrap">
@@ -335,7 +366,11 @@ footer{padding:22px;font-size:13px;color:var(--mute)}
   <p class="kick2 y">EXTRAS DO PACOTE COMPLETO</p>
   <h2>Os 2 extras, um por um</h2>
   <img class="packx" src="img/pack-bonus.webp" alt="Capas dos 2 extras" width="589" height="467" loading="lazy">
-  <div class="ex"><img src="img/bonus-destralhe.webp" alt="Página do Destralhe em 7 dias" loading="lazy" width="560" height="792"><div><em>EXTRA 1</em><b>Destralhe em 7 dias</b><p>Um cômodo por dia, com lista pra marcar. Antes de fazer os projetos, sai da casa o que não tem mais função.</p></div></div>
+  <div class="exb"><img src="img/destralhe-mock.webp" alt="Capa e página do Destralhe em 7 dias" width="584" height="539" loading="lazy">
+   <em>EXTRA 1 · 19 PÁGINAS PRA IMPRIMIR</em><b>Destralhe em 7 dias</b>
+   <p>O plano pra tirar de casa o que não tem mais função, um cômodo por dia, e abrir espaço pros projetos. Cada dia é uma página: tempo, passo a passo pra marcar, o que pode ir embora sem dó e o projeto do guia que fecha o dia.</p>
+   <div class="dias"><span>1 · Cozinha</span><span>2 · Armários e geladeira</span><span>3 · Banheiro</span><span>4 · Guarda-roupa</span><span>5 · Lavanderia</span><span>6 · Sala e papéis</span><span>7 · Crianças</span></div>
+   <ul class="check"><li>O método das 4 caixas: fica, doa, vende, lixo</li><li>As 6 perguntas pra decidir rápido quando bate a dúvida</li><li>20 coisas pra tirar hoje, em 15 minutos</li><li>Pra onde levar: doação, venda e descarte certo de pilha, lâmpada e remédio</li><li>Rotina de 10 minutos por dia pra bagunça não voltar</li><li>Placas das caixas, quadro da semana e calendário de 30 dias</li></ul></div>
   <div class="ex"><img src="img/bonus-etiquetas.webp" alt="Página das etiquetas para imprimir" loading="lazy" width="560" height="792"><div><em>EXTRA 2</em><b>Etiquetas pra imprimir</b><p>Etiquetas prontas por cômodo para potes, caixas e gavetas, e folhas em branco. Coisa com nome volta pro lugar.</p></div></div>
  </div>
 </section>
@@ -353,8 +388,8 @@ footer{padding:22px;font-size:13px;color:var(--mute)}
    <ul class="check">
     <li>Guia com 120 projetos por cômodo</li>
     <li>Moldes com as medidas</li>
-    <li><b>+ Destralhe em 7 dias</b></li>
-    <li><b>+ Etiquetas pra imprimir</b></li>
+    <li><b>+ Destralhe em 7 dias</b> (plano dia a dia, 19 páginas)</li>
+    <li><b>+ Etiquetas pra imprimir</b> (por cômodo + em branco)</li>
    </ul>
    <p class="per">Por R$ 5 a mais que o Básico, você leva os 2 extras</p>
    <p class="price"><small>R$</small>14<small>,90</small></p>
@@ -385,6 +420,9 @@ footer{padding:22px;font-size:13px;color:var(--mute)}
 <section class="sec alt">
  <div class="wrap">
   <h2>Dúvidas frequentes</h2>
+  <details><summary>O que exatamente eu recebo?</summary><p>Um guia em PDF com 120 projetos (cada um com foto, material, passo a passo desenhado e molde). No Pacote Completo, também o Destralhe em 7 dias e as Etiquetas pra imprimir, todos em PDF.</p></details>
+  <details><summary>Vou receber alguma coisa em casa?</summary><p>Não. É tudo digital. Você baixa na hora, aqui na página, e pode mandar o link pro seu WhatsApp pra abrir quando quiser.</p></details>
+  <details><summary>Abre no celular?</summary><p>Abre. Dá pra seguir o passo a passo pelo celular e imprimir só os moldes que for usar.</p></details>
   <details><summary>Preciso comprar material caro?</summary><p>Não. Os projetos usam caixa de papelão, potes de vidro, garrafa PET, rolos e retalhos. Cola quente, tesoura e régua resolvem quase tudo.</p></details>
   <details><summary>Por que pagar se tem ideia de graça na internet?</summary><p>Porque aqui tem as medidas, o molde e o passo a passo de 120 projetos, separados por cômodo. Você não perde tempo procurando nem corta no olho.</p></details>
   <details><summary>Preciso de impressora?</summary><p>Ajuda, mas não é obrigatório. Dá para riscar direto no papelão usando as medidas em centímetros que vêm em cada molde.</p></details>
@@ -536,4 +574,4 @@ addEventListener('scroll',f,{passive:true});f();})();
 </script>
 <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids async defer></script>
 </body></html>
-<!--CAV4MARK-->
+<!--CAV5MARK-->

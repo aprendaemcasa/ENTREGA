@@ -303,60 +303,147 @@ body{background:#f4f8f8}
 .pxsec{grid-template-rows:auto auto}.pxsec>i{grid-row:1/3;font-style:normal}
 .bump>div{flex:1;min-width:0}
 @media(max-width:360px){.bump{flex-wrap:wrap}.bump em{order:3;margin-left:36px}}
+/* ===== v2 vendas ===== */
+#venda img{height:auto;max-width:100%}.v2fan .tag{inset:auto;display:block;box-shadow:0 6px 14px rgba(0,0,0,.25)}
+.v2stats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:16px auto 10px;max-width:520px}
+.v2stats div{background:#fff;border-radius:14px;padding:10px 4px;box-shadow:0 3px 0 rgba(0,0,0,.12)}
+.v2stats b{display:block;font:900 30px/1 Archivo,sans-serif;color:var(--t)}
+.v2stats span{display:block;font:800 12px/1.2 "Nunito Sans";color:var(--mut);margin-top:4px}
+.v2fan{position:relative;height:370px;pointer-events:none;max-width:420px;margin:14px auto 6px}
+.v2fan img{position:absolute;border-radius:10px;box-shadow:0 12px 28px rgba(0,0,0,.28);background:#fff}
+.v2fan .f1{width:52%;left:2%;top:26px;transform:rotate(-6deg)}
+.v2fan .f2{width:52%;left:30%;top:6px;transform:rotate(3deg)}
+.v2fan .f3{width:34%;right:0;top:40px;border-radius:18px;border:5px solid #15242a}
+.v2fan .tag{position:absolute;font:900 15px Archivo;padding:6px 12px;border-radius:99px;z-index:3}
+.v2fan .t1{left:4%;bottom:14px;background:var(--r);color:#fff}.v2fan .t2{left:26%;bottom:4px;background:#2b579a;color:#fff}
+.v2price{font:800 18px "Nunito Sans";margin:8px 0 0}.v2price b{font-family:Archivo;font-weight:900;color:var(--ink);background:var(--y);padding:1px 7px;border-radius:7px}
+.v2trust{font:800 14px "Nunito Sans";opacity:.9;margin:12px 0 0}
+.v2s{padding:44px 0}.v2s.alt{background:#fff}
+.v2s h2 em,.price-s h2 em{font-style:normal;color:var(--c)}
+.v2x{list-style:none;padding:0;margin:0 auto;max-width:520px;text-align:left}
+.v2x li{position:relative;background:#fff;border-radius:14px;padding:14px 14px 14px 48px;margin:0 0 10px;box-shadow:0 3px 0 var(--line);font-size:17px}
+.v2x li:before{content:"✕";position:absolute;left:14px;top:14px;width:24px;height:24px;border-radius:50%;background:var(--r);color:#fff;font:900 14px/24px Archivo;text-align:center}
+.v2ok{background:var(--tl);border:2px solid var(--t2);border-radius:14px;padding:14px;margin:16px auto 0;max-width:520px;font-size:17px}
+.v2slide{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 14px;margin:0 -14px;padding-left:14px;-webkit-overflow-scrolling:touch}
+.v2slide figure{flex:0 0 74%;max-width:300px;margin:0;scroll-snap-align:center;background:var(--bg);border-radius:14px;padding:8px}
+.v2slide img{width:100%;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.15);background:#fff}
+.v2slide figcaption{font:800 15px/1.3 "Nunito Sans";margin-top:8px}
+.v2cmp{display:grid;gap:12px;text-align:left;max-width:520px;margin:0 auto}
+.v2cmp>div{border-radius:16px;padding:16px;border:3px solid}
+.v2cmp .bad{background:#fff3f1;border-color:#f3c2b8}.v2cmp .good{background:#eefaf1;border-color:#8fd3a5}
+.v2cmp em{display:inline-block;font:900 15px Archivo;font-style:normal;padding:4px 10px;border-radius:99px;color:#fff;margin-bottom:6px}
+.v2cmp .bad em{background:var(--r)}.v2cmp .good em{background:var(--g)}
+.v2cmp b{display:block;font:900 13px Archivo;letter-spacing:.05em;text-transform:uppercase;color:var(--mut);margin-top:8px}
+.v2cmp p{margin:2px 0 0;font-size:17px}
+.v2cel{width:62%;max-width:250px;margin:22px auto 0;border-radius:24px;border:6px solid #15242a;box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.v2chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:540px;margin:0 auto}
+.v2chips span{background:var(--tl);color:var(--t);font:800 15px "Nunito Sans";padding:8px 12px;border-radius:99px;border:2px solid #bfe3e6}
+.v2h3{font:900 24px Archivo;margin:28px 0 10px}
+.v2ck{list-style:none;padding:0;margin:0 auto;max-width:500px;text-align:left}
+.v2ck li{position:relative;padding:8px 0 8px 34px;border-bottom:1px dashed var(--line);font-size:17px}
+.v2ck li:before{content:"✓";position:absolute;left:0;top:8px;width:24px;height:24px;border-radius:50%;background:var(--g);color:#fff;font:900 14px/24px Archivo;text-align:center}
+.v2fmt{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:500px;margin:18px auto 0}
+.v2fmt div{border-radius:14px;padding:12px;color:#fff}.v2fmt div:first-child{background:var(--r)}.v2fmt div:last-child{background:#2b579a}
+.v2fmt b{display:block;font:900 24px Archivo}.v2fmt span{font:800 14px "Nunito Sans"}
+.v2who{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:520px;margin:14px auto 0}
+.v2who div{background:var(--bg);border-radius:14px;padding:14px 8px;font-size:30px}
+.v2who b{display:block;font:900 16px/1.2 Archivo;margin-top:4px}
+.v2gar{display:flex;gap:14px;align-items:center;text-align:left;background:#fff;border-radius:18px;padding:16px;margin:26px auto 0;max-width:520px;box-shadow:0 3px 0 var(--line)}
+.v2gar .seal{flex:none;width:84px;height:84px;border-radius:50%;background:var(--g);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;border:4px dashed #9be0b2}
+.v2gar .seal b{font:900 32px/1 Archivo}.v2gar .seal span{font:900 12px Archivo}
+.v2gar h3{margin:0 0 4px;font:900 21px Archivo;color:var(--ink)}.v2gar p{margin:0;font-size:15px;color:var(--mut)}
+@media(min-width:900px){.v2fan{height:420px;max-width:520px}.v2cmp{grid-template-columns:1fr 1fr;max-width:640px}.v2slide{justify-content:center}.v2slide figure{flex-basis:23%}}
 </style>
 </head>
 <body>
 <div class="bar"><span id="bart"></span></div>
 
 <div id="venda">
-<header class="hero"><div class="w">
- <div class="kick">Para professora regente, AEE e psicopedagoga</div>
- <h1>O PEI <em>do seu aluno</em> pronto para assinar, em PDF e Word</h1>
- <p class="sub">Você responde 10 perguntas só de tocar, sobre como o aluno está hoje. O sistema monta o Plano Educacional Individualizado completo, feito para aquele estudante.</p>
- <div class="mock" aria-hidden="true"><div class="pg p3"><div class="pgh"><span>PEI</span><i></i></div><b class="ps">100 atividades</b><div class="atv"><i>🦕</i><span><b>Caça às sílabas</b><s></s></span></div><div class="atv"><i>🧩</i><span><b>Quebra-cabeça do nome</b><s></s></span></div><div class="atv"><i>⏱️</i><span><b>Desafio do timer</b><s></s></span></div><b class="ps">Assinaturas</b><div class="sig"><s></s><s></s></div></div><div class="pg p2"><div class="pgh"><span>PEI</span><i></i></div><b class="ps">3. Objetivos</b><div class="obj"><em>Manter a atenção por 10 min</em><em>4 de 5 aulas</em><em>☐ ☐ ☑</em></div><div class="obj"><em>Usar o cartão de pausa</em><em>3x por semana</em><em>☐ ☑ ☐</em></div><div class="obj"><em>Ler sílabas simples</em><em>15 de 20</em><em>☑ ☐ ☐</em></div><b class="ps">Estratégias</b><s></s><s class="sh"></s></div><div class="pg p1"><div class="pgh"><span>PEI</span><i></i></div><b class="pt">PLANO EDUCACIONAL INDIVIDUALIZADO</b><div class="tbl"><em>Estudante</em><em>J. P. S. · 7 anos</em><em>Etapa</em><em>2º ano · Manhã</em><em>Condição</em><em>TEA (laudo)</em><em>AEE</em><em>2x por semana</em></div><b class="ps">Perfil do estudante</b><s></s><s></s><s class="sh"></s><b class="ps">Avaliação inicial</b><div class="lv"><i class="l3"></i><i class="l2"></i><i class="l1"></i><i class="l2"></i><i class="l0"></i><i class="l1"></i></div></div><span class="tag t1">PDF</span><span class="tag t2">Word</span><span class="stamp">feito para ESTE aluno</span></div>
- <div class="chips3"><span>✓ Objetivos com critério e prazo</span><span>✓ Pronto em ~1 minuto</span><span>✓ Prévia grátis</span></div>
- <a class="btn y" href="#gerar" data-go>Montar o PEI do meu aluno<small>a partir de R$ 14,90 · veja a prévia antes de pagar</small></a>
+<header class="hero v2h"><div class="w">
+ <div class="kick">Educação Infantil ao Ensino Médio · PDF e Word</div>
+ <h1>Monte o PEI <em>do seu aluno</em> em minutos, sem começar do zero</h1>
+ <p class="sub">Você responde 10 perguntas só de tocar sobre como o aluno está hoje. O sistema escreve o PEI completo, com objetivos que dá para medir, estratégias e adaptações, feito para aquele estudante.</p>
+ <div class="v2stats"><div><b>10</b><span>perguntas<br>de tocar</span></div><div><b>~1</b><span>minuto para<br>ficar pronto</span></div><div><b>11</b><span>perfis, com<br>ou sem laudo</span></div><div><b>2</b><span>formatos:<br>PDF e Word</span></div></div>
+ <div class="v2fan" aria-hidden="true"><img class="f1" src="img/pg-ident.webp" alt="" width="620" height="750"><img class="f2" src="img/pg-obj.webp" alt="" width="620" height="750"><img class="f3" src="img/cel-previa.webp" alt="" width="390" height="844"><span class="tag t1">PDF</span><span class="tag t2">Word</span></div>
+ <p class="v2price">1º aluno <b>R$ 14,90</b> · cada aluno a mais <b>R$ 2,50</b></p>
+ <a class="btn y" href="#gerar" data-go>Quero montar o PEI do meu aluno<small>a prévia é grátis: você vê antes de pagar</small></a>
+ <p class="v2trust">🔒 Pix aqui na página · Acesso na hora · Garantia de 7 dias</p>
 </div></header>
 
+<section class="v2s"><div class="w">
+ <h2>O PEI é pra sexta e você <em>travou</em>?</h2>
+ <p class="lead">Se alguma dessas situações parece familiar, o PEI na Mão foi feito pra você.</p>
+ <ul class="v2x">
+  <li>O aluno chegou com laudo (ou sem laudo nenhum) e você não sabe por onde começar o plano.</li>
+  <li>O modelo da escola tem um campo em branco escrito "objetivos" e você trava na hora de escrever.</li>
+  <li>Os objetivos saem genéricos, tipo "melhorar a atenção", e a coordenação devolve.</li>
+  <li>Você baixou kit de modelo, mas o texto é de outro aluno e você reescreve tudo do mesmo jeito.</li>
+ </ul>
+ <p class="v2ok">O PEI na Mão parte <b>da sua avaliação</b> e escreve o plano daquele estudante, pronto para você revisar e assinar.</p>
+</div></section>
 
+<section class="v2s alt"><div class="w">
+ <h2>Veja páginas <em>reais</em> do PEI</h2>
+ <p class="lead">Exemplo gerado para um aluno de 7 anos, 2º ano, com TEA. 👉 Arraste para o lado.</p>
+ <div class="v2slide">
+  <figure><img src="img/pg-ident.webp" alt="Página de identificação e avaliação inicial" loading="lazy" width="620" height="750"><figcaption>Identificação, perfil e avaliação inicial em tabela</figcaption></figure>
+  <figure><img src="img/pg-obj.webp" alt="Página de objetivos com critério e prazo" loading="lazy" width="620" height="750"><figcaption>Objetivos com critério, prazo e situação</figcaption></figure>
+  <figure><img src="img/pg-estr.webp" alt="Página de estratégias e adaptações" loading="lazy" width="620" height="750"><figcaption>Estratégias, recursos e adaptações</figcaption></figure>
+  <figure><img src="img/pg-rel.webp" alt="Relatório de acompanhamento" loading="lazy" width="620" height="750"><figcaption>Relatório de acompanhamento (extra)</figcaption></figure>
+ </div>
+</div></section>
 
-
-
-
-
-
-
-
+<section class="v2s"><div class="w">
+ <h2>O mesmo objetivo, escrito <em>de dois jeitos</em></h2>
+ <p class="lead">É isso que faz a coordenação aprovar o PEI de primeira.</p>
+ <div class="v2cmp">
+  <div class="bad"><em>✕ PEI genérico</em><b>Objetivo</b><p>Melhorar a atenção.</p><b>Como medir</b><p>Observação da professora.</p></div>
+  <div class="good"><em>✓ PEI na Mão</em><b>Objetivo</b><p>Permanecer na atividade por 10 minutos, com pausa combinada.</p><b>Critério e prazo</b><p>Em 4 de 5 aulas observadas, até o fim do 1º bimestre.</p><b>Situação</b><p>( ) não iniciado ( ) em andamento ( ) atingido</p></div>
+ </div>
+</div></section>
 
 <section class="how"><div class="w">
  <h2>Como funciona</h2>
  <div class="steps3">
-  <div class="st"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 3h6v3H9z"/><path d="M7 5H5v16h14V5h-2"/><path d="M8 12l2 2 4-4M8 17h8"/></svg></div><b>1. Você avalia</b><span>Responde 10 perguntas só de tocar, sobre como o aluno está hoje. Leva uns 2 minutos.</span></div>
-  <div class="st"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg></div><b>2. O PEI fica pronto</b><span>Objetivos por área, estratégias, adaptações e revisão. Você vê a prévia grátis.</span></div>
-  <div class="st"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 19h14"/></svg></div><b>3. Paga e baixa</b><span>Pix aqui na página. Caiu, você baixa em PDF e em Word na hora.</span></div>
+  <div class="st"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 3h6v3H9z"/><path d="M7 5H5v16h14V5h-2"/><path d="M8 12l2 2 4-4M8 17h8"/></svg></div><b>1. Você avalia</b><span>Responde 10 perguntas só de tocar: etapa, condição, apoios, comunicação, atenção, aprendizagem e o que ajuda.</span></div>
+  <div class="st"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg></div><b>2. Vê a prévia grátis</b><span>O PEI fica pronto em cerca de 1 minuto. Você confere antes de pagar.</span></div>
+  <div class="st"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 19h14"/></svg></div><b>3. Paga e baixa</b><span>Pix aqui na página. Caiu, você baixa em PDF para imprimir e em Word para editar.</span></div>
  </div>
+ <img class="v2cel" src="img/cel-pronto.webp" alt="Tela com o PEI liberado para baixar em PDF e Word" loading="lazy" width="390" height="844">
 </div></section>
-<section class="inside"><div class="w">
- <h2>Veja o que vem <em>no PEI dele</em></h2>
- <div class="ins">
-  <div class="in"><div class="pg p1"><div class="pgh"><span>PEI</span><i></i></div><b class="pt">PLANO EDUCACIONAL INDIVIDUALIZADO</b><div class="tbl"><em>Estudante</em><em>J. P. S. · 7 anos</em><em>Etapa</em><em>2º ano · Manhã</em><em>Condição</em><em>TEA (laudo)</em><em>AEE</em><em>2x por semana</em></div><b class="ps">Perfil do estudante</b><s></s><s></s><s class="sh"></s><b class="ps">Avaliação inicial</b><div class="lv"><i class="l3"></i><i class="l2"></i><i class="l1"></i><i class="l2"></i><i class="l0"></i><i class="l1"></i></div></div><div class="tx"><b>Identificação, perfil e avaliação inicial</b><span>Os dados do estudante, os apoios e a sua avaliação em tabela.</span></div></div>
-  <div class="in"><div class="pg p2"><div class="pgh"><span>PEI</span><i></i></div><b class="ps">3. Objetivos</b><div class="obj"><em>Manter a atenção por 10 min</em><em>4 de 5 aulas</em><em>☐ ☐ ☑</em></div><div class="obj"><em>Usar o cartão de pausa</em><em>3x por semana</em><em>☐ ☑ ☐</em></div><div class="obj"><em>Ler sílabas simples</em><em>15 de 20</em><em>☑ ☐ ☐</em></div><b class="ps">Estratégias</b><s></s><s class="sh"></s></div><div class="tx"><b>Objetivos com critério e prazo</b><span>Por área prioritária, com espaço para marcar o andamento.</span></div></div>
-  <div class="in"><div class="pg p3"><div class="pgh"><span>PEI</span><i></i></div><b class="ps">100 atividades</b><div class="atv"><i>🦕</i><span><b>Caça às sílabas</b><s></s></span></div><div class="atv"><i>🧩</i><span><b>Quebra-cabeça do nome</b><s></s></span></div><div class="atv"><i>⏱️</i><span><b>Desafio do timer</b><s></s></span></div><b class="ps">Assinaturas</b><div class="sig"><s></s><s></s></div></div><div class="tx"><b>Estratégias, adaptações e assinaturas</b><span>Recursos, responsáveis, revisão e orientações para a família.</span></div></div>
- </div>
+
+<section class="v2s"><div class="w">
+ <h2>Serve para <em>todo aluno da inclusão</em></h2>
+ <p class="lead">Com laudo ou em observação. O PEI parte do que você vê em sala.</p>
+ <div class="v2chips"><span>TEA (autismo)</span><span>TDAH</span><span>Deficiência intelectual</span><span>Dislexia</span><span>Discalculia</span><span>Síndrome de Down</span><span>Deficiência física</span><span>Deficiência visual</span><span>Surdez</span><span>Altas habilidades</span><span>Sem laudo</span></div>
+ <h3 class="v2h3">O que vem no PEI de cada aluno</h3>
+ <ul class="v2ck">
+  <li>Identificação, perfil e potencialidades do estudante</li>
+  <li>Avaliação pedagógica inicial em tabela</li>
+  <li>Objetivos por área, com critério de alcance e prazo</li>
+  <li>Estratégias, recursos e materiais</li>
+  <li>Adaptações curriculares, na avaliação e no espaço</li>
+  <li>Quem faz o quê: regente, AEE, família e coordenação</li>
+  <li>Avaliação e revisão do PEI</li>
+  <li>Orientações para a família e campo de assinaturas</li>
+ </ul>
+ <div class="v2fmt"><div><b>PDF</b><span>pronto para imprimir e assinar</span></div><div><b>Word</b><span>para editar ou colar no modelo da escola</span></div></div>
 </div></section>
-<section class="pains-s"><div class="w">
- <h2>Kit de modelo <em>não serve</em> pro seu aluno</h2>
- <p class="lead">O PEI precisa falar do estudante que está na sua sala, não de um aluno qualquer.</p>
- <div class="vs"><div class="a"><b>Kit de modelos</b><ul><li>Texto igual para todo mundo</li><li>Você reescreve tudo sozinha</li><li>Horas por aluno</li><li>Objetivo genérico, a coordenação devolve</li></ul></div>
- <div class="b"><b>PEI na Mão</b><ul><li>Parte da sua avaliação</li><li>Objetivos com critério e prazo</li><li>Minutos por aluno</li><li>Pronto para revisar e assinar</li></ul></div></div>
+
+<section class="v2s alt"><div class="w">
+ <h2>Feito para <em>quem está na sala</em></h2>
+ <div class="v2who"><div>👩‍🏫<b>Professora regente</b></div><div>🧩<b>Professora do AEE</b></div><div>🤝<b>Mediadora / apoio</b></div><div>📋<b>Coordenação e psicopedagoga</b></div></div>
 </div></section>
+
 <section class="price-s"><div class="w">
  <h2>Quanto custa</h2>
- <p class="lead">O 1º aluno sai por R$ 14,90 e <b>cada aluno a mais sai por só R$ 2,50</b>. Quanto mais alunos, mais você economiza em relação a pagar R$ 14,90 por cada um.</p>
+ <p class="lead">O 1º aluno sai por R$ 14,90 e <b>cada aluno a mais sai por só R$ 2,50</b>. Pagamento único, sem mensalidade.</p>
  <div class="ptab"><div><span>1 aluno</span><b>R$ 14,90</b><small>&nbsp;</small><i>preço cheio</i></div><div><span>3 alunos</span><b>R$ 19,90</b><small>economiza R$ 24,80</small><i>R$ 6,63 por aluno</i></div><div class="hl"><span>5 alunos</span><b>R$ 24,90</b><small>economiza R$ 49,60</small><i>R$ 4,98 por aluno</i></div><div><span>10 alunos</span><b>R$ 37,40</b><small>economiza R$ 111,60</small><i>R$ 3,74 por aluno</i></div></div>
  <div class="extras"><div><b>+ Relatório de acompanhamento</b><span>modelo bimestral ligado aos objetivos · R$ 9,90</span></div><div><b>+ 100 atividades adaptadas por aluno</b><span>com o tema que ele gosta · R$ 9,90</span></div></div>
  <a class="btn" href="#gerar" data-go>Montar o PEI do meu aluno<small>a prévia é grátis</small></a>
+ <div class="v2gar"><div class="seal"><b>7</b><span>DIAS</span></div><div><h3>Garantia de 7 dias</h3><p>Baixou e viu que não serve para a sua rotina? Peça dentro de 7 dias e devolvemos 100% do valor.</p></div></div>
 </div></section>
+
 <section id="gerar"><div class="w">
  <h2 style="color:#fff">Monte o PEI <em style="color:var(--ink)">agora</em></h2>
  <p class="lead">10 perguntas só de tocar, uns 2 minutos. A prévia sai na hora e é grátis.</p>
@@ -404,6 +491,7 @@ body{background:#f4f8f8}
  <details><summary>Serve para qualquer série?</summary><p>Serve da Educação Infantil ao Ensino Médio e EJA. O PEI é montado para a etapa que você escolher.</p></details>
  <details><summary>Como eu recebo?</summary><p>Aqui mesmo na página, na hora em que o Pix cai: você baixa em PDF, pronto para imprimir, e em Word, para editar. O link fica guardado por 45 dias.</p></details>
  <details><summary>Substitui a avaliação da equipe?</summary><p>Não. O PEI parte da sua avaliação e deve ser revisado pela equipe da escola e conversado com a família. É um documento pedagógico, não médico.</p></details>
+ <details><summary>Minha escola tem um modelo próprio. Serve?</summary><p>Serve. Você baixa em Word e copia os objetivos, estratégias e adaptações para o modelo da sua escola.</p></details>
  <details><summary>Preciso de laudo?</summary><p>Não. Dá para fazer o PEI de estudante em observação, pelo que ele mostra em sala.</p></details>
  <details><summary>E se eu tiver vários alunos?</summary><p>Na hora do Pix você escolhe quantos alunos quer. O 1º sai por R$ 14,90 e cada aluno a mais por R$ 2,50. Depois é só montar o PEI de cada um pelo mesmo link, cada um com a avaliação dele.</p></details>
  <details><summary>Como pago?</summary><p>No Pix, aqui na página. Pagamento único, sem mensalidade. Assim que cair, o PEI abre na hora.</p></details>
